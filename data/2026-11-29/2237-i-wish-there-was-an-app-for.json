@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-11-29T22:37:03.708676+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Dhruv Bhutani",
+        "body": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level\nThere's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for Google Maps. The interface is convoluted, to say the least.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-11-29",
+        "relevance_hint": 0.54,
+        "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+        "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+        "why_relevant": "XDA thread about Google Maps' offline mode is good, but this Android Auto app"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back\nObsidian has always been my go-to app for managing notes, organizing ideas, and building a personal knowledge base. However, I still had to rely on separate productivity apps to manage my daily tasks, track deadlines, and plan projects.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-11-29",
+        "relevance_hint": 0.54,
+        "snippet": "Obsidian has always been my go-to app for managing notes, organizing ideas, and building a personal knowledge base. However, I still had to rely on separate productivity apps to manage my daily tasks, track deadlines, and plan projects.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back",
+        "url": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+        "why_relevant": "XDA thread about I turned Obsidian into a complete productivity app with one"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-10-30",
+  "range_to": "2026-11-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Dhruv Bhutani",
+          "body": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level\nThere's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for Google Maps. The interface is convoluted, to say the least.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-11-29",
+          "relevance_hint": 0.54,
+          "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+          "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+          "why_relevant": "XDA thread about Google Maps' offline mode is good, but this Android Auto app"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+      "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Obsidian has always been my go-to app for managing notes, organizing ideas, and building a personal knowledge base. However, I still had to rely on separate productivity apps to manage my daily tasks, track deadlines, and plan projects.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back\nObsidian has always been my go-to app for managing notes, organizing ideas, and building a personal knowledge base. However, I still had to rely on separate productivity apps to manage my daily tasks, track deadlines, and plan projects.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-11-29",
+          "relevance_hint": 0.54,
+          "snippet": "Obsidian has always been my go-to app for managing notes, organizing ideas, and building a personal knowledge base. However, I still had to rely on separate productivity apps to manage my daily tasks, track deadlines, and plan projects.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back",
+          "url": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/",
+          "why_relevant": "XDA thread about I turned Obsidian into a complete productivity app with one"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I turned Obsidian into a complete productivity app with one free plugin and there is no going back",
+      "url": "https://www.xda-developers.com/turned-obsidian-into-complete-productivity-app-with-one-free-plugin/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
