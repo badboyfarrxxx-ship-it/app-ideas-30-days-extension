@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "nurses shift app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-11-30T21:07:39.938319+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion\nAI tools are changing how we build software, and vibe coding has made the process more accessible than ever. Tools like Obsidian and Notion have always been part of my daily workflow for managing notes, research, and other tasks. But the idea of building a productivity app of my own was too interesting to ignore.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-11-30",
+        "relevance_hint": 0.24,
+        "snippet": "AI tools are changing how we build software, and vibe coding has made the process more accessible than ever. Tools like Obsidian and Notion have always been part of my daily workflow for managing notes, research, and other tasks. But the idea of building a productivity app of my own was too interesting to ignore.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion",
+        "url": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+        "why_relevant": "XDA thread about I vibe-coded my own productivity suite, and I no longer need"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "nurses shift app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to nurses shift app?",
+        "search_query": "nurses shift app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-10-31",
+  "range_to": "2026-11-30",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "AI tools are changing how we build software, and vibe coding has made the process more accessible than ever. Tools like Obsidian and Notion have always been part of my daily workflow for managing notes, research, and other tasks. But the idea of building a productivity app of my own was too interesting to ignore.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion\nAI tools are changing how we build software, and vibe coding has made the process more accessible than ever. Tools like Obsidian and Notion have always been part of my daily workflow for managing notes, research, and other tasks. But the idea of building a productivity app of my own was too interesting to ignore.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-11-30",
+          "relevance_hint": 0.24,
+          "snippet": "AI tools are changing how we build software, and vibe coding has made the process more accessible than ever. Tools like Obsidian and Notion have always been part of my daily workflow for managing notes, research, and other tasks. But the idea of building a productivity app of my own was too interesting to ignore.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion",
+          "url": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/",
+          "why_relevant": "XDA thread about I vibe-coded my own productivity suite, and I no longer need"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I vibe-coded my own productivity suite, and I no longer need Obsidian or Notion",
+      "url": "https://www.xda-developers.com/i-vibe-coded-my-own-productivity-suite-and-i-no-longer-need-obsidian-or-notion/"
+    }
+  ],
+  "topic": "nurses shift app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
