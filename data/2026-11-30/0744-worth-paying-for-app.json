@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"worth paying for\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-11-30T07:44:24.120056+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Dhruv Bhutani",
+        "body": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level\nThere's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for Google Maps. The interface is convoluted, to say the least.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+        "local_rank_score": 0.288,
+        "local_relevance": 0.07,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-11-29",
+        "relevance_hint": 0.28,
+        "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+        "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+        "why_relevant": "XDA thread about Google Maps' offline mode is good, but this Android Auto app"
+      },
+      {
+        "author": "Mahnoor Faisal",
+        "body": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it\nMicrosoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how many free and open-source alternatives to Microsoft's apps exist .",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+        "local_rank_score": 0.288,
+        "local_relevance": 0.07,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-11-29",
+        "relevance_hint": 0.28,
+        "snippet": "Microsoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how many free and open-source alternatives to Microsoft's apps exist .",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it",
+        "url": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+        "why_relevant": "XDA thread about Free open-source office suites have caught up so much that I"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"worth paying for\" app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"worth paying for\" app?",
+        "search_query": "\"worth paying for\" app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-10-31",
+  "range_to": "2026-11-30",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+      "local_relevance": 0.07,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.300000000000004,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Dhruv Bhutani",
+          "body": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level\nThere's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for Google Maps. The interface is convoluted, to say the least.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+          "local_rank_score": 0.288,
+          "local_relevance": 0.07,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-11-29",
+          "relevance_hint": 0.28,
+          "snippet": "There's no denying that Google Maps is an excellent mapping tool. It can help you figure out where to go, when to go, and even find new places to go. To add to that, it has a reasonably capable offline mode, too, letting you download entire regions offline for looking up saved locations and navigating without internet connectivity. But it's clear that offline mode is a bit of an afterthought for G",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+          "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+          "why_relevant": "XDA thread about Google Maps' offline mode is good, but this Android Auto app"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+      "url": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+      "local_relevance": 0.07,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.300000000000004,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Microsoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how many free and open-source alternatives to Microsoft's apps exist .",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it\nMicrosoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how many free and open-source alternatives to Microsoft's apps exist .",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+          "local_rank_score": 0.288,
+          "local_relevance": 0.07,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-11-29",
+          "relevance_hint": 0.28,
+          "snippet": "Microsoft 365 is one of those subscriptions that always makes me chuckle a bit. The idea of paying a recurring fee to use a word processor, a spreadsheet editor, and a presentation tool has always felt a bit ridiculous to me, especially given how many free and open-source alternatives to Microsoft's apps exist .",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it",
+          "url": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/",
+          "why_relevant": "XDA thread about Free open-source office suites have caught up so much that I"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it",
+      "url": "https://www.xda-developers.com/free-open-source-office-suites-have-caught-up-so-much-uninstalled-microsoft-365/"
+    }
+  ],
+  "topic": "\"worth paying for\" app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
