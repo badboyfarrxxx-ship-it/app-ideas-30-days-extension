@@ -396,8 +396,40 @@ jobs:
           path: ideas-repo
           fetch-depth: 1
 
-      - name: Drop today's brief into the ideas repo
+      - name: Check for new ideas vs open briefs + ledger
+        # Repeat gate: compare today's ideas against the ledger and
+        # every open brief PR. If nothing is new, the PR step below is
+        # skipped and the run is recorded as repeat-only instead.
+        # Today's own branch is excluded from the fetch so a re-run
+        # does not match against its own earlier PR.
         if: steps.synth.outputs.have_ideas == 'true'
+        id: repeat-check
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          set -euo pipefail
+          DAY="${{ steps.synth.outputs.day }}"
+          mkdir -p /tmp/open-briefs
+          for ref in $(gh pr list --repo "${{ env.IDEAS_REPO }}" --state open \
+              --json headRefName --jq '.[].headRefName'); do
+            case "$ref" in
+              "ideas/${DAY}") continue ;;
+            esac
+            date="${ref#ideas/}"
+            if gh api "repos/${{ env.IDEAS_REPO }}/contents/ideas/${date}/ideas.md?ref=${ref}" \
+                --jq '.content' | base64 -d > "/tmp/open-briefs/${date}.md" 2>/dev/null; then
+              echo "Fetched open brief ${ref}."
+            else
+              echo "::warning::Could not fetch ideas.md from ${ref}; ledger-only check for that brief."
+            fi
+          done
+          uv run --frozen python3 skills/idea-ledger/scripts/repeat_check.py \
+            --brief ideas.md \
+            --ledger ideas-repo/ledger.csv \
+            --open-briefs-dir /tmp/open-briefs
+
+      - name: Drop today's brief into the ideas repo
+        if: steps.synth.outputs.have_ideas == 'true' && steps.repeat-check.outputs.has_new == 'true'
         run: |
           set -euo pipefail
           DAY="${{ steps.synth.outputs.day }}"
@@ -422,7 +454,7 @@ jobs:
         # without writing anything. We then re-run with --skip-duplicates:
         # new ideas are added, repeats are noted on the matching existing
         # row (keeping its status), and the warnings go in a PR comment.
-        if: steps.synth.outputs.have_ideas == 'true'
+        if: steps.synth.outputs.have_ideas == 'true' && steps.repeat-check.outputs.has_new == 'true'
         id: ledger
         run: |
           set -euo pipefail
@@ -453,7 +485,7 @@ jobs:
           fi
 
       - name: Open PR on the ideas repo
-        if: steps.synth.outputs.have_ideas == 'true'
+        if: steps.synth.outputs.have_ideas == 'true' && steps.repeat-check.outputs.has_new == 'true'
         id: pr
         uses: peter-evans/create-pull-request@v6
         with:
@@ -490,6 +522,20 @@ jobs:
           # The ideas repo is private, and GitHub only allows draft PRs on
           # private repos for Team/Enterprise plans, so open a normal PR.
           draft: false
+
+      - name: Record repeat-only run (no PR)
+        if: steps.synth.outputs.have_ideas == 'true' && steps.repeat-check.outputs.has_new == 'false'
+        run: |
+          set -euo pipefail
+          DAY="${{ steps.synth.outputs.day }}"
+          echo "Repeat-only brief for ${DAY}: every idea was already seen in an open brief or the ledger, so no PR was opened. Run: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          {
+            echo "### Repeat-only brief — ${DAY}"
+            echo ""
+            echo "Every idea in today's brief was already seen in an open brief or the ledger, so no pull request was opened. This run is the record."
+            echo ""
+            echo "Run: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Comment dedup warnings on the PR
         # Only fires when the ledger step detected near-duplicate idea
