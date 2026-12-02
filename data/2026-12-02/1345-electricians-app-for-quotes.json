@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "electricians app for quotes",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/windows-terminal-is-better-than-command-prompt"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/windows-terminal-is-better-than-command-prompt"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-02T13:45:56.492794+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Chandraveer Mathur",
+        "body": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong\nGemini on Android Auto pulls off multi-app tasks that Google Assistant could never handle, like pulling your live ETA straight from Google Maps and firing it off as a WhatsApp message with just a voice command. I've reeled off long-winded instructions to the genAI assistant without ever taking my eyes off the road, and it delivers flawless execution most of the time.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.24,
+        "snippet": "Gemini on Android Auto pulls off multi-app tasks that Google Assistant could never handle, like pulling your live ETA straight from Google Maps and firing it off as a WhatsApp message with just a voice command. I've reeled off long-winded instructions to the genAI assistant without ever taking my eyes off the road, and it delivers flawless execution most of the time.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong",
+        "url": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+        "why_relevant": "XDA thread about 4 things Google Assistant did on every drive that Gemini on"
+      },
+      {
+        "author": "Abhishek Kumar Mishra",
+        "body": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt\nI vividly remember when Command Prompt and PowerShell were two separate applications. Well, both of them are command-line tools, but CMD had its own app personality (or rather didn\u2019t have one), and PowerShell was slightly better. Until 2019, these two tools felt stuck in the past, as if they were capable enough for a modern-day terminal experience. The Windows Terminal app arrived a little late, but it\u2019s one of the best native tools you can use today.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.24,
+        "snippet": "I vividly remember when Command Prompt and PowerShell were two separate applications. Well, both of them are command-line tools, but CMD had its own app personality (or rather didn\u2019t have one), and PowerShell was slightly better. Until 2019, these two tools felt stuck in the past, as if they were capable enough for a modern-day terminal experience. The Windows Terminal app arrived a little late, b",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt",
+        "url": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+        "why_relevant": "XDA thread about Windows Terminal is the best app Microsoft has made in a dec"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "electricians app for quotes",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to electricians app for quotes, especially about electricians app quotes?",
+        "search_query": "electricians app quotes",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-02",
+  "range_to": "2026-12-02",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Gemini on Android Auto pulls off multi-app tasks that Google Assistant could never handle, like pulling your live ETA straight from Google Maps and firing it off as a WhatsApp message with just a voice command. I've reeled off long-winded instructions to the genAI assistant without ever taking my eyes off the road, and it delivers flawless execution most of the time.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Chandraveer Mathur",
+          "body": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong\nGemini on Android Auto pulls off multi-app tasks that Google Assistant could never handle, like pulling your live ETA straight from Google Maps and firing it off as a WhatsApp message with just a voice command. I've reeled off long-winded instructions to the genAI assistant without ever taking my eyes off the road, and it delivers flawless execution most of the time.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.24,
+          "snippet": "Gemini on Android Auto pulls off multi-app tasks that Google Assistant could never handle, like pulling your live ETA straight from Google Maps and firing it off as a WhatsApp message with just a voice command. I've reeled off long-winded instructions to the genAI assistant without ever taking my eyes off the road, and it delivers flawless execution most of the time.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong",
+          "url": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/",
+          "why_relevant": "XDA thread about 4 things Google Assistant did on every drive that Gemini on"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "4 things Google Assistant did on every drive that Gemini on Android Auto still gets wrong",
+      "url": "https://www.xda-developers.com/google-assistant-wins-over-gemini-on-android-auto-december-2026/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/windows-terminal-is-better-than-command-prompt",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I vividly remember when Command Prompt and PowerShell were two separate applications. Well, both of them are command-line tools, but CMD had its own app personality (or rather didn\u2019t have one), and PowerShell was slightly better. Until 2019, these two tools felt stuck in the past, as if they were capable enough for a modern-day terminal experience. The Windows Terminal app arrived a little late, b",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhishek Kumar Mishra",
+          "body": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt\nI vividly remember when Command Prompt and PowerShell were two separate applications. Well, both of them are command-line tools, but CMD had its own app personality (or rather didn\u2019t have one), and PowerShell was slightly better. Until 2019, these two tools felt stuck in the past, as if they were capable enough for a modern-day terminal experience. The Windows Terminal app arrived a little late, but it\u2019s one of the best native tools you can use today.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.24,
+          "snippet": "I vividly remember when Command Prompt and PowerShell were two separate applications. Well, both of them are command-line tools, but CMD had its own app personality (or rather didn\u2019t have one), and PowerShell was slightly better. Until 2019, these two tools felt stuck in the past, as if they were capable enough for a modern-day terminal experience. The Windows Terminal app arrived a little late, b",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt",
+          "url": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/",
+          "why_relevant": "XDA thread about Windows Terminal is the best app Microsoft has made in a dec"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Windows Terminal is the best app Microsoft has made in a decade, and most people still open Command Prompt",
+      "url": "https://www.xda-developers.com/windows-terminal-is-better-than-command-prompt/"
+    }
+  ],
+  "topic": "electricians app for quotes",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
