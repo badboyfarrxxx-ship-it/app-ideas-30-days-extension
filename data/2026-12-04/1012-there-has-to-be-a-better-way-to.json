@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"there has to be a better way to\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-04T10:12:05.391201+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "XDA Deals Desk",
+        "body": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99\nA security camera is only useful after dark if the footage shows you what's actually out there.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.24,
+        "snippet": "A security camera is only useful after dark if the footage shows you what's actually out there.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99",
+        "url": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+        "why_relevant": "XDA thread about Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"there has to be a better way to\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"there has to be a better way to\", especially about \"there has be better way to\"?",
+        "search_query": "\"there has be better way to\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-04",
+  "range_to": "2026-12-04",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "A security camera is only useful after dark if the footage shows you what's actually out there.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "XDA Deals Desk",
+          "body": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99\nA security camera is only useful after dark if the footage shows you what's actually out there.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.24,
+          "snippet": "A security camera is only useful after dark if the footage shows you what's actually out there.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99",
+          "url": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/",
+          "why_relevant": "XDA thread about Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Upgrade your PoE security setup with this Tapo Wi-Fi Outdoor Camera with color night vision for just $49.99",
+      "url": "https://www.xda-developers.com/the-tapo-c325wb-outdoor-camera-is-at-its-lowest-price-yet-now-4999/"
+    }
+  ],
+  "topic": "\"there has to be a better way to\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

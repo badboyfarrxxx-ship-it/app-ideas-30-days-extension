@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I track it in my notes app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I used Google Antigravity to turn my Python scripts into a real desktop app"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-04T10:12:03.270563+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Anurag Singh",
+        "body": "I used Google Antigravity to turn my Python scripts into a real desktop app\nPython is my go-to language whenever I need to automate something on my computer. Over time, you can end up with quite a collection of Python scripts, each solving a very specific problem. The trouble is that every time you want to run one of these scripts, you have to open the terminal, remember what arguments it accepts, and sometimes even go through the code to figure out how you wrote it in the first place.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.24,
+        "snippet": "Python is my go-to language whenever I need to automate something on my computer. Over time, you can end up with quite a collection of Python scripts, each solving a very specific problem. The trouble is that every time you want to run one of these scripts, you have to open the terminal, remember what arguments it accepts, and sometimes even go through the code to figure out how you wrote it in th",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I used Google Antigravity to turn my Python scripts into a real desktop app",
+        "url": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+        "why_relevant": "XDA thread about I used Google Antigravity to turn my Python scripts into a r"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux\nOneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That\u2019s when I came across FreeFileSync and its companion utility, RealTimeSync.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.24,
+        "snippet": "OneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That\u2019s when I came across FreeFileSync and its companion utility, RealTimeSync.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux",
+        "url": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+        "why_relevant": "XDA thread about I use this free open-source app to automatically back up eve"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I track it in my notes app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I track it in my notes app\", especially about \"i track it my notes app\"?",
+        "search_query": "\"i track it my notes app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-04",
+  "range_to": "2026-12-04",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Python is my go-to language whenever I need to automate something on my computer. Over time, you can end up with quite a collection of Python scripts, each solving a very specific problem. The trouble is that every time you want to run one of these scripts, you have to open the terminal, remember what arguments it accepts, and sometimes even go through the code to figure out how you wrote it in th",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Anurag Singh",
+          "body": "I used Google Antigravity to turn my Python scripts into a real desktop app\nPython is my go-to language whenever I need to automate something on my computer. Over time, you can end up with quite a collection of Python scripts, each solving a very specific problem. The trouble is that every time you want to run one of these scripts, you have to open the terminal, remember what arguments it accepts, and sometimes even go through the code to figure out how you wrote it in the first place.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.24,
+          "snippet": "Python is my go-to language whenever I need to automate something on my computer. Over time, you can end up with quite a collection of Python scripts, each solving a very specific problem. The trouble is that every time you want to run one of these scripts, you have to open the terminal, remember what arguments it accepts, and sometimes even go through the code to figure out how you wrote it in th",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I used Google Antigravity to turn my Python scripts into a real desktop app",
+          "url": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/",
+          "why_relevant": "XDA thread about I used Google Antigravity to turn my Python scripts into a r"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I used Google Antigravity to turn my Python scripts into a real desktop app",
+      "url": "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "OneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That\u2019s when I came across FreeFileSync and its companion utility, RealTimeSync.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux\nOneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That\u2019s when I came across FreeFileSync and its companion utility, RealTimeSync.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.24,
+          "snippet": "OneDrive may be the default solution for keeping important files safe on Windows, but I have never been fond of relying on cloud storage for my backups. I wanted something that gave me complete control over my data. That\u2019s when I came across FreeFileSync and its companion utility, RealTimeSync.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux",
+          "url": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/",
+          "why_relevant": "XDA thread about I use this free open-source app to automatically back up eve"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I use this free open-source app to automatically back up every important file on Windows, Mac, and Linux",
+      "url": "https://www.xda-developers.com/made-windows-pc-automatically-back-up-every-file-without-onedrive/"
+    }
+  ],
+  "topic": "\"I track it in my notes app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
