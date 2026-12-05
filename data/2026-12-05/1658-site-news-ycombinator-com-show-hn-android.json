@@ -1,0 +1,232 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:news.ycombinator.com \"Show HN\" android",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/wellows-3"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://producthunt.com/products/wellows-3"
+      ],
+      "score": 9.429180327868849,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited",
+      "uncertainty": "single-source"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-05T16:58:59.231419+00:00",
+  "items_by_source": {
+    "github": [],
+    "producthunt": [
+      {
+        "author": "rohanrecommends",
+        "body": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited\nIn ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes\n<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f <p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p> This sounds interesting , how can i use it ?",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 61,
+          "votes": 379
+        },
+        "engagement_score": 9,
+        "freshness": 90,
+        "item_id": "1333286",
+        "local_rank_score": 0.4225,
+        "local_relevance": 0.29,
+        "metadata": {
+          "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f",
+              "votes": 10
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p>",
+              "votes": 1
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "This sounds interesting , how can i use it ?",
+              "votes": 2
+            }
+          ],
+          "topics": [
+            "Marketing",
+            "SEO",
+            "Artificial Intelligence"
+          ]
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.52,
+        "snippet": "<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f <p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p> This sounds interesting , how can i use it ?",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited",
+        "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Wellows 2.0: Get cited in ChatGPT and Google AI, and stay ci"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "story",
+    "freshness_mode": "strict_recent",
+    "intent": "breaking_news",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:news.ycombinator.com \"Show HN\" android",
+    "source_weights": {
+      "github": 0.5,
+      "producthunt": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:news.ycombinator.com \"Show HN\" android?",
+        "search_query": "site:news.ycombinator.com \"show hn\" android",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.5882352941176471
+      },
+      {
+        "label": "reaction",
+        "ranking_query": "What new reactions or follow-up reporting from the last 30 days matter for site:news.ycombinator.com \"Show HN\" android?",
+        "search_query": "site:news.ycombinator.com \"show hn\" android reaction update",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.4117647058823529
+      }
+    ]
+  },
+  "range_from": "2026-11-05",
+  "range_to": "2026-12-05",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://producthunt.com/products/wellows-3",
+      "cluster_id": "cluster-1",
+      "engagement": 9,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 9.429180327868849,
+      "freshness": 90,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 18.0,
+      "item_id": "1333286",
+      "local_relevance": 0.29,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1333286",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "1333286",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 1,
+        "reaction:producthunt": 1
+      },
+      "rerank_score": 20.299999999999997,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f <p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p> This sounds interesting , how can i use it ?",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "rohanrecommends",
+          "body": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited\nIn ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes\n<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f <p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p> This sounds interesting , how can i use it ?",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 61,
+            "votes": 379
+          },
+          "engagement_score": 9,
+          "freshness": 90,
+          "item_id": "1333286",
+          "local_rank_score": 0.4225,
+          "local_relevance": 0.29,
+          "metadata": {
+            "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f",
+                "votes": 10
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p>",
+                "votes": 1
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "This sounds interesting , how can i use it ?",
+                "votes": 2
+              }
+            ],
+            "topics": [
+              "Marketing",
+              "SEO",
+              "Artificial Intelligence"
+            ]
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.52,
+          "snippet": "<p>Hey Product Hunt \ud83d\udc4b Masab here, founder of Wellows, the Result Crafter for AI search.<br></p><p>You got cited. Then you disappeared. Ask AI the same question on two different days and it can cite different pages. Cited once is luck. Staying cited is craft.<br></p><p>When we launched in April, Wellows showed brands how AI talks about them. Since then, the two questions we heard most were: which f <p>Congrats on the launch! For a brand new site that's only a few weeks old, is it too early to use Wellows, or is the free audit still worth running?</p> This sounds interesting , how can i use it ?",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited",
+          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Wellows 2.0: Get cited in ChatGPT and Google AI, and stay ci"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "Wellows 2.0: Get cited in ChatGPT and Google AI, and stay cited",
+      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    }
+  ],
+  "topic": "site:news.ycombinator.com \"Show HN\" android",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
