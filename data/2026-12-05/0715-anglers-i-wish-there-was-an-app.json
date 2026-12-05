@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "anglers \"I wish there was an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-05T07:15:33.959013+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Dhruv Bhutani",
+        "body": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC\nI'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know we're all about self-hosting and keeping control over our data.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+        "local_rank_score": 0.3205,
+        "local_relevance": 0.12,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.39,
+        "snippet": "I'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know we're all about self-hosting and keeping control over our data.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC",
+        "url": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+        "why_relevant": "XDA thread about I replaced Otter with a free, open-source Whisper app, and m"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "anglers \"I wish there was an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to anglers \"I wish there was an app\", especially about anglers \"i wish there app\"?",
+        "search_query": "anglers \"i wish there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-05",
+  "range_to": "2026-12-05",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+      "local_relevance": 0.12,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 10.799999999999997,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know we're all about self-hosting and keeping control over our data.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Dhruv Bhutani",
+          "body": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC\nI'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know we're all about self-hosting and keeping control over our data.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+          "local_rank_score": 0.3205,
+          "local_relevance": 0.12,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.39,
+          "snippet": "I'm in meetings multiple times a week. Between pitch sessions, briefings, and more, there's always something to keep track of. I've previously used the all-too-popular Otter for capturing and transcribing my meetings. But if you're on XDA, you know we're all about self-hosting and keeping control over our data.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC",
+          "url": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/",
+          "why_relevant": "XDA thread about I replaced Otter with a free, open-source Whisper app, and m"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced Otter with a free, open-source Whisper app, and my meeting transcripts never leave my PC",
+      "url": "https://www.xda-developers.com/replaced-otter-with-free-open-source-whisper-app-transcripts-never-leave/"
+    }
+  ],
+  "topic": "anglers \"I wish there was an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
