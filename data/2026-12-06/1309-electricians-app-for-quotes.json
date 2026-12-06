@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "electricians app for quotes",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-06T13:09:32.857366+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Jasmine Mannan",
+        "body": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing\nSwapping your appliances for smart alternatives can be expensive, so I decided to use low-cost Zigbee vibration sensors instead . Besides being cheaper , they let me avoid cloud-dependent smart models and keep my smart home local first (without worrying about proprietary app lock-in or early electronic obsolescence). By using vibration sensors I can infer appliance states indirectly from mechanical motion rather than reading internal control boards. Reliability depends on mounting location, sensitivity tuning, and debouncing/cooldown logic (such as ignoring brief pauses between wash or rinse s",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-06",
+        "relevance_hint": 0.24,
+        "snippet": "Swapping your appliances for smart alternatives can be expensive, so I decided to use low-cost Zigbee vibration sensors instead . Besides being cheaper , they let me avoid cloud-dependent smart models and keep my smart home local first (without worrying about proprietary app lock-in or early electronic obsolescence). By using vibration sensors I can infer appliance states indirectly from mechanica",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing",
+        "url": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+        "why_relevant": "XDA thread about 3 dumb appliances a cheap vibration sensor made smart in my"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "electricians app for quotes",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to electricians app for quotes, especially about electricians app quotes?",
+        "search_query": "electricians app quotes",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Swapping your appliances for smart alternatives can be expensive, so I decided to use low-cost Zigbee vibration sensors instead . Besides being cheaper , they let me avoid cloud-dependent smart models and keep my smart home local first (without worrying about proprietary app lock-in or early electronic obsolescence). By using vibration sensors I can infer appliance states indirectly from mechanica",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Jasmine Mannan",
+          "body": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing\nSwapping your appliances for smart alternatives can be expensive, so I decided to use low-cost Zigbee vibration sensors instead . Besides being cheaper , they let me avoid cloud-dependent smart models and keep my smart home local first (without worrying about proprietary app lock-in or early electronic obsolescence). By using vibration sensors I can infer appliance states indirectly from mechanical motion rather than reading internal control boards. Reliability depends on mounting location, sensitivity tuning, and debouncing/cooldown logic (such as ignoring brief pauses between wash or rinse s",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-06",
+          "relevance_hint": 0.24,
+          "snippet": "Swapping your appliances for smart alternatives can be expensive, so I decided to use low-cost Zigbee vibration sensors instead . Besides being cheaper , they let me avoid cloud-dependent smart models and keep my smart home local first (without worrying about proprietary app lock-in or early electronic obsolescence). By using vibration sensors I can infer appliance states indirectly from mechanica",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing",
+          "url": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/",
+          "why_relevant": "XDA thread about 3 dumb appliances a cheap vibration sensor made smart in my"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "3 dumb appliances a cheap vibration sensor made smart in my house, and none of them needed replacing",
+      "url": "https://www.xda-developers.com/4-dumb-appliances-cheap-vibration-sensor-made-smart-none-needed-replacing/"
+    }
+  ],
+  "topic": "electricians app for quotes",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
