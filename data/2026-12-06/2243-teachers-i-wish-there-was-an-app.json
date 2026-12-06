@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "teachers \"I wish there was an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/why-linux-package-managers-beat-windows-app-store"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/why-linux-package-managers-beat-windows-app-store"
+      ],
+      "score": 8.086120218579236,
+      "sources": [
+        "xda"
+      ],
+      "title": "Linux's package manager is the app store Windows never figured out, and it's 30 years old"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-06T22:43:33.445381+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Korbin Brown",
+        "body": "Linux's package manager is the app store Windows never figured out, and it's 30 years old\nWhenever I sit down at one of my Windows machines that I haven't booted into in a while, I shudder to think about all the update prompts I'm about to encounter . It happened again last week: one application popped up about an update, another sent a system tray notification, and yet another forced me to its website to download the latest version. That doesn't include the one program that silently falls out of date, and I have to check GitHub to see if there's a new version posted yet.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+        "local_rank_score": 0.41900000000000004,
+        "local_relevance": 0.26,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-06",
+        "relevance_hint": 0.39,
+        "snippet": "Whenever I sit down at one of my Windows machines that I haven't booted into in a while, I shudder to think about all the update prompts I'm about to encounter . It happened again last week: one application popped up about an update, another sent a system tray notification, and yet another forced me to its website to download the latest version. That doesn't include the one program that silently f",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Linux's package manager is the app store Windows never figured out, and it's 30 years old",
+        "url": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+        "why_relevant": "XDA thread about Linux's package manager is the app store Windows never figur"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "teachers \"I wish there was an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to teachers \"I wish there was an app\", especially about teachers \"i wish there app\"?",
+        "search_query": "teachers \"i wish there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/why-linux-package-managers-beat-windows-app-store",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 8.086120218579236,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+      "local_relevance": 0.26,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 21.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Whenever I sit down at one of my Windows machines that I haven't booted into in a while, I shudder to think about all the update prompts I'm about to encounter . It happened again last week: one application popped up about an update, another sent a system tray notification, and yet another forced me to its website to download the latest version. That doesn't include the one program that silently f",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "Linux's package manager is the app store Windows never figured out, and it's 30 years old\nWhenever I sit down at one of my Windows machines that I haven't booted into in a while, I shudder to think about all the update prompts I'm about to encounter . It happened again last week: one application popped up about an update, another sent a system tray notification, and yet another forced me to its website to download the latest version. That doesn't include the one program that silently falls out of date, and I have to check GitHub to see if there's a new version posted yet.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+          "local_rank_score": 0.41900000000000004,
+          "local_relevance": 0.26,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-06",
+          "relevance_hint": 0.39,
+          "snippet": "Whenever I sit down at one of my Windows machines that I haven't booted into in a while, I shudder to think about all the update prompts I'm about to encounter . It happened again last week: one application popped up about an update, another sent a system tray notification, and yet another forced me to its website to download the latest version. That doesn't include the one program that silently f",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Linux's package manager is the app store Windows never figured out, and it's 30 years old",
+          "url": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+          "why_relevant": "XDA thread about Linux's package manager is the app store Windows never figur"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Linux's package manager is the app store Windows never figured out, and it's 30 years old",
+      "url": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/"
+    }
+  ],
+  "topic": "teachers \"I wish there was an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
