@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "AI mobile app gaps \"would pay\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-07T21:39:45.495513+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Anurag Singh",
+        "body": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude\nThere's a graveyard of open-source software on GitHub full of brilliant applications that people still use but whose developers have long moved on. One such application is Sampler, a terminal-based monitoring tool that amassed nearly 15,000 GitHub stars. You can use it to build a beautiful monitoring dashboard using little more than a few shell commands and a YAML configuration file. Unfortunately, the project hasn't seen much development in years.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+        "local_rank_score": 0.341,
+        "local_relevance": 0.14,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-07",
+        "relevance_hint": 0.29,
+        "snippet": "There's a graveyard of open-source software on GitHub full of brilliant applications that people still use but whose developers have long moved on. One such application is Sampler, a terminal-based monitoring tool that amassed nearly 15,000 GitHub stars. You can use it to build a beautiful monitoring dashboard using little more than a few shell commands and a YAML configuration file. Unfortunately",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude",
+        "url": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+        "why_relevant": "XDA thread about I gave five AI coding tools the same codebase to improve, an"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "AI mobile app gaps \"would pay\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to AI mobile app gaps \"would pay\"?",
+        "search_query": "ai mobile app gaps \"would pay\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-07",
+  "range_to": "2026-12-07",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+      "local_relevance": 0.14,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.799999999999997,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There's a graveyard of open-source software on GitHub full of brilliant applications that people still use but whose developers have long moved on. One such application is Sampler, a terminal-based monitoring tool that amassed nearly 15,000 GitHub stars. You can use it to build a beautiful monitoring dashboard using little more than a few shell commands and a YAML configuration file. Unfortunately",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Anurag Singh",
+          "body": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude\nThere's a graveyard of open-source software on GitHub full of brilliant applications that people still use but whose developers have long moved on. One such application is Sampler, a terminal-based monitoring tool that amassed nearly 15,000 GitHub stars. You can use it to build a beautiful monitoring dashboard using little more than a few shell commands and a YAML configuration file. Unfortunately, the project hasn't seen much development in years.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+          "local_rank_score": 0.341,
+          "local_relevance": 0.14,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-07",
+          "relevance_hint": 0.29,
+          "snippet": "There's a graveyard of open-source software on GitHub full of brilliant applications that people still use but whose developers have long moved on. One such application is Sampler, a terminal-based monitoring tool that amassed nearly 15,000 GitHub stars. You can use it to build a beautiful monitoring dashboard using little more than a few shell commands and a YAML configuration file. Unfortunately",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude",
+          "url": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/",
+          "why_relevant": "XDA thread about I gave five AI coding tools the same codebase to improve, an"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I gave five AI coding tools the same codebase to improve, and the winner wasn't Claude",
+      "url": "https://www.xda-developers.com/gave-five-ai-coding-tools-same-codebase-improve-winner-wasnt-claude/"
+    }
+  ],
+  "topic": "AI mobile app gaps \"would pay\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
