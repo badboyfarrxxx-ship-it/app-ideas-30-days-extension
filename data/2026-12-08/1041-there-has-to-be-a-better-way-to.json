@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"there has to be a better way to\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/garmin-forerunner-70-drops-to-19999"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/garmin-forerunner-70-drops-to-19999"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The Garmin Forerunner 70 drops to $199.99"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-08T10:41:31.697336+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "XDA Deals Desk",
+        "body": "The Garmin Forerunner 70 drops to $199.99\nMost runners don't need a watch that does everything. They need one that shows pace, distance, and heart rate at a glance and doesn't weigh down the wrist on a long run, and a lightweight GPS watch is usually the simplest way to get that.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-07",
+        "relevance_hint": 0.24,
+        "snippet": "Most runners don't need a watch that does everything. They need one that shows pace, distance, and heart rate at a glance and doesn't weigh down the wrist on a long run, and a lightweight GPS watch is usually the simplest way to get that.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The Garmin Forerunner 70 drops to $199.99",
+        "url": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+        "why_relevant": "XDA thread about The Garmin Forerunner 70 drops to $199.99"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it\nRaspberry Pis have been getting pretty powerful lately. Granted, they also have a rising price tag that fits their status , but it's still a mighty piece of kit. Even better, the Raspberry Pi Foundation has been hard at work adding updates to make them more useful.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-07",
+        "relevance_hint": 0.24,
+        "snippet": "Raspberry Pis have been getting pretty powerful lately. Granted, they also have a rising price tag that fits their status , but it's still a mighty piece of kit. Even better, the Raspberry Pi Foundation has been hard at work adding updates to make them more useful.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it",
+        "url": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+        "why_relevant": "XDA thread about Suspend to RAM is coming to Raspberry Pi boards, but not eve"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"there has to be a better way to\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"there has to be a better way to\", especially about \"there has be better way to\"?",
+        "search_query": "\"there has be better way to\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-08",
+  "range_to": "2026-12-08",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/garmin-forerunner-70-drops-to-19999",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Most runners don't need a watch that does everything. They need one that shows pace, distance, and heart rate at a glance and doesn't weigh down the wrist on a long run, and a lightweight GPS watch is usually the simplest way to get that.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "XDA Deals Desk",
+          "body": "The Garmin Forerunner 70 drops to $199.99\nMost runners don't need a watch that does everything. They need one that shows pace, distance, and heart rate at a glance and doesn't weigh down the wrist on a long run, and a lightweight GPS watch is usually the simplest way to get that.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-07",
+          "relevance_hint": 0.24,
+          "snippet": "Most runners don't need a watch that does everything. They need one that shows pace, distance, and heart rate at a glance and doesn't weigh down the wrist on a long run, and a lightweight GPS watch is usually the simplest way to get that.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The Garmin Forerunner 70 drops to $199.99",
+          "url": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/",
+          "why_relevant": "XDA thread about The Garmin Forerunner 70 drops to $199.99"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The Garmin Forerunner 70 drops to $199.99",
+      "url": "https://www.xda-developers.com/garmin-forerunner-70-drops-to-19999/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Raspberry Pis have been getting pretty powerful lately. Granted, they also have a rising price tag that fits their status , but it's still a mighty piece of kit. Even better, the Raspberry Pi Foundation has been hard at work adding updates to make them more useful.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it\nRaspberry Pis have been getting pretty powerful lately. Granted, they also have a rising price tag that fits their status , but it's still a mighty piece of kit. Even better, the Raspberry Pi Foundation has been hard at work adding updates to make them more useful.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-07",
+          "relevance_hint": 0.24,
+          "snippet": "Raspberry Pis have been getting pretty powerful lately. Granted, they also have a rising price tag that fits their status , but it's still a mighty piece of kit. Even better, the Raspberry Pi Foundation has been hard at work adding updates to make them more useful.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it",
+          "url": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/",
+          "why_relevant": "XDA thread about Suspend to RAM is coming to Raspberry Pi boards, but not eve"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Suspend to RAM is coming to Raspberry Pi boards, but not every board will get it",
+      "url": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/"
+    }
+  ],
+  "topic": "\"there has to be a better way to\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I track it in my notes app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I changed a few Google Maps settings, and now I can't imagine driving without them"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-08T10:41:29.694131+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "XDA Deals Desk",
+        "body": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99\nA wireless mouse that charges over USB-C is one less thing to keep track of. Best Buy has the white Apple Magic Mouse (USB-C) at $59.99 as part of its Holiday Deal, a $20 savings from the usual $79.99. It connects over Bluetooth and uses a Multi-Touch Surface for input, so it suits an office setup built around a Mac or iPad.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-08",
+        "relevance_hint": 0.24,
+        "snippet": "A wireless mouse that charges over USB-C is one less thing to keep track of. Best Buy has the white Apple Magic Mouse (USB-C) at $59.99 as part of its Holiday Deal, a $20 savings from the usual $79.99. It connects over Bluetooth and uses a Multi-Touch Surface for input, so it suits an office setup built around a Mac or iPad.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99",
+        "url": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+        "why_relevant": "XDA thread about Multi-Touch gestures and USB-C charging: Apple's Magic Mouse"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I changed a few Google Maps settings, and now I can't imagine driving without them\nGoogle Maps has been my go-to navigation app for road trips, but I rarely went beyond entering a destination and hitting the start button. However, between unexpected detours, distracting navigation alerts, and inconvenient route suggestions, long drives weren\u2019t always as relaxing as I wanted them to be.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-08",
+        "relevance_hint": 0.24,
+        "snippet": "Google Maps has been my go-to navigation app for road trips, but I rarely went beyond entering a destination and hitting the start button. However, between unexpected detours, distracting navigation alerts, and inconvenient route suggestions, long drives weren\u2019t always as relaxing as I wanted them to be.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I changed a few Google Maps settings, and now I can't imagine driving without them",
+        "url": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+        "why_relevant": "XDA thread about I changed a few Google Maps settings, and now I can't imagin"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I track it in my notes app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I track it in my notes app\", especially about \"i track it my notes app\"?",
+        "search_query": "\"i track it my notes app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-08",
+  "range_to": "2026-12-08",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "A wireless mouse that charges over USB-C is one less thing to keep track of. Best Buy has the white Apple Magic Mouse (USB-C) at $59.99 as part of its Holiday Deal, a $20 savings from the usual $79.99. It connects over Bluetooth and uses a Multi-Touch Surface for input, so it suits an office setup built around a Mac or iPad.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "XDA Deals Desk",
+          "body": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99\nA wireless mouse that charges over USB-C is one less thing to keep track of. Best Buy has the white Apple Magic Mouse (USB-C) at $59.99 as part of its Holiday Deal, a $20 savings from the usual $79.99. It connects over Bluetooth and uses a Multi-Touch Surface for input, so it suits an office setup built around a Mac or iPad.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-08",
+          "relevance_hint": 0.24,
+          "snippet": "A wireless mouse that charges over USB-C is one less thing to keep track of. Best Buy has the white Apple Magic Mouse (USB-C) at $59.99 as part of its Holiday Deal, a $20 savings from the usual $79.99. It connects over Bluetooth and uses a Multi-Touch Surface for input, so it suits an office setup built around a Mac or iPad.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99",
+          "url": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/",
+          "why_relevant": "XDA thread about Multi-Touch gestures and USB-C charging: Apple's Magic Mouse"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Multi-Touch gestures and USB-C charging: Apple's Magic Mouse drops to just $59.99",
+      "url": "https://www.xda-developers.com/multi-touch-gestures-and-usb-c-charging-apples-white-magic-mouse-drops-to-just-5999/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Google Maps has been my go-to navigation app for road trips, but I rarely went beyond entering a destination and hitting the start button. However, between unexpected detours, distracting navigation alerts, and inconvenient route suggestions, long drives weren\u2019t always as relaxing as I wanted them to be.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I changed a few Google Maps settings, and now I can't imagine driving without them\nGoogle Maps has been my go-to navigation app for road trips, but I rarely went beyond entering a destination and hitting the start button. However, between unexpected detours, distracting navigation alerts, and inconvenient route suggestions, long drives weren\u2019t always as relaxing as I wanted them to be.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-08",
+          "relevance_hint": 0.24,
+          "snippet": "Google Maps has been my go-to navigation app for road trips, but I rarely went beyond entering a destination and hitting the start button. However, between unexpected detours, distracting navigation alerts, and inconvenient route suggestions, long drives weren\u2019t always as relaxing as I wanted them to be.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I changed a few Google Maps settings, and now I can't imagine driving without them",
+          "url": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/",
+          "why_relevant": "XDA thread about I changed a few Google Maps settings, and now I can't imagin"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I changed a few Google Maps settings, and now I can't imagine driving without them",
+      "url": "https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/"
+    }
+  ],
+  "topic": "\"I track it in my notes app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
