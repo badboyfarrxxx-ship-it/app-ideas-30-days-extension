@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"why is there no app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-10T02:47:53.947251+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Abhinav Raj",
+        "body": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish\nMost people don't overthink the ports they're plugging their storage devices into, and tend to plug devices like an external SSD into whichever one they can reach. On a desktop, that usually happens to be the front panel . In most cases, the rear I/O panel tends to sit against a wall or under a desk, so the front ports become the default for drives, phones, and anything that comes and goes. It seems like a harmless habit, and for a keyboard or a flash drive, it usually is.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.24,
+        "snippet": "Most people don't overthink the ports they're plugging their storage devices into, and tend to plug devices like an external SSD into whichever one they can reach. On a desktop, that usually happens to be the front panel . In most cases, the rear I/O panel tends to sit against a wall or under a desk, so the front ports become the default for drives, phones, and anything that comes and goes. It see",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish",
+        "url": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+        "why_relevant": "XDA thread about Your PC's front panel ports are probably its slowest, and it"
+      },
+      {
+        "author": "Dhruv Bhutani",
+        "body": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why\nEmulation is a fascinating side quest in the gaming world that's been gaining popularity and momentum lately. I've been dabbling in it since I was a teenager, and it's taken me down some fascinating rabbit holes. For example, I could emulate the PlayStation on my potato PC back in 2002, but the Sega Saturn has always proven elusive.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.24,
+        "snippet": "Emulation is a fascinating side quest in the gaming world that's been gaining popularity and momentum lately. I've been dabbling in it since I was a teenager, and it's taken me down some fascinating rabbit holes. For example, I could emulate the PlayStation on my potato PC back in 2002, but the Sega Saturn has always proven elusive.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why",
+        "url": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+        "why_relevant": "XDA thread about The Sega Saturn is still the hardest console to emulate, and"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"why is there no app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"why is there no app\", especially about \"why there no app\"?",
+        "search_query": "\"why there no app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-10",
+  "range_to": "2026-12-10",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Most people don't overthink the ports they're plugging their storage devices into, and tend to plug devices like an external SSD into whichever one they can reach. On a desktop, that usually happens to be the front panel . In most cases, the rear I/O panel tends to sit against a wall or under a desk, so the front ports become the default for drives, phones, and anything that comes and goes. It see",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhinav Raj",
+          "body": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish\nMost people don't overthink the ports they're plugging their storage devices into, and tend to plug devices like an external SSD into whichever one they can reach. On a desktop, that usually happens to be the front panel . In most cases, the rear I/O panel tends to sit against a wall or under a desk, so the front ports become the default for drives, phones, and anything that comes and goes. It seems like a harmless habit, and for a keyboard or a flash drive, it usually is.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.24,
+          "snippet": "Most people don't overthink the ports they're plugging their storage devices into, and tend to plug devices like an external SSD into whichever one they can reach. On a desktop, that usually happens to be the front panel . In most cases, the rear I/O panel tends to sit against a wall or under a desk, so the front ports become the default for drives, phones, and anything that comes and goes. It see",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish",
+          "url": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/",
+          "why_relevant": "XDA thread about Your PC's front panel ports are probably its slowest, and it"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Your PC's front panel ports are probably its slowest, and it's why your external SSD feels sluggish",
+      "url": "https://www.xda-developers.com/your-pcs-front-panel-ports-are-probably-its-slowest-and-its-why-your-external-ssd-feels-sluggish/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Emulation is a fascinating side quest in the gaming world that's been gaining popularity and momentum lately. I've been dabbling in it since I was a teenager, and it's taken me down some fascinating rabbit holes. For example, I could emulate the PlayStation on my potato PC back in 2002, but the Sega Saturn has always proven elusive.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Dhruv Bhutani",
+          "body": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why\nEmulation is a fascinating side quest in the gaming world that's been gaining popularity and momentum lately. I've been dabbling in it since I was a teenager, and it's taken me down some fascinating rabbit holes. For example, I could emulate the PlayStation on my potato PC back in 2002, but the Sega Saturn has always proven elusive.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.24,
+          "snippet": "Emulation is a fascinating side quest in the gaming world that's been gaining popularity and momentum lately. I've been dabbling in it since I was a teenager, and it's taken me down some fascinating rabbit holes. For example, I could emulate the PlayStation on my potato PC back in 2002, but the Sega Saturn has always proven elusive.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why",
+          "url": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/",
+          "why_relevant": "XDA thread about The Sega Saturn is still the hardest console to emulate, and"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The Sega Saturn is still the hardest console to emulate, and its two CPUs are why",
+      "url": "https://www.xda-developers.com/sega-saturn-hardest-console-to-emulate-two-cpus/"
+    }
+  ],
+  "topic": "\"why is there no app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

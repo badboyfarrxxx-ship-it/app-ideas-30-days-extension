@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Score these JBL wireless headphones with 76 hours of battery for just $45"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-10T02:47:55.895663+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "XDA Deals Desk",
+        "body": "Score these JBL wireless headphones with 76 hours of battery for just $45\nBattery life is what separates a good travel headset from one that dies halfway through a flight. If you want comfortable over-ear headphones for long trips and daily commutes without paying a premium, this is a pair worth a look.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.24,
+        "snippet": "Battery life is what separates a good travel headset from one that dies halfway through a flight. If you want comfortable over-ear headphones for long trips and daily commutes without paying a premium, this is a pair worth a look.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Score these JBL wireless headphones with 76 hours of battery for just $45",
+        "url": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+        "why_relevant": "XDA thread about Score these JBL wireless headphones with 76 hours of battery"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"any good app for\", especially about \"any app for\"?",
+        "search_query": "\"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-10",
+  "range_to": "2026-12-10",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Battery life is what separates a good travel headset from one that dies halfway through a flight. If you want comfortable over-ear headphones for long trips and daily commutes without paying a premium, this is a pair worth a look.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "XDA Deals Desk",
+          "body": "Score these JBL wireless headphones with 76 hours of battery for just $45\nBattery life is what separates a good travel headset from one that dies halfway through a flight. If you want comfortable over-ear headphones for long trips and daily commutes without paying a premium, this is a pair worth a look.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.24,
+          "snippet": "Battery life is what separates a good travel headset from one that dies halfway through a flight. If you want comfortable over-ear headphones for long trips and daily commutes without paying a premium, this is a pair worth a look.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Score these JBL wireless headphones with 76 hours of battery for just $45",
+          "url": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/",
+          "why_relevant": "XDA thread about Score these JBL wireless headphones with 76 hours of battery"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Score these JBL wireless headphones with 76 hours of battery for just $45",
+      "url": "https://www.xda-developers.com/jbl-tune-730bt-2026-is-45-off-and-its-battery-is-rated-for-up-to-76-hours/"
+    }
+  ],
+  "topic": "\"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
