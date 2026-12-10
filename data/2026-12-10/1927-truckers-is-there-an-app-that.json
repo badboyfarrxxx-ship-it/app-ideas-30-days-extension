@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "You no longer have to wait for Claude Duet as Anthropic expands access"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-10T19:27:33.483150+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Patrick O'Rourke",
+        "body": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back\nI've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, though. Whether I'm on my MacBook Pro or Windows 11 PC, Spotify's dedicated desktop app is frequently laggy, and in some cases, it outright crashes, especially if I'm coming back to the app after my computer has gone to sleep.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.24,
+        "snippet": "I've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, though. Whether I'm on my MacBook Pro or Windows 11 PC, Spotify's dedicated desktop app is frequently laggy, and in some cases, it outright crashes, especi",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back",
+        "url": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+        "why_relevant": "XDA thread about I replaced Spotify's bloated desktop app with this open-sour"
+      },
+      {
+        "author": "Rich Edmonds",
+        "body": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having\nThere's something about using a tablet or smart home display to interact with Home Assistant and all your connected hardware. By default, Home Assistant ships with some dashboards that are best suited to desktop use. They are okay on mobile, but they can be downright terrible on smaller displays. That's what I found with the Sonoff NSPanel Pro Gen2, and the same can be said for a tablet, where there's plenty of wasted space. That's where custom dashboard cards come into play.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.24,
+        "snippet": "There's something about using a tablet or smart home display to interact with Home Assistant and all your connected hardware. By default, Home Assistant ships with some dashboards that are best suited to desktop use. They are okay on mobile, but they can be downright terrible on smaller displays. That's what I found with the Sonoff NSPanel Pro Gen2, and the same can be said for a tablet, where the",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having",
+        "url": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+        "why_relevant": "XDA thread about 6 Home Assistant dashboard cards that made the display and t"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "You no longer have to wait for Claude Duet as Anthropic expands access\nIf you're a big fan of Anthropic's services, there's a good chance you already know about Claude Duet. You'll also know that getting access to Claude Duet involved signing up to a waitlist, and that's if your country was even supported in the first place.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.24,
+        "snippet": "If you're a big fan of Anthropic's services, there's a good chance you already know about Claude Duet. You'll also know that getting access to Claude Duet involved signing up to a waitlist, and that's if your country was even supported in the first place.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "You no longer have to wait for Claude Duet as Anthropic expands access",
+        "url": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+        "why_relevant": "XDA thread about You no longer have to wait for Claude Duet as Anthropic expa"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\", especially about truckers \"is there app that\"?",
+        "search_query": "truckers \"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-10",
+  "range_to": "2026-12-10",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, though. Whether I'm on my MacBook Pro or Windows 11 PC, Spotify's dedicated desktop app is frequently laggy, and in some cases, it outright crashes, especi",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick O'Rourke",
+          "body": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back\nI've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, though. Whether I'm on my MacBook Pro or Windows 11 PC, Spotify's dedicated desktop app is frequently laggy, and in some cases, it outright crashes, especially if I'm coming back to the app after my computer has gone to sleep.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.24,
+          "snippet": "I've been a Spotify user for what feels like forever. As frustrating as the music streaming app's UI can be, I know it like the back of my hand, and I have several custom playlists I don't want to move to Apple Music. One issue drives me crazy, though. Whether I'm on my MacBook Pro or Windows 11 PC, Spotify's dedicated desktop app is frequently laggy, and in some cases, it outright crashes, especi",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back",
+          "url": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/",
+          "why_relevant": "XDA thread about I replaced Spotify's bloated desktop app with this open-sour"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced Spotify's bloated desktop app with this open-source alternative, and I'm not going back",
+      "url": "https://www.xda-developers.com/i-replaced-spotify-bloated-desktop-app-with-open-source-alternative-not-going-back/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "There's something about using a tablet or smart home display to interact with Home Assistant and all your connected hardware. By default, Home Assistant ships with some dashboards that are best suited to desktop use. They are okay on mobile, but they can be downright terrible on smaller displays. That's what I found with the Sonoff NSPanel Pro Gen2, and the same can be said for a tablet, where the",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Rich Edmonds",
+          "body": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having\nThere's something about using a tablet or smart home display to interact with Home Assistant and all your connected hardware. By default, Home Assistant ships with some dashboards that are best suited to desktop use. They are okay on mobile, but they can be downright terrible on smaller displays. That's what I found with the Sonoff NSPanel Pro Gen2, and the same can be said for a tablet, where there's plenty of wasted space. That's where custom dashboard cards come into play.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.24,
+          "snippet": "There's something about using a tablet or smart home display to interact with Home Assistant and all your connected hardware. By default, Home Assistant ships with some dashboards that are best suited to desktop use. They are okay on mobile, but they can be downright terrible on smaller displays. That's what I found with the Sonoff NSPanel Pro Gen2, and the same can be said for a tablet, where the",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having",
+          "url": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/",
+          "why_relevant": "XDA thread about 6 Home Assistant dashboard cards that made the display and t"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "6 Home Assistant dashboard cards that made the display and tablet on my wall worth having",
+      "url": "https://www.xda-developers.com/home-assistant-dashboard-cards-that-made-the-display-on-my-wall-worth-having/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "If you're a big fan of Anthropic's services, there's a good chance you already know about Claude Duet. You'll also know that getting access to Claude Duet involved signing up to a waitlist, and that's if your country was even supported in the first place.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "You no longer have to wait for Claude Duet as Anthropic expands access\nIf you're a big fan of Anthropic's services, there's a good chance you already know about Claude Duet. You'll also know that getting access to Claude Duet involved signing up to a waitlist, and that's if your country was even supported in the first place.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.24,
+          "snippet": "If you're a big fan of Anthropic's services, there's a good chance you already know about Claude Duet. You'll also know that getting access to Claude Duet involved signing up to a waitlist, and that's if your country was even supported in the first place.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "You no longer have to wait for Claude Duet as Anthropic expands access",
+          "url": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+          "why_relevant": "XDA thread about You no longer have to wait for Claude Duet as Anthropic expa"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "You no longer have to wait for Claude Duet as Anthropic expands access",
+      "url": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
