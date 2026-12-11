@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:reddit.com",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I made Claude Code talk like a caveman, and it's way more practical than you think"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-11T10:15:41.782906+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ty Sherback",
+        "body": "I made Claude Code talk like a caveman, and it's way more practical than you think\nFor the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just a collection of static pages and has some technical components that would've taken me far too long to figure out on my own. Sometimes it's nice when Claude explains how it works to me, but other times I don't really care, and I'd like it to just tell me what the status was, what changed, and how it looks now.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.24,
+        "snippet": "For the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just a collection of static pages and has some technical components that would've taken me far too long to figure out on my own. Sometimes it's nice when",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I made Claude Code talk like a caveman, and it's way more practical than you think",
+        "url": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+        "why_relevant": "XDA thread about I made Claude Code talk like a caveman, and it's way more pr"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:reddit.com",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:reddit.com?",
+        "search_query": "site:reddit.com",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-11",
+  "range_to": "2026-12-11",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "For the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just a collection of static pages and has some technical components that would've taken me far too long to figure out on my own. Sometimes it's nice when",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "I made Claude Code talk like a caveman, and it's way more practical than you think\nFor the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just a collection of static pages and has some technical components that would've taken me far too long to figure out on my own. Sometimes it's nice when Claude explains how it works to me, but other times I don't really care, and I'd like it to just tell me what the status was, what changed, and how it looks now.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.24,
+          "snippet": "For the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just a collection of static pages and has some technical components that would've taken me far too long to figure out on my own. Sometimes it's nice when",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I made Claude Code talk like a caveman, and it's way more practical than you think",
+          "url": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+          "why_relevant": "XDA thread about I made Claude Code talk like a caveman, and it's way more pr"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I made Claude Code talk like a caveman, and it's way more practical than you think",
+      "url": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/"
+    }
+  ],
+  "topic": "site:reddit.com",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
