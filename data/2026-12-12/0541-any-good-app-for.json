@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-12T05:41:27.559039+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Anurag Singh",
+        "body": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel\nI've lost count of how many times I've uploaded a messy Excel spreadsheet to ChatGPT and asked it to clean up the data. From fixing inconsistent date formats to combining sales reports from multiple sources, AI has saved me hours of manual work. However, much of the data I work with comes from the same sources every week or month, and I often find myself giving ChatGPT the same set of instructions over and over again.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-11",
+        "relevance_hint": 0.24,
+        "snippet": "I've lost count of how many times I've uploaded a messy Excel spreadsheet to ChatGPT and asked it to clean up the data. From fixing inconsistent date formats to combining sales reports from multiple sources, AI has saved me hours of manual work. However, much of the data I work with comes from the same sources every week or month, and I often find myself giving ChatGPT the same set of instructions",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel",
+        "url": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+        "why_relevant": "XDA thread about Power Query cleans messy data better than any AI tool I've t"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"any good app for\", especially about \"any app for\"?",
+        "search_query": "\"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-12",
+  "range_to": "2026-12-12",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I've lost count of how many times I've uploaded a messy Excel spreadsheet to ChatGPT and asked it to clean up the data. From fixing inconsistent date formats to combining sales reports from multiple sources, AI has saved me hours of manual work. However, much of the data I work with comes from the same sources every week or month, and I often find myself giving ChatGPT the same set of instructions",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Anurag Singh",
+          "body": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel\nI've lost count of how many times I've uploaded a messy Excel spreadsheet to ChatGPT and asked it to clean up the data. From fixing inconsistent date formats to combining sales reports from multiple sources, AI has saved me hours of manual work. However, much of the data I work with comes from the same sources every week or month, and I often find myself giving ChatGPT the same set of instructions over and over again.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-11",
+          "relevance_hint": 0.24,
+          "snippet": "I've lost count of how many times I've uploaded a messy Excel spreadsheet to ChatGPT and asked it to clean up the data. From fixing inconsistent date formats to combining sales reports from multiple sources, AI has saved me hours of manual work. However, much of the data I work with comes from the same sources every week or month, and I often find myself giving ChatGPT the same set of instructions",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel",
+          "url": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/",
+          "why_relevant": "XDA thread about Power Query cleans messy data better than any AI tool I've t"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Power Query cleans messy data better than any AI tool I've tried, and it's already inside Excel",
+      "url": "https://www.xda-developers.com/power-query-cleans-messy-data-better-ai-tool-tried-inside-excel/"
+    }
+  ],
+  "topic": "\"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
