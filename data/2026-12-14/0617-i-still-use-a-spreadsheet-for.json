@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I still use a spreadsheet for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-14T06:17:36.541230+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Abhishek Kumar Mishra",
+        "body": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly\nTailscale is a common name in home labbing because it makes one complex aspect of the hobby extremely simple. I detest networking and don't like playing with reverse proxies. When I first found out about Tailscale, it felt like the solution that every beginner desperately needed for their home servers. All I did was install the tool on a device, connect it to my account, and it became accessible on my private Tailnet. I went on to add more SBCs , laptops, and thin clients, and they could all talk to each other securely.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+        "local_rank_score": 0.314,
+        "local_relevance": 0.11,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-13",
+        "relevance_hint": 0.5,
+        "snippet": "Tailscale is a common name in home labbing because it makes one complex aspect of the hobby extremely simple. I detest networking and don't like playing with reverse proxies. When I first found out about Tailscale, it felt like the solution that every beginner desperately needed for their home servers. All I did was install the tool on a device, connect it to my account, and it became accessible o",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly",
+        "url": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+        "why_relevant": "XDA thread about I still use Tailscale, but Cloudflare Tunnels is how I share"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I still use a spreadsheet for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I still use a spreadsheet for\", especially about \"i still spreadsheet for\"?",
+        "search_query": "\"i still spreadsheet for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-14",
+  "range_to": "2026-12-14",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+      "local_relevance": 0.11,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 10.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Tailscale is a common name in home labbing because it makes one complex aspect of the hobby extremely simple. I detest networking and don't like playing with reverse proxies. When I first found out about Tailscale, it felt like the solution that every beginner desperately needed for their home servers. All I did was install the tool on a device, connect it to my account, and it became accessible o",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhishek Kumar Mishra",
+          "body": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly\nTailscale is a common name in home labbing because it makes one complex aspect of the hobby extremely simple. I detest networking and don't like playing with reverse proxies. When I first found out about Tailscale, it felt like the solution that every beginner desperately needed for their home servers. All I did was install the tool on a device, connect it to my account, and it became accessible on my private Tailnet. I went on to add more SBCs , laptops, and thin clients, and they could all talk to each other securely.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+          "local_rank_score": 0.314,
+          "local_relevance": 0.11,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-13",
+          "relevance_hint": 0.5,
+          "snippet": "Tailscale is a common name in home labbing because it makes one complex aspect of the hobby extremely simple. I detest networking and don't like playing with reverse proxies. When I first found out about Tailscale, it felt like the solution that every beginner desperately needed for their home servers. All I did was install the tool on a device, connect it to my account, and it became accessible o",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly",
+          "url": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/",
+          "why_relevant": "XDA thread about I still use Tailscale, but Cloudflare Tunnels is how I share"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly",
+      "url": "https://www.xda-developers.com/i-use-cloudflare-tunnels-to-share-my-self-hosted-apps-publicly/"
+    }
+  ],
+  "topic": "\"I still use a spreadsheet for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

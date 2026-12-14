@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"sick of\" app subscription",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I thought this was another file-sharing app, until I discovered what else it could do"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/bleachbit-replaced-ccleaner"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/bleachbit-replaced-ccleaner"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-14T06:17:34.662037+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "I thought this was another file-sharing app, until I discovered what else it could do\nI'm always looking for new tools that make moving files between my devices less of a hassle. I've been using LocalSend and Blip for a while, so I wasn't actively looking for another alternative. But when I came across FileApex, I decided to give it a try. At first, it looked like another file-sharing utility , but spending some time with it revealed a lot more going on beneath the surface.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-14",
+        "relevance_hint": 0.24,
+        "snippet": "I'm always looking for new tools that make moving files between my devices less of a hassle. I've been using LocalSend and Blip for a while, so I wasn't actively looking for another alternative. But when I came across FileApex, I decided to give it a try. At first, it looked like another file-sharing utility , but spending some time with it revealed a lot more going on beneath the surface.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I thought this was another file-sharing app, until I discovered what else it could do",
+        "url": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+        "why_relevant": "XDA thread about I thought this was another file-sharing app, until I discove"
+      },
+      {
+        "author": "Korbin Brown",
+        "body": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good\nFor a long time, CCleaner was one of the first apps I'd install on any Windows PC. It made its way onto all my fresh Windows installs and any family member's PC I was troubleshooting or cleaning up. It's safe to say I loved the program. Over time, though, I noticed it slowly changing into the type of app I'd ordinarily avoid. Extra tools (bloat) , upgrade nags, and background activity were all unwelcomed changes.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-13",
+        "relevance_hint": 0.24,
+        "snippet": "For a long time, CCleaner was one of the first apps I'd install on any Windows PC. It made its way onto all my fresh Windows installs and any family member's PC I was troubleshooting or cleaning up. It's safe to say I loved the program. Over time, though, I noticed it slowly changing into the type of app I'd ordinarily avoid. Extra tools (bloat) , upgrade nags, and background activity were all unw",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good",
+        "url": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+        "why_relevant": "XDA thread about This lightweight, open-source Windows cleaner made me ditch"
+      },
+      {
+        "author": "Ayush Pande",
+        "body": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at\nAsk any tinkerer about their favorite microcontroller for DIY projects, and the name ESP32 is bound to crop up in the conversation at some point. After all, the ESP32 is not only cheaper than its rivals, but it also packs more firepower and connectivity options than comparable boards. And that\u2019s before you include the beginner-friendly ESPHome app that lets you design all sorts of cool projects with this microcontroller using simple YAML syntax.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-13",
+        "relevance_hint": 0.24,
+        "snippet": "Ask any tinkerer about their favorite microcontroller for DIY projects, and the name ESP32 is bound to crop up in the conversation at some point. After all, the ESP32 is not only cheaper than its rivals, but it also packs more firepower and connectivity options than comparable boards. And that\u2019s before you include the beginner-friendly ESPHome app that lets you design all sorts of cool projects wi",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at",
+        "url": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+        "why_relevant": "XDA thread about 4 cheap ESP32 boards I keep in a drawer, and the one job eac"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"sick of\" app subscription",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"sick of\" app subscription?",
+        "search_query": "\"sick of\" app subscription",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-14",
+  "range_to": "2026-12-14",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I'm always looking for new tools that make moving files between my devices less of a hassle. I've been using LocalSend and Blip for a while, so I wasn't actively looking for another alternative. But when I came across FileApex, I decided to give it a try. At first, it looked like another file-sharing utility , but spending some time with it revealed a lot more going on beneath the surface.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "I thought this was another file-sharing app, until I discovered what else it could do\nI'm always looking for new tools that make moving files between my devices less of a hassle. I've been using LocalSend and Blip for a while, so I wasn't actively looking for another alternative. But when I came across FileApex, I decided to give it a try. At first, it looked like another file-sharing utility , but spending some time with it revealed a lot more going on beneath the surface.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-14",
+          "relevance_hint": 0.24,
+          "snippet": "I'm always looking for new tools that make moving files between my devices less of a hassle. I've been using LocalSend and Blip for a while, so I wasn't actively looking for another alternative. But when I came across FileApex, I decided to give it a try. At first, it looked like another file-sharing utility , but spending some time with it revealed a lot more going on beneath the surface.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I thought this was another file-sharing app, until I discovered what else it could do",
+          "url": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/",
+          "why_relevant": "XDA thread about I thought this was another file-sharing app, until I discove"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I thought this was another file-sharing app, until I discovered what else it could do",
+      "url": "https://www.xda-developers.com/thought-this-another-file-sharing-app-until-discovered-what-else-could-do/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/bleachbit-replaced-ccleaner",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "For a long time, CCleaner was one of the first apps I'd install on any Windows PC. It made its way onto all my fresh Windows installs and any family member's PC I was troubleshooting or cleaning up. It's safe to say I loved the program. Over time, though, I noticed it slowly changing into the type of app I'd ordinarily avoid. Extra tools (bloat) , upgrade nags, and background activity were all unw",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good\nFor a long time, CCleaner was one of the first apps I'd install on any Windows PC. It made its way onto all my fresh Windows installs and any family member's PC I was troubleshooting or cleaning up. It's safe to say I loved the program. Over time, though, I noticed it slowly changing into the type of app I'd ordinarily avoid. Extra tools (bloat) , upgrade nags, and background activity were all unwelcomed changes.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-13",
+          "relevance_hint": 0.24,
+          "snippet": "For a long time, CCleaner was one of the first apps I'd install on any Windows PC. It made its way onto all my fresh Windows installs and any family member's PC I was troubleshooting or cleaning up. It's safe to say I loved the program. Over time, though, I noticed it slowly changing into the type of app I'd ordinarily avoid. Extra tools (bloat) , upgrade nags, and background activity were all unw",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good",
+          "url": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/",
+          "why_relevant": "XDA thread about This lightweight, open-source Windows cleaner made me ditch"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "This lightweight, open-source Windows cleaner made me ditch CCleaner for good",
+      "url": "https://www.xda-developers.com/bleachbit-replaced-ccleaner/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Ask any tinkerer about their favorite microcontroller for DIY projects, and the name ESP32 is bound to crop up in the conversation at some point. After all, the ESP32 is not only cheaper than its rivals, but it also packs more firepower and connectivity options than comparable boards. And that\u2019s before you include the beginner-friendly ESPHome app that lets you design all sorts of cool projects wi",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ayush Pande",
+          "body": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at\nAsk any tinkerer about their favorite microcontroller for DIY projects, and the name ESP32 is bound to crop up in the conversation at some point. After all, the ESP32 is not only cheaper than its rivals, but it also packs more firepower and connectivity options than comparable boards. And that\u2019s before you include the beginner-friendly ESPHome app that lets you design all sorts of cool projects with this microcontroller using simple YAML syntax.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-13",
+          "relevance_hint": 0.24,
+          "snippet": "Ask any tinkerer about their favorite microcontroller for DIY projects, and the name ESP32 is bound to crop up in the conversation at some point. After all, the ESP32 is not only cheaper than its rivals, but it also packs more firepower and connectivity options than comparable boards. And that\u2019s before you include the beginner-friendly ESPHome app that lets you design all sorts of cool projects wi",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at",
+          "url": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/",
+          "why_relevant": "XDA thread about 4 cheap ESP32 boards I keep in a drawer, and the one job eac"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "4 cheap ESP32 boards I keep in a drawer, and the one job each of them is best at",
+      "url": "https://www.xda-developers.com/4-cheap-esp32-boards-i-keep-in-a-drawer-and-the-one-job-each-of-them-is-best-at/"
+    }
+  ],
+  "topic": "\"sick of\" app subscription",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
