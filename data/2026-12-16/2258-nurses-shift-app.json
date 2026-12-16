@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "nurses shift app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-16T22:58:43.141746+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "XDA Deals Desk",
+        "body": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly\nKeyboard shortcuts only go so far when you're switching between a game, a chat app, and a streaming scene at the same time. A row of physical buttons you can map to your most-used actions takes some of that load off.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+        "local_rank_score": 0.341,
+        "local_relevance": 0.14,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-16",
+        "relevance_hint": 0.24,
+        "snippet": "Keyboard shortcuts only go so far when you're switching between a game, a chat app, and a streaming scene at the same time. A row of physical buttons you can map to your most-used actions takes some of that load off.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly",
+        "url": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+        "why_relevant": "XDA thread about Elgato's Stream Deck brings 15 programmable keys for easy ac"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive\nWhen I first started building my home lab, I installed almost every popular self-hosted app that caught my attention. However, as my Docker stack grew, so did its resource consumption. Containers took a long time to respond, memory usage remained high, and even routine tasks felt sluggish.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-16",
+        "relevance_hint": 0.24,
+        "snippet": "When I first started building my home lab, I installed almost every popular self-hosted app that caught my attention. However, as my Docker stack grew, so did its resource consumption. Containers took a long time to respond, memory usage remained high, and even routine tasks felt sluggish.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive",
+        "url": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+        "why_relevant": "XDA thread about I uninstalled these 5 'essential' apps from my home lab; the"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "nurses shift app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to nurses shift app?",
+        "search_query": "nurses shift app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-16",
+  "range_to": "2026-12-16",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+      "local_relevance": 0.14,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.799999999999997,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Keyboard shortcuts only go so far when you're switching between a game, a chat app, and a streaming scene at the same time. A row of physical buttons you can map to your most-used actions takes some of that load off.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "XDA Deals Desk",
+          "body": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly\nKeyboard shortcuts only go so far when you're switching between a game, a chat app, and a streaming scene at the same time. A row of physical buttons you can map to your most-used actions takes some of that load off.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+          "local_rank_score": 0.341,
+          "local_relevance": 0.14,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-16",
+          "relevance_hint": 0.24,
+          "snippet": "Keyboard shortcuts only go so far when you're switching between a game, a chat app, and a streaming scene at the same time. A row of physical buttons you can map to your most-used actions takes some of that load off.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly",
+          "url": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/",
+          "why_relevant": "XDA thread about Elgato's Stream Deck brings 15 programmable keys for easy ac"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Elgato's Stream Deck brings 15 programmable keys for easy access to powerful macros on the fly",
+      "url": "https://www.xda-developers.com/elgato-stream-deck-scissor-keys-drops-to-9999-50-off/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "When I first started building my home lab, I installed almost every popular self-hosted app that caught my attention. However, as my Docker stack grew, so did its resource consumption. Containers took a long time to respond, memory usage remained high, and even routine tasks felt sluggish.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive\nWhen I first started building my home lab, I installed almost every popular self-hosted app that caught my attention. However, as my Docker stack grew, so did its resource consumption. Containers took a long time to respond, memory usage remained high, and even routine tasks felt sluggish.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-16",
+          "relevance_hint": 0.24,
+          "snippet": "When I first started building my home lab, I installed almost every popular self-hosted app that caught my attention. However, as my Docker stack grew, so did its resource consumption. Containers took a long time to respond, memory usage remained high, and even routine tasks felt sluggish.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive",
+          "url": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/",
+          "why_relevant": "XDA thread about I uninstalled these 5 'essential' apps from my home lab; the"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I uninstalled these 5 'essential' apps from my home lab; the speed boost was massive",
+      "url": "https://www.xda-developers.com/uninstalled-these-essential-apps-from-my-home-lab-the-speed-boost-was-massive/"
+    }
+  ],
+  "topic": "nurses shift app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
