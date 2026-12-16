@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-16T03:37:33.731628+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ayush Pande",
+        "body": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again\nIf there\u2019s one thing I\u2019ve learned after experimenting with AI tools over the last couple of months, it\u2019s that locally-hosted models are perfectly capable of replacing their subscription-heavy, cloud-based counterparts for most of my productivity tasks. Large language models, for example, can help with my troubleshooting, research, and coding needs once I feed my notes and project files into them. On the image editing front, combining Krita with certain AI models and generative plugins was all I needed to get rid of Photoshop\u2019s premium subscription.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+        "local_rank_score": 0.392,
+        "local_relevance": 0.23,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.37,
+        "snippet": "If there\u2019s one thing I\u2019ve learned after experimenting with AI tools over the last couple of months, it\u2019s that locally-hosted models are perfectly capable of replacing their subscription-heavy, cloud-based counterparts for most of my productivity tasks. Large language models, for example, can help with my troubleshooting, research, and coding needs once I feed my notes and project files into them.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again",
+        "url": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+        "why_relevant": "XDA thread about I run my own speech-to-text on an old GPU, and I'm never pay"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"is there an app that\", especially about \"is there app that\"?",
+        "search_query": "\"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-16",
+  "range_to": "2026-12-16",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 18.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If there\u2019s one thing I\u2019ve learned after experimenting with AI tools over the last couple of months, it\u2019s that locally-hosted models are perfectly capable of replacing their subscription-heavy, cloud-based counterparts for most of my productivity tasks. Large language models, for example, can help with my troubleshooting, research, and coding needs once I feed my notes and project files into them.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ayush Pande",
+          "body": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again\nIf there\u2019s one thing I\u2019ve learned after experimenting with AI tools over the last couple of months, it\u2019s that locally-hosted models are perfectly capable of replacing their subscription-heavy, cloud-based counterparts for most of my productivity tasks. Large language models, for example, can help with my troubleshooting, research, and coding needs once I feed my notes and project files into them. On the image editing front, combining Krita with certain AI models and generative plugins was all I needed to get rid of Photoshop\u2019s premium subscription.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+          "local_rank_score": 0.392,
+          "local_relevance": 0.23,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.37,
+          "snippet": "If there\u2019s one thing I\u2019ve learned after experimenting with AI tools over the last couple of months, it\u2019s that locally-hosted models are perfectly capable of replacing their subscription-heavy, cloud-based counterparts for most of my productivity tasks. Large language models, for example, can help with my troubleshooting, research, and coding needs once I feed my notes and project files into them.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again",
+          "url": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/",
+          "why_relevant": "XDA thread about I run my own speech-to-text on an old GPU, and I'm never pay"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I run my own speech-to-text on an old GPU, and I'm never paying per minute for transcription again",
+      "url": "https://www.xda-developers.com/i-run-my-own-speech-to-text-on-an-old-gpu-and-im-never-paying-per-minute-for-transcription-again/"
+    }
+  ],
+  "topic": "\"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
