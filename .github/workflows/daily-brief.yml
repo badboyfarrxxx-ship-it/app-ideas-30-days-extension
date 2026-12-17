@@ -147,6 +147,51 @@ jobs:
           fi
           echo "Gemini API key is present."
 
+      - name: Checkout target ideas repo (for already-surfaced list)
+        # Synthesis needs the ledger + open briefs up front so the
+        # prompt can tell Gemini what not to pick again. The later
+        # checkout step re-clones clean for the PR steps. Best-effort:
+        # if this fails, synthesis runs without the list, as before.
+        if: steps.brief.outputs.have_brief == 'true'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.IDEAS_REPO }}
+          token: ${{ secrets.PAT_TOKEN }}
+          path: ideas-repo
+          fetch-depth: 1
+
+      - name: Collect already-surfaced titles for the prompt
+        # Same fetch as the repeat gate below (open briefs except
+        # today's own branch), rendered as a do-not-pick-again block
+        # by seen_titles.py. Best-effort: any failure leaves an empty
+        # file and the prompt is unchanged.
+        if: steps.brief.outputs.have_brief == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          set -euo pipefail
+          DAY="${{ steps.brief.outputs.day }}"
+          mkdir -p /tmp/open-briefs
+          for ref in $(gh pr list --repo "${{ env.IDEAS_REPO }}" --state open \
+              --json headRefName --jq '.[].headRefName'); do
+            case "$ref" in
+              "ideas/${DAY}") continue ;;
+            esac
+            date="${ref#ideas/}"
+            if gh api "repos/${{ env.IDEAS_REPO }}/contents/ideas/${date}/ideas.md?ref=${ref}" \
+                --jq '.content' | base64 -d > "/tmp/open-briefs/${date}.md" 2>/dev/null; then
+              echo "Fetched open brief ${ref}."
+            else
+              echo "::warning::Could not fetch ideas.md from ${ref}; ledger-only list for that brief."
+            fi
+          done
+          uv run --frozen python3 skills/idea-ledger/scripts/seen_titles.py \
+            --ledger ideas-repo/ledger.csv \
+            --open-briefs-dir /tmp/open-briefs \
+            --out "$RUNNER_TEMP/seen-titles.md"
+
       - name: Synthesize ranked ideas with Gemini
         id: gemini
         if: steps.brief.outputs.have_brief == 'true'
@@ -292,6 +337,12 @@ jobs:
             echo ""
             cat brief.md
           } >> "$RUNNER_TEMP/synth-prompt.txt"
+          if [ -s "$RUNNER_TEMP/seen-titles.md" ]; then
+            {
+              echo ""
+              cat "$RUNNER_TEMP/seen-titles.md"
+            } >> "$RUNNER_TEMP/synth-prompt.txt"
+          fi
           python3 - <<'PY'
           import json, os, sys, time, urllib.error, urllib.request
 
