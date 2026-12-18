@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "electricians app for quotes",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Vibe coding has made building apps easy, but owning them is another story"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-18T14:51:11.692586+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "Vibe coding has made building apps easy, but owning them is another story\nWhen Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens after an AI-generated app leaves the prompt window.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.24,
+        "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Vibe coding has made building apps easy, but owning them is another story",
+        "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+        "why_relevant": "XDA thread about Vibe coding has made building apps easy, but owning them is"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "electricians app for quotes",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to electricians app for quotes, especially about electricians app quotes?",
+        "search_query": "electricians app quotes",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-18",
+  "range_to": "2026-12-18",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "Vibe coding has made building apps easy, but owning them is another story\nWhen Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens after an AI-generated app leaves the prompt window.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.24,
+          "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Vibe coding has made building apps easy, but owning them is another story",
+          "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+          "why_relevant": "XDA thread about Vibe coding has made building apps easy, but owning them is"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Vibe coding has made building apps easy, but owning them is another story",
+      "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/"
+    }
+  ],
+  "topic": "electricians app for quotes",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

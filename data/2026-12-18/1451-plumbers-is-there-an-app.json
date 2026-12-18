@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "plumbers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Reseating my RAM was a huge mistake - here's why"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Vibe coding has made building apps easy, but owning them is another story"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Self-hosting these 5 services made me realize the importance of cloud software"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-18T14:51:12.761260+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ty Sherback",
+        "body": "Reseating my RAM was a huge mistake - here's why\nPC building is quite simple when you boil it down to its fundamentals. You have core components, and those core components really only go together one way. However, there are a lot of things in a PC build that can be done incorrectly without rendering the build completely non-functional, and RAM installation is closer to the former than the latter; you have to have the right standard of memory and put the sticks in the correct slots on your motherboard. Simple, right?",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.24,
+        "snippet": "PC building is quite simple when you boil it down to its fundamentals. You have core components, and those core components really only go together one way. However, there are a lot of things in a PC build that can be done incorrectly without rendering the build completely non-functional, and RAM installation is closer to the former than the latter; you have to have the right standard of memory and",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Reseating my RAM was a huge mistake - here's why",
+        "url": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+        "why_relevant": "XDA thread about Reseating my RAM was a huge mistake - here's why"
+      },
+      {
+        "author": "Brian Burgess",
+        "body": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it\nIf you want smooth motion in fast action on your TV, use the settings on your TV and connected devices that support it. But you may be missing one setting on your Shield TV that can help fix uneven motion. The match frame rate setting matches the TV's refresh rate to the video you watch on the Nvidia Shield TV Pro . It helps reduce stutter in smooth camera pan scenes.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.24,
+        "snippet": "If you want smooth motion in fast action on your TV, use the settings on your TV and connected devices that support it. But you may be missing one setting on your Shield TV that can help fix uneven motion. The match frame rate setting matches the TV's refresh rate to the video you watch on the Nvidia Shield TV Pro . It helps reduce stutter in smooth camera pan scenes.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it",
+        "url": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+        "why_relevant": "XDA thread about The Nvidia Shield TV has a frame rate matching setting, and"
+      },
+      {
+        "author": "Yash Patel",
+        "body": "Vibe coding has made building apps easy, but owning them is another story\nWhen Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens after an AI-generated app leaves the prompt window.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.24,
+        "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Vibe coding has made building apps easy, but owning them is another story",
+        "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+        "why_relevant": "XDA thread about Vibe coding has made building apps easy, but owning them is"
+      },
+      {
+        "author": "Yash Patel",
+        "body": "Self-hosting these 5 services made me realize the importance of cloud software\nSelf-hosting is a hobby that has opened the door to countless productivity possibilities for me. I've been running my own applications for years, and I always enjoy experimenting with my self-hosted stack to see how much I can move away from traditional software subscriptions. There have even been periods when I went all-in on self-hosting , trying to find a self-hosted alternative for almost everything I used. But that enthusiasm also came with a few reality checks. Some services made me appreciate just how much convenience cloud-based software brings to everyday workflows.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.24,
+        "snippet": "Self-hosting is a hobby that has opened the door to countless productivity possibilities for me. I've been running my own applications for years, and I always enjoy experimenting with my self-hosted stack to see how much I can move away from traditional software subscriptions. There have even been periods when I went all-in on self-hosting , trying to find a self-hosted alternative for almost ever",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Self-hosting these 5 services made me realize the importance of cloud software",
+        "url": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+        "why_relevant": "XDA thread about Self-hosting these 5 services made me realize the importance"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "plumbers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to plumbers \"is there an app\", especially about plumbers \"is there app\"?",
+        "search_query": "plumbers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-18",
+  "range_to": "2026-12-18",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "PC building is quite simple when you boil it down to its fundamentals. You have core components, and those core components really only go together one way. However, there are a lot of things in a PC build that can be done incorrectly without rendering the build completely non-functional, and RAM installation is closer to the former than the latter; you have to have the right standard of memory and",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "Reseating my RAM was a huge mistake - here's why\nPC building is quite simple when you boil it down to its fundamentals. You have core components, and those core components really only go together one way. However, there are a lot of things in a PC build that can be done incorrectly without rendering the build completely non-functional, and RAM installation is closer to the former than the latter; you have to have the right standard of memory and put the sticks in the correct slots on your motherboard. Simple, right?",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.24,
+          "snippet": "PC building is quite simple when you boil it down to its fundamentals. You have core components, and those core components really only go together one way. However, there are a lot of things in a PC build that can be done incorrectly without rendering the build completely non-functional, and RAM installation is closer to the former than the latter; you have to have the right standard of memory and",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Reseating my RAM was a huge mistake - here's why",
+          "url": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/",
+          "why_relevant": "XDA thread about Reseating my RAM was a huge mistake - here's why"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Reseating my RAM was a huge mistake - here's why",
+      "url": "https://www.xda-developers.com/reseating-ram-was-a-huge-mistake-heres-why/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "If you want smooth motion in fast action on your TV, use the settings on your TV and connected devices that support it. But you may be missing one setting on your Shield TV that can help fix uneven motion. The match frame rate setting matches the TV's refresh rate to the video you watch on the Nvidia Shield TV Pro . It helps reduce stutter in smooth camera pan scenes.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Brian Burgess",
+          "body": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it\nIf you want smooth motion in fast action on your TV, use the settings on your TV and connected devices that support it. But you may be missing one setting on your Shield TV that can help fix uneven motion. The match frame rate setting matches the TV's refresh rate to the video you watch on the Nvidia Shield TV Pro . It helps reduce stutter in smooth camera pan scenes.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.24,
+          "snippet": "If you want smooth motion in fast action on your TV, use the settings on your TV and connected devices that support it. But you may be missing one setting on your Shield TV that can help fix uneven motion. The match frame rate setting matches the TV's refresh rate to the video you watch on the Nvidia Shield TV Pro . It helps reduce stutter in smooth camera pan scenes.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it",
+          "url": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/",
+          "why_relevant": "XDA thread about The Nvidia Shield TV has a frame rate matching setting, and"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The Nvidia Shield TV has a frame rate matching setting, and there's a good reason to enable it",
+      "url": "https://www.xda-developers.com/nvidia-shield-tv-has-a-frame-rate-matching-setting-good-reason-to-enable-it/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "Vibe coding has made building apps easy, but owning them is another story\nWhen Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens after an AI-generated app leaves the prompt window.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.24,
+          "snippet": "When Andrej Karpathy coined \u201cvibe coding\u201d in February 2025, he described a way to build software and \u201cforget that the code even exists.\u201d Nine months later, Collins Dictionary named it Word of the Year. The term's rise makes sense: AI has changed how approachable app creation can feel. But experimenting with these tools, I've started wondering whether we're paying enough attention to what happens a",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Vibe coding has made building apps easy, but owning them is another story",
+          "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/",
+          "why_relevant": "XDA thread about Vibe coding has made building apps easy, but owning them is"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Vibe coding has made building apps easy, but owning them is another story",
+      "url": "https://www.xda-developers.com/vibe-coding-has-made-building-apps-easy-but-owning-them-is-another-story/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software",
+      "cluster_id": "cluster-4",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+            "native_rank": 4,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 4
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005208333333333333,
+      "snippet": "Self-hosting is a hobby that has opened the door to countless productivity possibilities for me. I've been running my own applications for years, and I always enjoy experimenting with my self-hosted stack to see how much I can move away from traditional software subscriptions. There have even been periods when I went all-in on self-hosting , trying to find a self-hosted alternative for almost ever",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "Self-hosting these 5 services made me realize the importance of cloud software\nSelf-hosting is a hobby that has opened the door to countless productivity possibilities for me. I've been running my own applications for years, and I always enjoy experimenting with my self-hosted stack to see how much I can move away from traditional software subscriptions. There have even been periods when I went all-in on self-hosting , trying to find a self-hosted alternative for almost everything I used. But that enthusiasm also came with a few reality checks. Some services made me appreciate just how much convenience cloud-based software brings to everyday workflows.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.24,
+          "snippet": "Self-hosting is a hobby that has opened the door to countless productivity possibilities for me. I've been running my own applications for years, and I always enjoy experimenting with my self-hosted stack to see how much I can move away from traditional software subscriptions. There have even been periods when I went all-in on self-hosting , trying to find a self-hosted alternative for almost ever",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Self-hosting these 5 services made me realize the importance of cloud software",
+          "url": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/",
+          "why_relevant": "XDA thread about Self-hosting these 5 services made me realize the importance"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Self-hosting these 5 services made me realize the importance of cloud software",
+      "url": "https://www.xda-developers.com/self-hosting-5-services-made-realize-importance-of-cloud-software/"
+    }
+  ],
+  "topic": "plumbers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
