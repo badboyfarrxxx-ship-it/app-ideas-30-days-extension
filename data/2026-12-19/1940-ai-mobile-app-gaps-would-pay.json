@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "AI mobile app gaps \"would pay\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-19T19:40:57.688644+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Nolen Jonker",
+        "body": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two\nAlmost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reason, then updating them as a project progresses.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+        "local_rank_score": 0.38,
+        "local_relevance": 0.2,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.29,
+        "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+        "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+        "why_relevant": "XDA thread about Your Obsidian vault is the best context you can give a local"
+      },
+      {
+        "author": "Joe Rice-Jones",
+        "body": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck\nAmazon's Ergo is a 1.1-trillion-parameter model, and the smallest official download is 626GB . My AMD Ryzen AI Halo, built around the Ryzen AI Max+ 395 with 128GB of memory, can't hold that in VRAM, so on paper that's the end of the conversation. But Ergo is a mixture-of-experts model, and a community build streams the parts it needs straight off the SSD, a trick I've wanted to test since I started running local LLMs on Strix Halo . I fully expected the SSD to be the limiting factor.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+        "local_rank_score": 0.38,
+        "local_relevance": 0.2,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.29,
+        "snippet": "Amazon's Ergo is a 1.1-trillion-parameter model, and the smallest official download is 626GB . My AMD Ryzen AI Halo, built around the Ryzen AI Max+ 395 with 128GB of memory, can't hold that in VRAM, so on paper that's the end of the conversation. But Ergo is a mixture-of-experts model, and a community build streams the parts it needs straight off the SSD, a trick I've wanted to test since I starte",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
+        "url": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+        "why_relevant": "XDA thread about Running Amazon's 1.1-trillion-parameter model at home made m"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "AI mobile app gaps \"would pay\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to AI mobile app gaps \"would pay\"?",
+        "search_query": "ai mobile app gaps \"would pay\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-19",
+  "range_to": "2026-12-19",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 17.0,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Nolen Jonker",
+          "body": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two\nAlmost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reason, then updating them as a project progresses.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+          "local_rank_score": 0.38,
+          "local_relevance": 0.2,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.29,
+          "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+          "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+          "why_relevant": "XDA thread about Your Obsidian vault is the best context you can give a local"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+      "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 17.0,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Amazon's Ergo is a 1.1-trillion-parameter model, and the smallest official download is 626GB . My AMD Ryzen AI Halo, built around the Ryzen AI Max+ 395 with 128GB of memory, can't hold that in VRAM, so on paper that's the end of the conversation. But Ergo is a mixture-of-experts model, and a community build streams the parts it needs straight off the SSD, a trick I've wanted to test since I starte",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Joe Rice-Jones",
+          "body": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck\nAmazon's Ergo is a 1.1-trillion-parameter model, and the smallest official download is 626GB . My AMD Ryzen AI Halo, built around the Ryzen AI Max+ 395 with 128GB of memory, can't hold that in VRAM, so on paper that's the end of the conversation. But Ergo is a mixture-of-experts model, and a community build streams the parts it needs straight off the SSD, a trick I've wanted to test since I started running local LLMs on Strix Halo . I fully expected the SSD to be the limiting factor.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+          "local_rank_score": 0.38,
+          "local_relevance": 0.2,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.29,
+          "snippet": "Amazon's Ergo is a 1.1-trillion-parameter model, and the smallest official download is 626GB . My AMD Ryzen AI Halo, built around the Ryzen AI Max+ 395 with 128GB of memory, can't hold that in VRAM, so on paper that's the end of the conversation. But Ergo is a mixture-of-experts model, and a community build streams the parts it needs straight off the SSD, a trick I've wanted to test since I starte",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
+          "url": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+          "why_relevant": "XDA thread about Running Amazon's 1.1-trillion-parameter model at home made m"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
+      "url": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/"
+    }
+  ],
+  "topic": "AI mobile app gaps \"would pay\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
