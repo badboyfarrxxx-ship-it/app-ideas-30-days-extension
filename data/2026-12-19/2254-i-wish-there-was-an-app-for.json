@@ -1,0 +1,672 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "4 Nvidia settings I wish I\u2019d left alone years ago"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/original-xbox-xbmc-best-media-center"
+      ],
+      "cluster_id": "cluster-6",
+      "representative_ids": [
+        "https://xda-developers.com/original-xbox-xbmc-best-media-center"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-19T22:54:34.723912+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Shekhar Vaidya",
+        "body": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy\nIn my last two or three months of tinkering with microcontrollers , I have built dozens of projects, and all of them were bare boards with tangled jumper wires, and some with breadboards where there were two or more components involved. They were always in the open until this Black Friday, when I got my first 3D printer, the Bambu Lab P2S Combo.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "In my last two or three months of tinkering with microcontrollers , I have built dozens of projects, and all of them were bare boards with tangled jumper wires, and some with breadboards where there were two or more components involved. They were always in the open until this Black Friday, when I got my first 3D printer, the Bambu Lab P2S Combo.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy",
+        "url": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+        "why_relevant": "XDA thread about 4 3D-printed cases for my ESP32 and Raspberry Pi projects th"
+      },
+      {
+        "author": "Nolen Jonker",
+        "body": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two\nAlmost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reason, then updating them as a project progresses.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+        "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+        "why_relevant": "XDA thread about Your Obsidian vault is the best context you can give a local"
+      },
+      {
+        "author": "Rich Edmonds",
+        "body": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did\nThere are plenty of ways to learn the ins and outs of Proxmox. It's a powerful, capable, yet very complex hypervisor platform that can be used in everything from a huge datacenter to a single-device home lab. It's the same software but with different goals. Interestingly, I learned most of what I know about Proxmox through Home Assistant. I had dabbled with Proxmox in the past, but it wasn't until I fired up my own server with Home Assistant that I learned about firmware types, device passthrough, snapshots, and backups in the space of a month or two.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "There are plenty of ways to learn the ins and outs of Proxmox. It's a powerful, capable, yet very complex hypervisor platform that can be used in everything from a huge datacenter to a single-device home lab. It's the same software but with different goals. Interestingly, I learned most of what I know about Proxmox through Home Assistant. I had dabbled with Proxmox in the past, but it wasn't until",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did",
+        "url": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+        "why_relevant": "XDA thread about Running Home Assistant in a virtual machine taught me more a"
+      },
+      {
+        "author": "Shekhar Vaidya",
+        "body": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant\nI got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+        "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+        "why_relevant": "XDA thread about Bambu's LAN-only mode cost me one app, and it unlocked more"
+      },
+      {
+        "author": "Hamlin Rozario",
+        "body": "4 Nvidia settings I wish I\u2019d left alone years ago\nI used to be the guy who'd watch FPS optimization guides on YouTube whenever I wasn't happy with a game's performance. To be fair, when I first got into PC gaming, I had a GTX 680, which I couldn't afford to upgrade for several years, so I was willing to try pretty much anything to squeeze a few more frames out of it. Things got better when I upgraded to the GTX 1060 later on, but it was still a lower-midrange card that I had to make do with until 2020, when I could finally build a PC with my own money.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "I used to be the guy who'd watch FPS optimization guides on YouTube whenever I wasn't happy with a game's performance. To be fair, when I first got into PC gaming, I had a GTX 680, which I couldn't afford to upgrade for several years, so I was willing to try pretty much anything to squeeze a few more frames out of it. Things got better when I upgraded to the GTX 1060 later on, but it was still a l",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "4 Nvidia settings I wish I\u2019d left alone years ago",
+        "url": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+        "why_relevant": "XDA thread about 4 Nvidia settings I wish I\u2019d left alone years ago"
+      },
+      {
+        "author": "Korbin Brown",
+        "body": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did\nThe original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+        "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+        "why_relevant": "XDA thread about The original Xbox running XBMC was the best media center I'v"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-19",
+  "range_to": "2026-12-19",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "In my last two or three months of tinkering with microcontrollers , I have built dozens of projects, and all of them were bare boards with tangled jumper wires, and some with breadboards where there were two or more components involved. They were always in the open until this Black Friday, when I got my first 3D printer, the Bambu Lab P2S Combo.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Shekhar Vaidya",
+          "body": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy\nIn my last two or three months of tinkering with microcontrollers , I have built dozens of projects, and all of them were bare boards with tangled jumper wires, and some with breadboards where there were two or more components involved. They were always in the open until this Black Friday, when I got my first 3D printer, the Bambu Lab P2S Combo.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "In my last two or three months of tinkering with microcontrollers , I have built dozens of projects, and all of them were bare boards with tangled jumper wires, and some with breadboards where there were two or more components involved. They were always in the open until this Black Friday, when I got my first 3D printer, the Bambu Lab P2S Combo.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy",
+          "url": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+          "why_relevant": "XDA thread about 4 3D-printed cases for my ESP32 and Raspberry Pi projects th"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy",
+      "url": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Nolen Jonker",
+          "body": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two\nAlmost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reason, then updating them as a project progresses.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "Almost every AI tool out there wants to remember things about you now . Claude and ChatGPT have memory features that build up a picture of you from your chats, but local model runners leave that entirely up to you, whether through system prompts, documents you attach to a chat, or built-in memory features. Plenty of people running local models end up writing background files by hand for this reaso",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+          "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/",
+          "why_relevant": "XDA thread about Your Obsidian vault is the best context you can give a local"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Your Obsidian vault is the best context you can give a local LLM, and most people never connect the two",
+      "url": "https://www.xda-developers.com/your-obsidian-vault-is-the-best-context-you-can-give-local-llm/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "There are plenty of ways to learn the ins and outs of Proxmox. It's a powerful, capable, yet very complex hypervisor platform that can be used in everything from a huge datacenter to a single-device home lab. It's the same software but with different goals. Interestingly, I learned most of what I know about Proxmox through Home Assistant. I had dabbled with Proxmox in the past, but it wasn't until",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Rich Edmonds",
+          "body": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did\nThere are plenty of ways to learn the ins and outs of Proxmox. It's a powerful, capable, yet very complex hypervisor platform that can be used in everything from a huge datacenter to a single-device home lab. It's the same software but with different goals. Interestingly, I learned most of what I know about Proxmox through Home Assistant. I had dabbled with Proxmox in the past, but it wasn't until I fired up my own server with Home Assistant that I learned about firmware types, device passthrough, snapshots, and backups in the space of a month or two.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "There are plenty of ways to learn the ins and outs of Proxmox. It's a powerful, capable, yet very complex hypervisor platform that can be used in everything from a huge datacenter to a single-device home lab. It's the same software but with different goals. Interestingly, I learned most of what I know about Proxmox through Home Assistant. I had dabbled with Proxmox in the past, but it wasn't until",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did",
+          "url": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/",
+          "why_relevant": "XDA thread about Running Home Assistant in a virtual machine taught me more a"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Running Home Assistant in a virtual machine taught me more about Proxmox than any tutorial did",
+      "url": "https://www.xda-developers.com/running-home-assistant-virtual-machine-taught-me-more-about-proxmox-than-any-tutorial/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant",
+      "cluster_id": "cluster-4",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+            "native_rank": 4,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 4
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005208333333333333,
+      "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Shekhar Vaidya",
+          "body": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant\nI got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+          "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+          "why_relevant": "XDA thread about Bambu's LAN-only mode cost me one app, and it unlocked more"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+      "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago",
+      "cluster_id": "cluster-5",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+            "native_rank": 5,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 5
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005128205128205128,
+      "snippet": "I used to be the guy who'd watch FPS optimization guides on YouTube whenever I wasn't happy with a game's performance. To be fair, when I first got into PC gaming, I had a GTX 680, which I couldn't afford to upgrade for several years, so I was willing to try pretty much anything to squeeze a few more frames out of it. Things got better when I upgraded to the GTX 1060 later on, but it was still a l",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Hamlin Rozario",
+          "body": "4 Nvidia settings I wish I\u2019d left alone years ago\nI used to be the guy who'd watch FPS optimization guides on YouTube whenever I wasn't happy with a game's performance. To be fair, when I first got into PC gaming, I had a GTX 680, which I couldn't afford to upgrade for several years, so I was willing to try pretty much anything to squeeze a few more frames out of it. Things got better when I upgraded to the GTX 1060 later on, but it was still a lower-midrange card that I had to make do with until 2020, when I could finally build a PC with my own money.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "I used to be the guy who'd watch FPS optimization guides on YouTube whenever I wasn't happy with a game's performance. To be fair, when I first got into PC gaming, I had a GTX 680, which I couldn't afford to upgrade for several years, so I was willing to try pretty much anything to squeeze a few more frames out of it. Things got better when I upgraded to the GTX 1060 later on, but it was still a l",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "4 Nvidia settings I wish I\u2019d left alone years ago",
+          "url": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+          "why_relevant": "XDA thread about 4 Nvidia settings I wish I\u2019d left alone years ago"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "4 Nvidia settings I wish I\u2019d left alone years ago",
+      "url": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/original-xbox-xbmc-best-media-center",
+      "cluster_id": "cluster-6",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+            "native_rank": 6,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 6
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00505050505050505,
+      "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did\nThe original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+          "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+          "why_relevant": "XDA thread about The original Xbox running XBMC was the best media center I'v"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+      "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Top evidence is highly concentrated in one source."
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I would pay for an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/original-xbox-xbmc-best-media-center"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/original-xbox-xbmc-best-media-center"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-19T22:54:36.078676+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Shekhar Vaidya",
+        "body": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant\nI got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+        "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+        "why_relevant": "XDA thread about Bambu's LAN-only mode cost me one app, and it unlocked more"
+      },
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago\nIn the four years since ChatGPT first made its debut, I've lost count of the number of times I've seen a newly released AI tool compared to Tony Stark's J.A.R.V.I.S. I've also lost count of the number of times I've tried said tool and wondered if we'd watched the same movies.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "In the four years since ChatGPT first made its debut, I've lost count of the number of times I've seen a newly released AI tool compared to Tony Stark's J.A.R.V.I.S. I've also lost count of the number of times I've tried said tool and wondered if we'd watched the same movies.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+        "url": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+        "why_relevant": "XDA thread about I tried OpenAI's Skydive, and it's everything I thought Chat"
+      },
+      {
+        "author": "Korbin Brown",
+        "body": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did\nThe original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.24,
+        "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+        "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+        "why_relevant": "XDA thread about The original Xbox running XBMC was the best media center I'v"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I would pay for an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I would pay for an app\", especially about \"i pay app\"?",
+        "search_query": "\"i pay app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-19",
+  "range_to": "2026-12-19",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Shekhar Vaidya",
+          "body": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant\nI got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "I got my 3D printer this Black Friday, the Bambu Lab P2S Combo, and since then I have been printing almost every day. My go-to process has been simple: search for the model on MakerWorld first and then on other platforms, and if not found anywhere, take help from an AI agent to design one and print it via Bambu Studio on my PC or Mac.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+          "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+          "why_relevant": "XDA thread about Bambu's LAN-only mode cost me one app, and it unlocked more"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+      "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "In the four years since ChatGPT first made its debut, I've lost count of the number of times I've seen a newly released AI tool compared to Tony Stark's J.A.R.V.I.S. I've also lost count of the number of times I've tried said tool and wondered if we'd watched the same movies.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago\nIn the four years since ChatGPT first made its debut, I've lost count of the number of times I've seen a newly released AI tool compared to Tony Stark's J.A.R.V.I.S. I've also lost count of the number of times I've tried said tool and wondered if we'd watched the same movies.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "In the four years since ChatGPT first made its debut, I've lost count of the number of times I've seen a newly released AI tool compared to Tony Stark's J.A.R.V.I.S. I've also lost count of the number of times I've tried said tool and wondered if we'd watched the same movies.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+          "url": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+          "why_relevant": "XDA thread about I tried OpenAI's Skydive, and it's everything I thought Chat"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+      "url": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/original-xbox-xbmc-best-media-center",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did\nThe original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.24,
+          "snippet": "The original Xbox running XBMC was the center of my living room in the mid-2000s, and nothing has ever fully replicated that experience since. I've owned various smart TVs with their own app stores , and I've plugged a few other devices into the TV, like streaming sticks and a mini PC (which I still use).",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+          "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+          "why_relevant": "XDA thread about The original Xbox running XBMC was the best media center I'v"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+      "url": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/"
+    }
+  ],
+  "topic": "\"I would pay for an app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
