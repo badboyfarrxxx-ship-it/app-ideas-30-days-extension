@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "plumbers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-20T14:16:10.626379+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Dhruv Bhutani",
+        "body": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once\nWithout a doubt, Tailscale is one of the most useful tools in my home lab. While my Synology NAS still hosts my entire self-hosted stack, it's been a while since I stopped using QuickConnect. Instead, I use Tailscale to connect my Synology NAS, computers, and plenty of other devices to a private network. This Tailnet lets me add more machines and services and allows them to communicate with each other. But there's a problem. While Tailscale's admin console helps you manage devices and network access, you'll need separate tools for host-level monitoring and to interact with the machines themsel",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "Without a doubt, Tailscale is one of the most useful tools in my home lab. While my Synology NAS still hosts my entire self-hosted stack, it's been a while since I stopped using QuickConnect. Instead, I use Tailscale to connect my Synology NAS, computers, and plenty of other devices to a private network. This Tailnet lets me add more machines and services and allows them to communicate with each o",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once",
+        "url": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+        "why_relevant": "XDA thread about I replaced Tailscale's admin console with a free, open-sourc"
+      },
+      {
+        "author": "Ty Sherback",
+        "body": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why\nIf you moved to Linux from Windows, Flatpak probably came across as the safe way to install apps. In some cases, like when using an immutable distro, it's actually the primary way to do so . The software store labels everything, apps arrive in their own containers, and the word \"sandbox\" gets used constantly, and that's a pretty accurate description. There are, however, a few key caveats.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "If you moved to Linux from Windows, Flatpak probably came across as the safe way to install apps. In some cases, like when using an immutable distro, it's actually the primary way to do so . The software store labels everything, apps arrive in their own containers, and the word \"sandbox\" gets used constantly, and that's a pretty accurate description. There are, however, a few key caveats.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why",
+        "url": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+        "why_relevant": "XDA thread about Your Flatpak apps aren't as sandboxed as you think, and one"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display\nThe art on Pok\u00e9mon cards can be really pretty, but there's also the unfortunate trend where the better a card looks, the more people want it, and the more expensive the card becomes. Which isn't great if you're not so enthusiastic about spending hundreds of dollars on a single playing card just to look at its art.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "The art on Pok\u00e9mon cards can be really pretty, but there's also the unfortunate trend where the better a card looks, the more people want it, and the more expensive the card becomes. Which isn't great if you're not so enthusiastic about spending hundreds of dollars on a single playing card just to look at its art.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display",
+        "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+        "why_relevant": "XDA thread about This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server\nThere's a lot you can do with the ESP32, but I don't think I've ever seen someone use the microcontroller to host a game server before. Well, one person has released Wifi-Games, a project that lets you turn your ESP32-S3 into a miniature game server that accepts external connections. And it already contains a plethora of games you can check out with your friends.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "There's a lot you can do with the ESP32, but I don't think I've ever seen someone use the microcontroller to host a game server before. Well, one person has released Wifi-Games, a project that lets you turn your ESP32-S3 into a miniature game server that accepts external connections. And it already contains a plethora of games you can check out with your friends.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server",
+        "url": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+        "why_relevant": "XDA thread about Wifi-Games turns your ESP32-S3 into an offline multiplayer g"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "plumbers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to plumbers \"is there an app\", especially about plumbers \"is there app\"?",
+        "search_query": "plumbers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-20",
+  "range_to": "2026-12-20",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Without a doubt, Tailscale is one of the most useful tools in my home lab. While my Synology NAS still hosts my entire self-hosted stack, it's been a while since I stopped using QuickConnect. Instead, I use Tailscale to connect my Synology NAS, computers, and plenty of other devices to a private network. This Tailnet lets me add more machines and services and allows them to communicate with each o",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Dhruv Bhutani",
+          "body": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once\nWithout a doubt, Tailscale is one of the most useful tools in my home lab. While my Synology NAS still hosts my entire self-hosted stack, it's been a while since I stopped using QuickConnect. Instead, I use Tailscale to connect my Synology NAS, computers, and plenty of other devices to a private network. This Tailnet lets me add more machines and services and allows them to communicate with each other. But there's a problem. While Tailscale's admin console helps you manage devices and network access, you'll need separate tools for host-level monitoring and to interact with the machines themsel",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "Without a doubt, Tailscale is one of the most useful tools in my home lab. While my Synology NAS still hosts my entire self-hosted stack, it's been a while since I stopped using QuickConnect. Instead, I use Tailscale to connect my Synology NAS, computers, and plenty of other devices to a private network. This Tailnet lets me add more machines and services and allows them to communicate with each o",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once",
+          "url": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/",
+          "why_relevant": "XDA thread about I replaced Tailscale's admin console with a free, open-sourc"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced Tailscale's admin console with a free, open-source dashboard, and I can finally see my whole Tailnet at once",
+      "url": "https://www.xda-developers.com/replaced-tailscales-admin-console-free-open-source-dashboard/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "If you moved to Linux from Windows, Flatpak probably came across as the safe way to install apps. In some cases, like when using an immutable distro, it's actually the primary way to do so . The software store labels everything, apps arrive in their own containers, and the word \"sandbox\" gets used constantly, and that's a pretty accurate description. There are, however, a few key caveats.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why\nIf you moved to Linux from Windows, Flatpak probably came across as the safe way to install apps. In some cases, like when using an immutable distro, it's actually the primary way to do so . The software store labels everything, apps arrive in their own containers, and the word \"sandbox\" gets used constantly, and that's a pretty accurate description. There are, however, a few key caveats.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "If you moved to Linux from Windows, Flatpak probably came across as the safe way to install apps. In some cases, like when using an immutable distro, it's actually the primary way to do so . The software store labels everything, apps arrive in their own containers, and the word \"sandbox\" gets used constantly, and that's a pretty accurate description. There are, however, a few key caveats.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why",
+          "url": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+          "why_relevant": "XDA thread about Your Flatpak apps aren't as sandboxed as you think, and one"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Your Flatpak apps aren't as sandboxed as you think, and one free tool shows you why",
+      "url": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "The art on Pok\u00e9mon cards can be really pretty, but there's also the unfortunate trend where the better a card looks, the more people want it, and the more expensive the card becomes. Which isn't great if you're not so enthusiastic about spending hundreds of dollars on a single playing card just to look at its art.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display\nThe art on Pok\u00e9mon cards can be really pretty, but there's also the unfortunate trend where the better a card looks, the more people want it, and the more expensive the card becomes. Which isn't great if you're not so enthusiastic about spending hundreds of dollars on a single playing card just to look at its art.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "The art on Pok\u00e9mon cards can be really pretty, but there's also the unfortunate trend where the better a card looks, the more people want it, and the more expensive the card becomes. Which isn't great if you're not so enthusiastic about spending hundreds of dollars on a single playing card just to look at its art.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display",
+          "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+          "why_relevant": "XDA thread about This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "This cool ESP32-C3 project shows your fave Pok\u00e9mon cards on an E-Ink display",
+      "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server",
+      "cluster_id": "cluster-4",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+            "native_rank": 4,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 4
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005208333333333333,
+      "snippet": "There's a lot you can do with the ESP32, but I don't think I've ever seen someone use the microcontroller to host a game server before. Well, one person has released Wifi-Games, a project that lets you turn your ESP32-S3 into a miniature game server that accepts external connections. And it already contains a plethora of games you can check out with your friends.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server\nThere's a lot you can do with the ESP32, but I don't think I've ever seen someone use the microcontroller to host a game server before. Well, one person has released Wifi-Games, a project that lets you turn your ESP32-S3 into a miniature game server that accepts external connections. And it already contains a plethora of games you can check out with your friends.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "There's a lot you can do with the ESP32, but I don't think I've ever seen someone use the microcontroller to host a game server before. Well, one person has released Wifi-Games, a project that lets you turn your ESP32-S3 into a miniature game server that accepts external connections. And it already contains a plethora of games you can check out with your friends.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server",
+          "url": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+          "why_relevant": "XDA thread about Wifi-Games turns your ESP32-S3 into an offline multiplayer g"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server",
+      "url": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/"
+    }
+  ],
+  "topic": "plumbers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
