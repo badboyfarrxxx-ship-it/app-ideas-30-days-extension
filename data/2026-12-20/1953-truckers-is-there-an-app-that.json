@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/linux-gamers-skipping-ubuntu-mint"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/linux-gamers-skipping-ubuntu-mint"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "5 Obsidian plugins that did the job of apps I was paying for"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-20T19:53:58.909565+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense\nThere are a multitude of different Linux distros out there, so when people want to make the pilgrimage over to Team Tux, people are quick to cherry-pick and recommend the easiest ones out there. So, you'd imagine that, as people begin to take gaming on Linux seriously, those same beginner-friendly distros will be among the most-used for gamers.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "There are a multitude of different Linux distros out there, so when people want to make the pilgrimage over to Team Tux, people are quick to cherry-pick and recommend the easiest ones out there. So, you'd imagine that, as people begin to take gaming on Linux seriously, those same beginner-friendly distros will be among the most-used for gamers.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense",
+        "url": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+        "why_relevant": "XDA thread about Linux gamers are skipping Ubuntu and Mint for Arch-based and"
+      },
+      {
+        "author": "Mainak Kumar Dey",
+        "body": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU\nAudio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+        "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+        "why_relevant": "XDA thread about I replaced paid cloud stem splitters with a free local app o"
+      },
+      {
+        "author": "Patrick Hearn",
+        "body": "5 Obsidian plugins that did the job of apps I was paying for\nObsidian is one of my favorite apps for many reasons, but one of the foremost is that it brought almost my entire workflow into one place. If there's a function I need, there's probably an Obsidian plugin that will do the trick. In fact, I've replaced several paid apps with free alternatives through Obsidian's plugin library \u2014 including an application I never thought I'd tire of.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "Obsidian is one of my favorite apps for many reasons, but one of the foremost is that it brought almost my entire workflow into one place. If there's a function I need, there's probably an Obsidian plugin that will do the trick. In fact, I've replaced several paid apps with free alternatives through Obsidian's plugin library \u2014 including an application I never thought I'd tire of.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "5 Obsidian plugins that did the job of apps I was paying for",
+        "url": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+        "why_relevant": "XDA thread about 5 Obsidian plugins that did the job of apps I was paying for"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\", especially about truckers \"is there app that\"?",
+        "search_query": "truckers \"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-20",
+  "range_to": "2026-12-20",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/linux-gamers-skipping-ubuntu-mint",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There are a multitude of different Linux distros out there, so when people want to make the pilgrimage over to Team Tux, people are quick to cherry-pick and recommend the easiest ones out there. So, you'd imagine that, as people begin to take gaming on Linux seriously, those same beginner-friendly distros will be among the most-used for gamers.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense\nThere are a multitude of different Linux distros out there, so when people want to make the pilgrimage over to Team Tux, people are quick to cherry-pick and recommend the easiest ones out there. So, you'd imagine that, as people begin to take gaming on Linux seriously, those same beginner-friendly distros will be among the most-used for gamers.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "There are a multitude of different Linux distros out there, so when people want to make the pilgrimage over to Team Tux, people are quick to cherry-pick and recommend the easiest ones out there. So, you'd imagine that, as people begin to take gaming on Linux seriously, those same beginner-friendly distros will be among the most-used for gamers.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense",
+          "url": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+          "why_relevant": "XDA thread about Linux gamers are skipping Ubuntu and Mint for Arch-based and"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros, and it makes total sense",
+      "url": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mainak Kumar Dey",
+          "body": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU\nAudio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+          "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+          "why_relevant": "XDA thread about I replaced paid cloud stem splitters with a free local app o"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+      "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Obsidian is one of my favorite apps for many reasons, but one of the foremost is that it brought almost my entire workflow into one place. If there's a function I need, there's probably an Obsidian plugin that will do the trick. In fact, I've replaced several paid apps with free alternatives through Obsidian's plugin library \u2014 including an application I never thought I'd tire of.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick Hearn",
+          "body": "5 Obsidian plugins that did the job of apps I was paying for\nObsidian is one of my favorite apps for many reasons, but one of the foremost is that it brought almost my entire workflow into one place. If there's a function I need, there's probably an Obsidian plugin that will do the trick. In fact, I've replaced several paid apps with free alternatives through Obsidian's plugin library \u2014 including an application I never thought I'd tire of.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "Obsidian is one of my favorite apps for many reasons, but one of the foremost is that it brought almost my entire workflow into one place. If there's a function I need, there's probably an Obsidian plugin that will do the trick. In fact, I've replaced several paid apps with free alternatives through Obsidian's plugin library \u2014 including an application I never thought I'd tire of.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "5 Obsidian plugins that did the job of apps I was paying for",
+          "url": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/",
+          "why_relevant": "XDA thread about 5 Obsidian plugins that did the job of apps I was paying for"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "5 Obsidian plugins that did the job of apps I was paying for",
+      "url": "https://www.xda-developers.com/obsidian-plugins-that-each-replaced-an-app-i-was-paying-for/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}

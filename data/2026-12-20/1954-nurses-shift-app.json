@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "nurses shift app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-20T19:54:00.886907+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Mainak Kumar Dey",
+        "body": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU\nAudio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+        "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+        "why_relevant": "XDA thread about I replaced paid cloud stem splitters with a free local app o"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "nurses shift app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to nurses shift app?",
+        "search_query": "nurses shift app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-20",
+  "range_to": "2026-12-20",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mainak Kumar Dey",
+          "body": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU\nAudio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "Audio track outputs from online stem splitters didn't quite convince me from the start. Waiting times, monthly subscriptions, and garbled audio issues were always concerns for me.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+          "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/",
+          "why_relevant": "XDA thread about I replaced paid cloud stem splitters with a free local app o"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced paid cloud stem splitters with a free local app on a 4GB laptop GPU",
+      "url": "https://www.xda-developers.com/open-source-ai-stem-splitter-which-replaced-paid-cloud-tools/"
+    }
+  ],
+  "topic": "nurses shift app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

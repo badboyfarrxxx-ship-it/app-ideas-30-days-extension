@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "hairstylists \"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-20T19:53:55.406285+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Samarveer Singh",
+        "body": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need\nLike any financially responsible person, I have plenty of good reasons not to want to build another gaming PC in 2026. My desktop is primarily a workstation while my PS5 Pro handles all big-budget releases, which leaves me with a rather specific problem \u2014 I want something in the living room for everything in between.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+        "local_rank_score": 0.328,
+        "local_relevance": 0.12,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.39,
+        "snippet": "Like any financially responsible person, I have plenty of good reasons not to want to build another gaming PC in 2026. My desktop is primarily a workstation while my PS5 Pro handles all big-budget releases, which leaves me with a rather specific problem \u2014 I want something in the living room for everything in between.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need",
+        "url": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+        "why_relevant": "XDA thread about I installed Linux and Steam on a used PS4 Pro, and it's the"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "hairstylists \"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to hairstylists \"any good app for\", especially about hairstylists \"any app for\"?",
+        "search_query": "hairstylists \"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-20",
+  "range_to": "2026-12-20",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+      "local_relevance": 0.12,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.399999999999999,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Like any financially responsible person, I have plenty of good reasons not to want to build another gaming PC in 2026. My desktop is primarily a workstation while my PS5 Pro handles all big-budget releases, which leaves me with a rather specific problem \u2014 I want something in the living room for everything in between.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Samarveer Singh",
+          "body": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need\nLike any financially responsible person, I have plenty of good reasons not to want to build another gaming PC in 2026. My desktop is primarily a workstation while my PS5 Pro handles all big-budget releases, which leaves me with a rather specific problem \u2014 I want something in the living room for everything in between.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+          "local_rank_score": 0.328,
+          "local_relevance": 0.12,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.39,
+          "snippet": "Like any financially responsible person, I have plenty of good reasons not to want to build another gaming PC in 2026. My desktop is primarily a workstation while my PS5 Pro handles all big-budget releases, which leaves me with a rather specific problem \u2014 I want something in the living room for everything in between.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need",
+          "url": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/",
+          "why_relevant": "XDA thread about I installed Linux and Steam on a used PS4 Pro, and it's the"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I installed Linux and Steam on a used PS4 Pro, and it's the only living room PC I need",
+      "url": "https://www.xda-developers.com/linux-and-steam-on-a-used-ps4-pro-made-it-the-only-living-room-pc-i-need/"
+    }
+  ],
+  "topic": "hairstylists \"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
