@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "farmers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-21T05:04:44.398053+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it\nMicrosoft To Do has always made a convincing case for keeping task management simple: open the app, capture what needs doing, and get on with the day. That straightforward approach is exactly why its retirement matters. Microsoft says the To Do apps will be retired on June 30, 2027, across Windows, Mac, mobile, and the web. For personal-account users, Planner isn't a direct fallback, so finding another home for everyday lists is now part of the job. The good news is that you don't have to start from scratch. I've picked four alternatives that support importing your existing Microsoft To Do tas",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-20",
+        "relevance_hint": 0.24,
+        "snippet": "Microsoft To Do has always made a convincing case for keeping task management simple: open the app, capture what needs doing, and get on with the day. That straightforward approach is exactly why its retirement matters. Microsoft says the To Do apps will be retired on June 30, 2027, across Windows, Mac, mobile, and the web. For personal-account users, Planner isn't a direct fallback, so finding an",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it",
+        "url": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+        "why_relevant": "XDA thread about Microsoft is retiring To Do App in 2027, and these 4 apps ca"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "farmers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to farmers \"is there an app\", especially about farmers \"is there app\"?",
+        "search_query": "farmers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-21",
+  "range_to": "2026-12-21",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Microsoft To Do has always made a convincing case for keeping task management simple: open the app, capture what needs doing, and get on with the day. That straightforward approach is exactly why its retirement matters. Microsoft says the To Do apps will be retired on June 30, 2027, across Windows, Mac, mobile, and the web. For personal-account users, Planner isn't a direct fallback, so finding an",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it\nMicrosoft To Do has always made a convincing case for keeping task management simple: open the app, capture what needs doing, and get on with the day. That straightforward approach is exactly why its retirement matters. Microsoft says the To Do apps will be retired on June 30, 2027, across Windows, Mac, mobile, and the web. For personal-account users, Planner isn't a direct fallback, so finding another home for everyday lists is now part of the job. The good news is that you don't have to start from scratch. I've picked four alternatives that support importing your existing Microsoft To Do tas",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-20",
+          "relevance_hint": 0.24,
+          "snippet": "Microsoft To Do has always made a convincing case for keeping task management simple: open the app, capture what needs doing, and get on with the day. That straightforward approach is exactly why its retirement matters. Microsoft says the To Do apps will be retired on June 30, 2027, across Windows, Mac, mobile, and the web. For personal-account users, Planner isn't a direct fallback, so finding an",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it",
+          "url": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+          "why_relevant": "XDA thread about Microsoft is retiring To Do App in 2027, and these 4 apps ca"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it",
+      "url": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/"
+    }
+  ],
+  "topic": "farmers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
