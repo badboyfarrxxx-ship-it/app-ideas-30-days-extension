@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-22T02:02:37.910093+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Nolen Jonker",
+        "body": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore\nOpus 5.5 is the model a lot of people reach for now because it strikes a good balance between capability and being easy on the tokens . But the Claude usage limits still creep up on you, especially once you start to feel like you have a little more headroom; that's when you tend to push it more. Running out halfway through something is annoying on any day, but it's worse when the chat that drained it wasn't even doing anything hard. Anthropic's own usage tips name message length, attachment size, and conversation length among the top culprits that eat into your limit, so what you send it count",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+        "local_rank_score": 0.3725,
+        "local_relevance": 0.2,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-21",
+        "relevance_hint": 0.54,
+        "snippet": "Opus 5.5 is the model a lot of people reach for now because it strikes a good balance between capability and being easy on the tokens . But the Claude usage limits still creep up on you, especially once you start to feel like you have a little more headroom; that's when you tend to push it more. Running out halfway through something is annoying on any day, but it's worse when the chat that drained",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore",
+        "url": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+        "why_relevant": "XDA thread about I paired Claude Opus 5.5 with a local model on my gaming PC,"
+      },
+      {
+        "author": "Patrick O'Rourke",
+        "body": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps\nThe Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartphone). I am running a few minutes late; my previous meeting is running over. You can also test its unique interface in your browser right now on the phone's official website, tellviolet.com .",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+        "local_rank_score": 0.3595,
+        "local_relevance": 0.18,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-21",
+        "relevance_hint": 0.54,
+        "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+        "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+        "why_relevant": "XDA thread about This $99 open-source smartphone ditches Android and Linux an"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"any good app for\", especially about \"any app for\"?",
+        "search_query": "\"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-22",
+  "range_to": "2026-12-22",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 16.400000000000006,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Opus 5.5 is the model a lot of people reach for now because it strikes a good balance between capability and being easy on the tokens . But the Claude usage limits still creep up on you, especially once you start to feel like you have a little more headroom; that's when you tend to push it more. Running out halfway through something is annoying on any day, but it's worse when the chat that drained",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Nolen Jonker",
+          "body": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore\nOpus 5.5 is the model a lot of people reach for now because it strikes a good balance between capability and being easy on the tokens . But the Claude usage limits still creep up on you, especially once you start to feel like you have a little more headroom; that's when you tend to push it more. Running out halfway through something is annoying on any day, but it's worse when the chat that drained it wasn't even doing anything hard. Anthropic's own usage tips name message length, attachment size, and conversation length among the top culprits that eat into your limit, so what you send it count",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+          "local_rank_score": 0.3725,
+          "local_relevance": 0.2,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-21",
+          "relevance_hint": 0.54,
+          "snippet": "Opus 5.5 is the model a lot of people reach for now because it strikes a good balance between capability and being easy on the tokens . But the Claude usage limits still creep up on you, especially once you start to feel like you have a little more headroom; that's when you tend to push it more. Running out halfway through something is annoying on any day, but it's worse when the chat that drained",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore",
+          "url": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/",
+          "why_relevant": "XDA thread about I paired Claude Opus 5.5 with a local model on my gaming PC,"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I paired Claude Opus 5.5 with a local model on my gaming PC, and I'm not burning through my Claude limits anymore",
+      "url": "https://www.xda-developers.com/paired-claude-opus-5-5-with-local-model-on-gaming-pc-not-burning-through-claude-limits-anymore/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick O'Rourke",
+          "body": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps\nThe Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartphone). I am running a few minutes late; my previous meeting is running over. You can also test its unique interface in your browser right now on the phone's official website, tellviolet.com .",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+          "local_rank_score": 0.3595,
+          "local_relevance": 0.18,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-21",
+          "relevance_hint": 0.54,
+          "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+          "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+          "why_relevant": "XDA thread about This $99 open-source smartphone ditches Android and Linux an"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+      "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/"
+    }
+  ],
+  "topic": "\"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
