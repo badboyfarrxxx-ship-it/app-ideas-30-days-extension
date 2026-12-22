@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-22T19:03:50.367572+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Nolen Jonker",
+        "body": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits\nI think it's safe to say that as a society we've become reliant on AI very quickly. My AI of choice is Claude, and while there is a discussion to be had about our dependence on AI, another issue is cost. My Pro plan runs on a session limit that resets every five hours plus a weekly limit, and the chat app, Claude Code, and the desktop app all draw from the same pool. The no-brain tasks eat into the usage limit faster than we realize because they usually come in batches and are repetitive.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.54,
+        "snippet": "I think it's safe to say that as a society we've become reliant on AI very quickly. My AI of choice is Claude, and while there is a discussion to be had about our dependence on AI, another issue is cost. My Pro plan runs on a session limit that resets every five hours plus a weekly limit, and the chat app, Claude Code, and the desktop app all draw from the same pool. The no-brain tasks eat into th",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits",
+        "url": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+        "why_relevant": "XDA thread about I moved four boring tasks from Claude to a local 4B model, a"
+      },
+      {
+        "author": "Abhinav Raj",
+        "body": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store\nWith the advent of powerful, capable, and context-aware coding models, it felt as though AI would tear down the wall around app development. It seemed like you didn't need to know Swift to build an iPhone app anymore, you just needed to describe one well. Now, it seems like the wall only moved. The barrier used to be writing code, and lately, it feels it's like moved to paying for the best frontier coding models every month and hoping to earn that money back with some interest.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.24,
+        "snippet": "With the advent of powerful, capable, and context-aware coding models, it felt as though AI would tear down the wall around app development. It seemed like you didn't need to know Swift to build an iPhone app anymore, you just needed to describe one well. Now, it seems like the wall only moved. The barrier used to be writing code, and lately, it feels it's like moved to paying for the best frontie",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store",
+        "url": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+        "why_relevant": "XDA thread about I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the"
+      },
+      {
+        "author": "Patrick O'Rourke",
+        "body": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy\nAndroid Auto's big Material 3 Expressive redesign has finally sort of arrived just ahead of Google's self-imposed end of 2026 deadline . While the anticipated update isn't available to every user yet, there's an easy way to get it up and running on your Android device and in-car infotainment system, as long as you're willing to put in a bit of extra work to install the beta.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.24,
+        "snippet": "Android Auto's big Material 3 Expressive redesign has finally sort of arrived just ahead of Google's self-imposed end of 2026 deadline . While the anticipated update isn't available to every user yet, there's an easy way to get it up and running on your Android device and in-car infotainment system, as long as you're willing to put in a bit of extra work to install the beta.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy",
+        "url": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+        "why_relevant": "XDA thread about I unlocked Android Auto's biggest redesign in years ahead of"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\", especially about truckers \"is there app that\"?",
+        "search_query": "truckers \"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-22",
+  "range_to": "2026-12-22",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I think it's safe to say that as a society we've become reliant on AI very quickly. My AI of choice is Claude, and while there is a discussion to be had about our dependence on AI, another issue is cost. My Pro plan runs on a session limit that resets every five hours plus a weekly limit, and the chat app, Claude Code, and the desktop app all draw from the same pool. The no-brain tasks eat into th",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Nolen Jonker",
+          "body": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits\nI think it's safe to say that as a society we've become reliant on AI very quickly. My AI of choice is Claude, and while there is a discussion to be had about our dependence on AI, another issue is cost. My Pro plan runs on a session limit that resets every five hours plus a weekly limit, and the chat app, Claude Code, and the desktop app all draw from the same pool. The no-brain tasks eat into the usage limit faster than we realize because they usually come in batches and are repetitive.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.54,
+          "snippet": "I think it's safe to say that as a society we've become reliant on AI very quickly. My AI of choice is Claude, and while there is a discussion to be had about our dependence on AI, another issue is cost. My Pro plan runs on a session limit that resets every five hours plus a weekly limit, and the chat app, Claude Code, and the desktop app all draw from the same pool. The no-brain tasks eat into th",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits",
+          "url": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/",
+          "why_relevant": "XDA thread about I moved four boring tasks from Claude to a local 4B model, a"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I moved four boring tasks from Claude to a local 4B model, and I stopped hitting my usage limits",
+      "url": "https://www.xda-developers.com/moved-boring-tasks-from-claude-to-local-4b-model-stopped-hitting-usage-limits/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "With the advent of powerful, capable, and context-aware coding models, it felt as though AI would tear down the wall around app development. It seemed like you didn't need to know Swift to build an iPhone app anymore, you just needed to describe one well. Now, it seems like the wall only moved. The barrier used to be writing code, and lately, it feels it's like moved to paying for the best frontie",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhinav Raj",
+          "body": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store\nWith the advent of powerful, capable, and context-aware coding models, it felt as though AI would tear down the wall around app development. It seemed like you didn't need to know Swift to build an iPhone app anymore, you just needed to describe one well. Now, it seems like the wall only moved. The barrier used to be writing code, and lately, it feels it's like moved to paying for the best frontier coding models every month and hoping to earn that money back with some interest.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.24,
+          "snippet": "With the advent of powerful, capable, and context-aware coding models, it felt as though AI would tear down the wall around app development. It seemed like you didn't need to know Swift to build an iPhone app anymore, you just needed to describe one well. Now, it seems like the wall only moved. The barrier used to be writing code, and lately, it feels it's like moved to paying for the best frontie",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store",
+          "url": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/",
+          "why_relevant": "XDA thread about I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I asked Qwen4, Gemma 4, and Meta's Muse Glimmer to build the same iPhone app, and only one was ready for the App Store",
+      "url": "https://www.xda-developers.com/i-asked-qwen4-gemma-4-and-metas-muse-glimmer-to-build-the-same-iphone-app-and-only-one-was-ready-for-the-app-store/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Android Auto's big Material 3 Expressive redesign has finally sort of arrived just ahead of Google's self-imposed end of 2026 deadline . While the anticipated update isn't available to every user yet, there's an easy way to get it up and running on your Android device and in-car infotainment system, as long as you're willing to put in a bit of extra work to install the beta.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick O'Rourke",
+          "body": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy\nAndroid Auto's big Material 3 Expressive redesign has finally sort of arrived just ahead of Google's self-imposed end of 2026 deadline . While the anticipated update isn't available to every user yet, there's an easy way to get it up and running on your Android device and in-car infotainment system, as long as you're willing to put in a bit of extra work to install the beta.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.24,
+          "snippet": "Android Auto's big Material 3 Expressive redesign has finally sort of arrived just ahead of Google's self-imposed end of 2026 deadline . While the anticipated update isn't available to every user yet, there's an easy way to get it up and running on your Android device and in-car infotainment system, as long as you're willing to put in a bit of extra work to install the beta.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy",
+          "url": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+          "why_relevant": "XDA thread about I unlocked Android Auto's biggest redesign in years ahead of"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I unlocked Android Auto's biggest redesign in years ahead of its official rollout, and it was surprisingly easy",
+      "url": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
