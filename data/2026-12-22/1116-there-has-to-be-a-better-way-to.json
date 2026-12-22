@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"there has to be a better way to\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I paired Docker containers with these tiny tools, and my productivity has never been better"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-22T11:16:23.703367+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "I paired Docker containers with these tiny tools, and my productivity has never been better\nRunning useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer to the page already on screen, while Docker keeps the underlying app running on my own setup. That combination has made my everyday workflow feel less scattered, without adding another heavyweight desk",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.54,
+        "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+        "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+        "why_relevant": "XDA thread about I paired Docker containers with these tiny tools, and my pro"
+      },
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had\nI don't really need a weekly notification from Apple, a good old-fashioned lecture from my parents, or a humiliating round of \"Let's all compare our screen times\" with my friends to know I spend an absurd amount of time on my phone. I've spent the better part of the last two years developing systems to curb my screen time, one of which involves physically getting up and walking into another room to scan a $1 NFC tag every time I want to unblock Instagram.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.24,
+        "snippet": "I don't really need a weekly notification from Apple, a good old-fashioned lecture from my parents, or a humiliating round of \"Let's all compare our screen times\" with my friends to know I spend an absurd amount of time on my phone. I've spent the better part of the last two years developing systems to curb my screen time, one of which involves physically getting up and walking into another room t",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had",
+        "url": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+        "why_relevant": "XDA thread about I gave Claude access to my phone's screen time data, and it"
+      },
+      {
+        "author": "Samir Makwana",
+        "body": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel\nBeing away from home is fine till I need a file or computer back home. Then there\u2019s the hotel or caf\u00e9 Wi-Fi I don\u2019t trust entirely. A service that gets twitchy about a new location, or my parents calling me to say, \u201cThe computer is frozen and doing the same thing again.\u201d I gave up narrating fixes over the phone and started trying tools that help me troubleshoot remotely.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.24,
+        "snippet": "Being away from home is fine till I need a file or computer back home. Then there\u2019s the hotel or caf\u00e9 Wi-Fi I don\u2019t trust entirely. A service that gets twitchy about a new location, or my parents calling me to say, \u201cThe computer is frozen and doing the same thing again.\u201d I gave up narrating fixes over the phone and started trying tools that help me troubleshoot remotely.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel",
+        "url": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+        "why_relevant": "XDA thread about I left a Raspberry Pi running Tailscale at my parents' house"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"there has to be a better way to\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"there has to be a better way to\", especially about \"there has be better way to\"?",
+        "search_query": "\"there has be better way to\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-22",
+  "range_to": "2026-12-22",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "I paired Docker containers with these tiny tools, and my productivity has never been better\nRunning useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer to the page already on screen, while Docker keeps the underlying app running on my own setup. That combination has made my everyday workflow feel less scattered, without adding another heavyweight desk",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.54,
+          "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+          "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+          "why_relevant": "XDA thread about I paired Docker containers with these tiny tools, and my pro"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+      "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I don't really need a weekly notification from Apple, a good old-fashioned lecture from my parents, or a humiliating round of \"Let's all compare our screen times\" with my friends to know I spend an absurd amount of time on my phone. I've spent the better part of the last two years developing systems to curb my screen time, one of which involves physically getting up and walking into another room t",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had\nI don't really need a weekly notification from Apple, a good old-fashioned lecture from my parents, or a humiliating round of \"Let's all compare our screen times\" with my friends to know I spend an absurd amount of time on my phone. I've spent the better part of the last two years developing systems to curb my screen time, one of which involves physically getting up and walking into another room to scan a $1 NFC tag every time I want to unblock Instagram.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.24,
+          "snippet": "I don't really need a weekly notification from Apple, a good old-fashioned lecture from my parents, or a humiliating round of \"Let's all compare our screen times\" with my friends to know I spend an absurd amount of time on my phone. I've spent the better part of the last two years developing systems to curb my screen time, one of which involves physically getting up and walking into another room t",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had",
+          "url": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/",
+          "why_relevant": "XDA thread about I gave Claude access to my phone's screen time data, and it"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I gave Claude access to my phone's screen time data, and it picked up on habits I didn't know I had",
+      "url": "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Being away from home is fine till I need a file or computer back home. Then there\u2019s the hotel or caf\u00e9 Wi-Fi I don\u2019t trust entirely. A service that gets twitchy about a new location, or my parents calling me to say, \u201cThe computer is frozen and doing the same thing again.\u201d I gave up narrating fixes over the phone and started trying tools that help me troubleshoot remotely.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Samir Makwana",
+          "body": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel\nBeing away from home is fine till I need a file or computer back home. Then there\u2019s the hotel or caf\u00e9 Wi-Fi I don\u2019t trust entirely. A service that gets twitchy about a new location, or my parents calling me to say, \u201cThe computer is frozen and doing the same thing again.\u201d I gave up narrating fixes over the phone and started trying tools that help me troubleshoot remotely.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.24,
+          "snippet": "Being away from home is fine till I need a file or computer back home. Then there\u2019s the hotel or caf\u00e9 Wi-Fi I don\u2019t trust entirely. A service that gets twitchy about a new location, or my parents calling me to say, \u201cThe computer is frozen and doing the same thing again.\u201d I gave up narrating fixes over the phone and started trying tools that help me troubleshoot remotely.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel",
+          "url": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
+          "why_relevant": "XDA thread about I left a Raspberry Pi running Tailscale at my parents' house"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel",
+      "url": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/"
+    }
+  ],
+  "topic": "\"there has to be a better way to\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}

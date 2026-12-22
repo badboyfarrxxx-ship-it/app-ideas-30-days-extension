@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "electricians app for quotes",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I paired Docker containers with these tiny tools, and my productivity has never been better"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-22T11:16:26.438149+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Yash Patel",
+        "body": "I paired Docker containers with these tiny tools, and my productivity has never been better\nRunning useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer to the page already on screen, while Docker keeps the underlying app running on my own setup. That combination has made my everyday workflow feel less scattered, without adding another heavyweight desk",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.24,
+        "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+        "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+        "why_relevant": "XDA thread about I paired Docker containers with these tiny tools, and my pro"
+      },
+      {
+        "author": "Patrick O'Rourke",
+        "body": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps\nThe Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartphone). I am running a few minutes late; my previous meeting is running over. You can also test its unique interface in your browser right now on the phone's official website, tellviolet.com .",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-21",
+        "relevance_hint": 0.24,
+        "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+        "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+        "why_relevant": "XDA thread about This $99 open-source smartphone ditches Android and Linux an"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "electricians app for quotes",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to electricians app for quotes, especially about electricians app quotes?",
+        "search_query": "electricians app quotes",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-22",
+  "range_to": "2026-12-22",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "I paired Docker containers with these tiny tools, and my productivity has never been better\nRunning useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer to the page already on screen, while Docker keeps the underlying app running on my own setup. That combination has made my everyday workflow feel less scattered, without adding another heavyweight desk",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.24,
+          "snippet": "Running useful services in Docker is one thing; making them part of the way I browse is another. I noticed that the friction rarely came from the containers themselves. It came from the little interruptions around them: switching tabs, copying links, opening dashboards, and repeating actions that should take a click. Browser extensions help close that gap. They bring a self-hosted service closer t",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+          "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+          "why_relevant": "XDA thread about I paired Docker containers with these tiny tools, and my pro"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+      "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick O'Rourke",
+          "body": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps\nThe Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartphone). I am running a few minutes late; my previous meeting is running over. You can also test its unique interface in your browser right now on the phone's official website, tellviolet.com .",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-21",
+          "relevance_hint": 0.24,
+          "snippet": "The Violet Phone ditches Android, Linux, and any semblance of a more traditional app store in favor of an open-source operating system built on the \"military-grade\" seL4 microkernel , a capability-based microkernel designed for high security and real-time performance. The device also costs only $99 and features a familiar slab-style smartphone design (basically, it looks like every modern smartpho",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+          "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/",
+          "why_relevant": "XDA thread about This $99 open-source smartphone ditches Android and Linux an"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "This $99 open-source smartphone ditches Android and Linux and wants you to vibe-code your own apps",
+      "url": "https://www.xda-developers.com/this-99-open-source-smartphone-ditches-android-linux-lets-you-build-your-own-apps-with-ai/"
+    }
+  ],
+  "topic": "electricians app for quotes",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
