@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "teachers \"I wish there was an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced Microsoft To Do with free, open-source Super Productivity"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-23T00:17:56.707366+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Patrick Hearn",
+        "body": "I replaced Microsoft To Do with free, open-source Super Productivity\nMicrosoft To Do has been the go-to way to track daily tasks since it originally launched in 2017, but Microsoft recently announced the application will be coming to a close in 2027. Microsoft To Do will retire on June 30, 2027, and users are urged to switch to another application before that day comes. There are a lot of options out there, but few provide the same functionality as Super Productivity . The aptly named app is more than just a to-do list, and I've found it to be an enormously useful way to track my working day.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+        "local_rank_score": 0.3595,
+        "local_relevance": 0.18,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.39,
+        "snippet": "Microsoft To Do has been the go-to way to track daily tasks since it originally launched in 2017, but Microsoft recently announced the application will be coming to a close in 2027. Microsoft To Do will retire on June 30, 2027, and users are urged to switch to another application before that day comes. There are a lot of options out there, but few provide the same functionality as Super Productivi",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced Microsoft To Do with free, open-source Super Productivity",
+        "url": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+        "why_relevant": "XDA thread about I replaced Microsoft To Do with free, open-source Super Prod"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "teachers \"I wish there was an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to teachers \"I wish there was an app\", especially about teachers \"i wish there app\"?",
+        "search_query": "teachers \"i wish there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-23",
+  "range_to": "2026-12-23",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Microsoft To Do has been the go-to way to track daily tasks since it originally launched in 2017, but Microsoft recently announced the application will be coming to a close in 2027. Microsoft To Do will retire on June 30, 2027, and users are urged to switch to another application before that day comes. There are a lot of options out there, but few provide the same functionality as Super Productivi",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick Hearn",
+          "body": "I replaced Microsoft To Do with free, open-source Super Productivity\nMicrosoft To Do has been the go-to way to track daily tasks since it originally launched in 2017, but Microsoft recently announced the application will be coming to a close in 2027. Microsoft To Do will retire on June 30, 2027, and users are urged to switch to another application before that day comes. There are a lot of options out there, but few provide the same functionality as Super Productivity . The aptly named app is more than just a to-do list, and I've found it to be an enormously useful way to track my working day.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+          "local_rank_score": 0.3595,
+          "local_relevance": 0.18,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.39,
+          "snippet": "Microsoft To Do has been the go-to way to track daily tasks since it originally launched in 2017, but Microsoft recently announced the application will be coming to a close in 2027. Microsoft To Do will retire on June 30, 2027, and users are urged to switch to another application before that day comes. There are a lot of options out there, but few provide the same functionality as Super Productivi",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced Microsoft To Do with free, open-source Super Productivity",
+          "url": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/",
+          "why_relevant": "XDA thread about I replaced Microsoft To Do with free, open-source Super Prod"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced Microsoft To Do with free, open-source Super Productivity",
+      "url": "https://www.xda-developers.com/i-replaced-microsoft-to-do-with-free-open-source-super-productivity/"
+    }
+  ],
+  "topic": "teachers \"I wish there was an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

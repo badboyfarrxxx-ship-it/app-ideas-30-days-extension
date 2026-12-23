@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "parents \"I would pay for an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-23T00:17:59.609654+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Rich Edmonds",
+        "body": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant\nI grew sick and tired of my Zigbee-powered leak sensor being unavailable. Home Assistant would state that this perfectly healthy sensor was out of use, only to then have it randomly appear again. But most of the time, it's not providing any data, which doesn't really work for a device we're relying on for alerts of a leak in the utility room. Thankfully, the washing machine and fridge have yet to create a puddle of water (touch wood), but it's irritating to see the sensor unavailable within Home Assistant and my new smart home dashboard web app. I managed to solve it by migrating the Zigbee ch",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+        "local_rank_score": 0.3595,
+        "local_relevance": 0.18,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.39,
+        "snippet": "I grew sick and tired of my Zigbee-powered leak sensor being unavailable. Home Assistant would state that this perfectly healthy sensor was out of use, only to then have it randomly appear again. But most of the time, it's not providing any data, which doesn't really work for a device we're relying on for alerts of a leak in the utility room. Thankfully, the washing machine and fridge have yet to",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant",
+        "url": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+        "why_relevant": "XDA thread about I moved my Zigbee network to a channel my Wi-Fi doesn't touc"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "parents \"I would pay for an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to parents \"I would pay for an app\", especially about parents \"i pay app\"?",
+        "search_query": "parents \"i pay app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-23",
+  "range_to": "2026-12-23",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I grew sick and tired of my Zigbee-powered leak sensor being unavailable. Home Assistant would state that this perfectly healthy sensor was out of use, only to then have it randomly appear again. But most of the time, it's not providing any data, which doesn't really work for a device we're relying on for alerts of a leak in the utility room. Thankfully, the washing machine and fridge have yet to",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Rich Edmonds",
+          "body": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant\nI grew sick and tired of my Zigbee-powered leak sensor being unavailable. Home Assistant would state that this perfectly healthy sensor was out of use, only to then have it randomly appear again. But most of the time, it's not providing any data, which doesn't really work for a device we're relying on for alerts of a leak in the utility room. Thankfully, the washing machine and fridge have yet to create a puddle of water (touch wood), but it's irritating to see the sensor unavailable within Home Assistant and my new smart home dashboard web app. I managed to solve it by migrating the Zigbee ch",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+          "local_rank_score": 0.3595,
+          "local_relevance": 0.18,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.39,
+          "snippet": "I grew sick and tired of my Zigbee-powered leak sensor being unavailable. Home Assistant would state that this perfectly healthy sensor was out of use, only to then have it randomly appear again. But most of the time, it's not providing any data, which doesn't really work for a device we're relying on for alerts of a leak in the utility room. Thankfully, the washing machine and fridge have yet to",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant",
+          "url": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/",
+          "why_relevant": "XDA thread about I moved my Zigbee network to a channel my Wi-Fi doesn't touc"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I moved my Zigbee network to a channel my Wi-Fi doesn't touch, and my sensors stopped dropping out of Home Assistant",
+      "url": "https://www.xda-developers.com/moved-zigbee-network-to-channel-wi-fi-doesnt-touch/"
+    }
+  ],
+  "topic": "parents \"I would pay for an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
