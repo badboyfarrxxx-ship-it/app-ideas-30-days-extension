@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-24T18:36:15.478165+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Korbin Brown",
+        "body": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature\nBest practice says that storage pools should usually be composed of same-size hard disks. There's merit to that advice, because my NAS is running RAIDZ2 and only cares about the smallest disk in the pool. If I drop bigger drives into the array, the excess space is simply wasted.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-24",
+        "relevance_hint": 0.24,
+        "snippet": "Best practice says that storage pools should usually be composed of same-size hard disks. There's merit to that advice, because my NAS is running RAIDZ2 and only cares about the smallest disk in the pool. If I drop bigger drives into the array, the excess space is simply wasted.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature",
+        "url": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+        "why_relevant": "XDA thread about My mismatched SSDs now act like one drive, thanks to a built"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\", especially about truckers \"is there app that\"?",
+        "search_query": "truckers \"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-24",
+  "range_to": "2026-12-24",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Best practice says that storage pools should usually be composed of same-size hard disks. There's merit to that advice, because my NAS is running RAIDZ2 and only cares about the smallest disk in the pool. If I drop bigger drives into the array, the excess space is simply wasted.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature\nBest practice says that storage pools should usually be composed of same-size hard disks. There's merit to that advice, because my NAS is running RAIDZ2 and only cares about the smallest disk in the pool. If I drop bigger drives into the array, the excess space is simply wasted.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-24",
+          "relevance_hint": 0.24,
+          "snippet": "Best practice says that storage pools should usually be composed of same-size hard disks. There's merit to that advice, because my NAS is running RAIDZ2 and only cares about the smallest disk in the pool. If I drop bigger drives into the array, the excess space is simply wasted.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature",
+          "url": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/",
+          "why_relevant": "XDA thread about My mismatched SSDs now act like one drive, thanks to a built"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "My mismatched SSDs now act like one drive, thanks to a built-in Windows 11 feature",
+      "url": "https://www.xda-developers.com/pool-mismatched-ssds-windows-11-storage-spaces/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
