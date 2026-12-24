@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"why is there no app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/turned-android-auto-into-a-gta-6-minimap"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/turned-android-auto-into-a-gta-6-minimap"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-24T00:07:43.664331+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Joe Rice-Jones",
+        "body": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City\nEver since retrofitting the hardware my Mazda 6 needed for Android Auto , I've ditched the OEM navigation . Not having to pay for yearly map updates is a big plus, but I pay for it with reviews and sponsored content on Google Maps. That's partly why many users replace Google Maps with another option , and I can see their point.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-23",
+        "relevance_hint": 0.24,
+        "snippet": "Ever since retrofitting the hardware my Mazda 6 needed for Android Auto , I've ditched the OEM navigation . Not having to pay for yearly map updates is a big plus, but I pay for it with reviews and sponsored content on Google Maps. That's partly why many users replace Google Maps with another option , and I can see their point.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City",
+        "url": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+        "why_relevant": "XDA thread about I turned Android Auto into a GTA 6 minimap, and now every dr"
+      },
+      {
+        "author": "Brian Burgess",
+        "body": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro\nI was looking for ways to speed up my self-hosted media on my big screen. Cheap streaming sticks and quality boxes like my Shield TV do a decent job, but there's always room for improvement. I changed settings to improve my Shield TV's performance , but I kept thinking about how my older Raspberry Pi would handle my media.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-23",
+        "relevance_hint": 0.24,
+        "snippet": "I was looking for ways to speed up my self-hosted media on my big screen. Cheap streaming sticks and quality boxes like my Shield TV do a decent job, but there's always room for improvement. I changed settings to improve my Shield TV's performance , but I kept thinking about how my older Raspberry Pi would handle my media.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro",
+        "url": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+        "why_relevant": "XDA thread about I built a media box with a 7-year-old Pi 4, and it loads my"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"why is there no app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"why is there no app\", especially about \"why there no app\"?",
+        "search_query": "\"why there no app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-24",
+  "range_to": "2026-12-24",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/turned-android-auto-into-a-gta-6-minimap",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Ever since retrofitting the hardware my Mazda 6 needed for Android Auto , I've ditched the OEM navigation . Not having to pay for yearly map updates is a big plus, but I pay for it with reviews and sponsored content on Google Maps. That's partly why many users replace Google Maps with another option , and I can see their point.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Joe Rice-Jones",
+          "body": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City\nEver since retrofitting the hardware my Mazda 6 needed for Android Auto , I've ditched the OEM navigation . Not having to pay for yearly map updates is a big plus, but I pay for it with reviews and sponsored content on Google Maps. That's partly why many users replace Google Maps with another option , and I can see their point.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-23",
+          "relevance_hint": 0.24,
+          "snippet": "Ever since retrofitting the hardware my Mazda 6 needed for Android Auto , I've ditched the OEM navigation . Not having to pay for yearly map updates is a big plus, but I pay for it with reviews and sponsored content on Google Maps. That's partly why many users replace Google Maps with another option , and I can see their point.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City",
+          "url": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/",
+          "why_relevant": "XDA thread about I turned Android Auto into a GTA 6 minimap, and now every dr"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I turned Android Auto into a GTA 6 minimap, and now every drive feels like I'm in Vice City",
+      "url": "https://www.xda-developers.com/turned-android-auto-into-a-gta-6-minimap/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I was looking for ways to speed up my self-hosted media on my big screen. Cheap streaming sticks and quality boxes like my Shield TV do a decent job, but there's always room for improvement. I changed settings to improve my Shield TV's performance , but I kept thinking about how my older Raspberry Pi would handle my media.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Brian Burgess",
+          "body": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro\nI was looking for ways to speed up my self-hosted media on my big screen. Cheap streaming sticks and quality boxes like my Shield TV do a decent job, but there's always room for improvement. I changed settings to improve my Shield TV's performance , but I kept thinking about how my older Raspberry Pi would handle my media.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-23",
+          "relevance_hint": 0.24,
+          "snippet": "I was looking for ways to speed up my self-hosted media on my big screen. Cheap streaming sticks and quality boxes like my Shield TV do a decent job, but there's always room for improvement. I changed settings to improve my Shield TV's performance , but I kept thinking about how my older Raspberry Pi would handle my media.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro",
+          "url": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/",
+          "why_relevant": "XDA thread about I built a media box with a 7-year-old Pi 4, and it loads my"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I built a media box with a 7-year-old Pi 4, and it loads my media library faster than my Shield TV Pro",
+      "url": "https://www.xda-developers.com/i-built-a-media-box-with-a-7-year-old-pi-4-loads-my-media-library-faster-than-my-shield-tv-pro/"
+    }
+  ],
+  "topic": "\"why is there no app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
