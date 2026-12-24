@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"there has to be a better way to\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-24T11:19:05.450838+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge\nThere are plenty of reasons to use an e-ink display in your projects, other than the fact that they look fantastic. One of them is how little battery it needs to keep on, as one charge can keep one going for a long time. For example, someone used one in an ESP32-C6 project that turns it into an air monitor, and it could run for 80 days on a single charge.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-24",
+        "relevance_hint": 0.24,
+        "snippet": "There are plenty of reasons to use an e-ink display in your projects, other than the fact that they look fantastic. One of them is how little battery it needs to keep on, as one charge can keep one going for a long time. For example, someone used one in an ESP32-C6 project that turns it into an air monitor, and it could run for 80 days on a single charge.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge",
+        "url": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+        "why_relevant": "XDA thread about This cool ESP32-C6 e-ink air monitor runs for 80 days off a"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers\nWith all the AI-powered recompilations of classic games out there, we've been swamped with titles getting a second life thanks to the efforts of fans. However, not all projects claim to be both hand-made, with brand-new content, and with help from the original developers of the game. And as wild as that sounds on paper, that's exactly what this fan-made Lego Racers addition claims to be.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-24",
+        "relevance_hint": 0.24,
+        "snippet": "With all the AI-powered recompilations of classic games out there, we've been swamped with titles getting a second life thanks to the efforts of fans. However, not all projects claim to be both hand-made, with brand-new content, and with help from the original developers of the game. And as wild as that sounds on paper, that's exactly what this fan-made Lego Racers addition claims to be.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers",
+        "url": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+        "why_relevant": "XDA thread about After 27 years, Lego Racers got new fan-made tracks with hel"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"there has to be a better way to\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"there has to be a better way to\", especially about \"there has be better way to\"?",
+        "search_query": "\"there has be better way to\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-24",
+  "range_to": "2026-12-24",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There are plenty of reasons to use an e-ink display in your projects, other than the fact that they look fantastic. One of them is how little battery it needs to keep on, as one charge can keep one going for a long time. For example, someone used one in an ESP32-C6 project that turns it into an air monitor, and it could run for 80 days on a single charge.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge\nThere are plenty of reasons to use an e-ink display in your projects, other than the fact that they look fantastic. One of them is how little battery it needs to keep on, as one charge can keep one going for a long time. For example, someone used one in an ESP32-C6 project that turns it into an air monitor, and it could run for 80 days on a single charge.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-24",
+          "relevance_hint": 0.24,
+          "snippet": "There are plenty of reasons to use an e-ink display in your projects, other than the fact that they look fantastic. One of them is how little battery it needs to keep on, as one charge can keep one going for a long time. For example, someone used one in an ESP32-C6 project that turns it into an air monitor, and it could run for 80 days on a single charge.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge",
+          "url": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
+          "why_relevant": "XDA thread about This cool ESP32-C6 e-ink air monitor runs for 80 days off a"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge",
+      "url": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "With all the AI-powered recompilations of classic games out there, we've been swamped with titles getting a second life thanks to the efforts of fans. However, not all projects claim to be both hand-made, with brand-new content, and with help from the original developers of the game. And as wild as that sounds on paper, that's exactly what this fan-made Lego Racers addition claims to be.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers\nWith all the AI-powered recompilations of classic games out there, we've been swamped with titles getting a second life thanks to the efforts of fans. However, not all projects claim to be both hand-made, with brand-new content, and with help from the original developers of the game. And as wild as that sounds on paper, that's exactly what this fan-made Lego Racers addition claims to be.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-24",
+          "relevance_hint": 0.24,
+          "snippet": "With all the AI-powered recompilations of classic games out there, we've been swamped with titles getting a second life thanks to the efforts of fans. However, not all projects claim to be both hand-made, with brand-new content, and with help from the original developers of the game. And as wild as that sounds on paper, that's exactly what this fan-made Lego Racers addition claims to be.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers",
+          "url": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
+          "why_relevant": "XDA thread about After 27 years, Lego Racers got new fan-made tracks with hel"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers",
+      "url": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/"
+    }
+  ],
+  "topic": "\"there has to be a better way to\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
