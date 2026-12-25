@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-25T23:50:14.427975+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ty Sherback",
+        "body": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one\nMany of the changes that Microsoft made during the transition from Windows 10 to Windows 11 were done with the goal of modernizing the UI in mind. This is clear from their continued push to leave behind the Control Panel in favor of the Settings app, and while that's the prime example many bring up when voicing their complaints about bloat, the File Explorer went through a transformation of its own.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-25",
+        "relevance_hint": 0.24,
+        "snippet": "Many of the changes that Microsoft made during the transition from Windows 10 to Windows 11 were done with the goal of modernizing the UI in mind. This is clear from their continued push to leave behind the Control Panel in favor of the Settings app, and while that's the prime example many bring up when voicing their complaints about bloat, the File Explorer went through a transformation of its ow",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one",
+        "url": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+        "why_relevant": "XDA thread about Windows 11's File Explorer got slower because Microsoft rebu"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-25",
+  "range_to": "2026-12-25",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Many of the changes that Microsoft made during the transition from Windows 10 to Windows 11 were done with the goal of modernizing the UI in mind. This is clear from their continued push to leave behind the Control Panel in favor of the Settings app, and while that's the prime example many bring up when voicing their complaints about bloat, the File Explorer went through a transformation of its ow",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one\nMany of the changes that Microsoft made during the transition from Windows 10 to Windows 11 were done with the goal of modernizing the UI in mind. This is clear from their continued push to leave behind the Control Panel in favor of the Settings app, and while that's the prime example many bring up when voicing their complaints about bloat, the File Explorer went through a transformation of its own.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-25",
+          "relevance_hint": 0.24,
+          "snippet": "Many of the changes that Microsoft made during the transition from Windows 10 to Windows 11 were done with the goal of modernizing the UI in mind. This is clear from their continued push to leave behind the Control Panel in favor of the Settings app, and while that's the prime example many bring up when voicing their complaints about bloat, the File Explorer went through a transformation of its ow",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one",
+          "url": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
+          "why_relevant": "XDA thread about Windows 11's File Explorer got slower because Microsoft rebu"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one",
+      "url": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
