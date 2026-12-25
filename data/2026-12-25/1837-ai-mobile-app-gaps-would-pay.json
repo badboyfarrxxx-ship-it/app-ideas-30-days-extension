@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "AI mobile app gaps \"would pay\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-25T18:37:09.227760+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Nolen Jonker",
+        "body": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival\nMicrosoft has been pushing Copilot across the 365 suite pretty aggressively. It's on by default in paid accounts, and you have to turn it off per supported app and per device if you don't want AI in your workflow. You can use Copilot without a Microsoft 365 subscription, but deeper integration and expanded usage in Microsoft 365 apps are included with eligible subscriptions. So it's a bit of a lose-lose situation in my books: it's invasive when you have it, and it can restrict your workflow when you don't.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+        "local_rank_score": 0.38,
+        "local_relevance": 0.2,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-25",
+        "relevance_hint": 0.41,
+        "snippet": "Microsoft has been pushing Copilot across the 365 suite pretty aggressively. It's on by default in paid accounts, and you have to turn it off per supported app and per device if you don't want AI in your workflow. You can use Copilot without a Microsoft 365 subscription, but deeper integration and expanded usage in Microsoft 365 apps are included with eligible subscriptions. So it's a bit of a los",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival",
+        "url": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+        "why_relevant": "XDA thread about I connected my local LLM to LibreOffice, and it finally feel"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "AI mobile app gaps \"would pay\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to AI mobile app gaps \"would pay\"?",
+        "search_query": "ai mobile app gaps \"would pay\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-25",
+  "range_to": "2026-12-25",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 17.0,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Microsoft has been pushing Copilot across the 365 suite pretty aggressively. It's on by default in paid accounts, and you have to turn it off per supported app and per device if you don't want AI in your workflow. You can use Copilot without a Microsoft 365 subscription, but deeper integration and expanded usage in Microsoft 365 apps are included with eligible subscriptions. So it's a bit of a los",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Nolen Jonker",
+          "body": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival\nMicrosoft has been pushing Copilot across the 365 suite pretty aggressively. It's on by default in paid accounts, and you have to turn it off per supported app and per device if you don't want AI in your workflow. You can use Copilot without a Microsoft 365 subscription, but deeper integration and expanded usage in Microsoft 365 apps are included with eligible subscriptions. So it's a bit of a lose-lose situation in my books: it's invasive when you have it, and it can restrict your workflow when you don't.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+          "local_rank_score": 0.38,
+          "local_relevance": 0.2,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-25",
+          "relevance_hint": 0.41,
+          "snippet": "Microsoft has been pushing Copilot across the 365 suite pretty aggressively. It's on by default in paid accounts, and you have to turn it off per supported app and per device if you don't want AI in your workflow. You can use Copilot without a Microsoft 365 subscription, but deeper integration and expanded usage in Microsoft 365 apps are included with eligible subscriptions. So it's a bit of a los",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival",
+          "url": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/",
+          "why_relevant": "XDA thread about I connected my local LLM to LibreOffice, and it finally feel"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival",
+      "url": "https://www.xda-developers.com/connected-local-llm-to-libreoffice-it-finally-feels-like-real-microsoft-365-rival/"
+    }
+  ],
+  "topic": "AI mobile app gaps \"would pay\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
