@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "electricians app for quotes",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I am switching from OneNote to Obsidian just because of this free third-party plugin"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-26T14:48:56.029325+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Brian Burgess",
+        "body": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix\nThe 2019 Nvidia Shield TV Pro is an outstanding media box for all kinds of entertainment, including cloud gaming, streaming, self-hosting media, retro gaming, music, and more. With an Android TV-powered media box like the Shield TV, you can sideload and run virtually any app you want for local and streaming media, gaming, and interface customization.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-26",
+        "relevance_hint": 0.24,
+        "snippet": "The 2019 Nvidia Shield TV Pro is an outstanding media box for all kinds of entertainment, including cloud gaming, streaming, self-hosting media, retro gaming, music, and more. With an Android TV-powered media box like the Shield TV, you can sideload and run virtually any app you want for local and streaming media, gaming, and interface customization.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix",
+        "url": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+        "why_relevant": "XDA thread about The 2019 Shield TV's missing features are exactly what the S"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I am switching from OneNote to Obsidian just because of this free third-party plugin\nI rarely open OneNote with the intention of creating a to-do list. By the time I am done taking notes on an app, though, I usually have one. There are features to test, screenshots to capture, and a few things to double-check before I start working on a draft.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-26",
+        "relevance_hint": 0.24,
+        "snippet": "I rarely open OneNote with the intention of creating a to-do list. By the time I am done taking notes on an app, though, I usually have one. There are features to test, screenshots to capture, and a few things to double-check before I start working on a draft.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+        "url": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+        "why_relevant": "XDA thread about I am switching from OneNote to Obsidian just because of this"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "electricians app for quotes",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to electricians app for quotes, especially about electricians app quotes?",
+        "search_query": "electricians app quotes",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-26",
+  "range_to": "2026-12-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "The 2019 Nvidia Shield TV Pro is an outstanding media box for all kinds of entertainment, including cloud gaming, streaming, self-hosting media, retro gaming, music, and more. With an Android TV-powered media box like the Shield TV, you can sideload and run virtually any app you want for local and streaming media, gaming, and interface customization.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Brian Burgess",
+          "body": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix\nThe 2019 Nvidia Shield TV Pro is an outstanding media box for all kinds of entertainment, including cloud gaming, streaming, self-hosting media, retro gaming, music, and more. With an Android TV-powered media box like the Shield TV, you can sideload and run virtually any app you want for local and streaming media, gaming, and interface customization.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-26",
+          "relevance_hint": 0.24,
+          "snippet": "The 2019 Nvidia Shield TV Pro is an outstanding media box for all kinds of entertainment, including cloud gaming, streaming, self-hosting media, retro gaming, music, and more. With an Android TV-powered media box like the Shield TV, you can sideload and run virtually any app you want for local and streaming media, gaming, and interface customization.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix",
+          "url": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/",
+          "why_relevant": "XDA thread about The 2019 Shield TV's missing features are exactly what the S"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The 2019 Shield TV's missing features are exactly what the Shield TV 2 needs to fix",
+      "url": "https://www.xda-developers.com/the-2019-shield-tvs-missing-features-are-exactly-what-shield-tv-2-needs-to-fix/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I rarely open OneNote with the intention of creating a to-do list. By the time I am done taking notes on an app, though, I usually have one. There are features to test, screenshots to capture, and a few things to double-check before I start working on a draft.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I am switching from OneNote to Obsidian just because of this free third-party plugin\nI rarely open OneNote with the intention of creating a to-do list. By the time I am done taking notes on an app, though, I usually have one. There are features to test, screenshots to capture, and a few things to double-check before I start working on a draft.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-26",
+          "relevance_hint": 0.24,
+          "snippet": "I rarely open OneNote with the intention of creating a to-do list. By the time I am done taking notes on an app, though, I usually have one. There are features to test, screenshots to capture, and a few things to double-check before I start working on a draft.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+          "url": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+          "why_relevant": "XDA thread about I am switching from OneNote to Obsidian just because of this"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+      "url": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/"
+    }
+  ],
+  "topic": "electricians app for quotes",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
