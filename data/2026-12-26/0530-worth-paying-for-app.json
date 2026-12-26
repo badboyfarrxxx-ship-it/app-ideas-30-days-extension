@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"worth paying for\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-26T05:30:54.244758+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Hamlin Rozario",
+        "body": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first\nIf you're paying for a 1Gbps internet connection and getting around 940Mbps on a speed test, I wouldn't lose sleep over the remaining 60Mbps. In fact, that's just about what I used to get when I was on a gigabit plan before I downgraded to 500Mbps. However, if you're only getting 94Mbps over Ethernet, you have a problem that I'm very familiar with. Why 94Mbps specifically, you ask? Well, it's the same reason you weren't getting the full 1000Mbps on your gigabit connection in the first place.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+        "local_rank_score": 0.288,
+        "local_relevance": 0.07,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-25",
+        "relevance_hint": 0.28,
+        "snippet": "If you're paying for a 1Gbps internet connection and getting around 940Mbps on a speed test, I wouldn't lose sleep over the remaining 60Mbps. In fact, that's just about what I used to get when I was on a gigabit plan before I downgraded to 500Mbps. However, if you're only getting 94Mbps over Ethernet, you have a problem that I'm very familiar with. Why 94Mbps specifically, you ask? Well, it's the",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first",
+        "url": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+        "why_relevant": "XDA thread about If your gigabit internet keeps topping out at 94Mbps, I know"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"worth paying for\" app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"worth paying for\" app?",
+        "search_query": "\"worth paying for\" app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-26",
+  "range_to": "2026-12-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+      "local_relevance": 0.07,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.300000000000004,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If you're paying for a 1Gbps internet connection and getting around 940Mbps on a speed test, I wouldn't lose sleep over the remaining 60Mbps. In fact, that's just about what I used to get when I was on a gigabit plan before I downgraded to 500Mbps. However, if you're only getting 94Mbps over Ethernet, you have a problem that I'm very familiar with. Why 94Mbps specifically, you ask? Well, it's the",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Hamlin Rozario",
+          "body": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first\nIf you're paying for a 1Gbps internet connection and getting around 940Mbps on a speed test, I wouldn't lose sleep over the remaining 60Mbps. In fact, that's just about what I used to get when I was on a gigabit plan before I downgraded to 500Mbps. However, if you're only getting 94Mbps over Ethernet, you have a problem that I'm very familiar with. Why 94Mbps specifically, you ask? Well, it's the same reason you weren't getting the full 1000Mbps on your gigabit connection in the first place.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+          "local_rank_score": 0.288,
+          "local_relevance": 0.07,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-25",
+          "relevance_hint": 0.28,
+          "snippet": "If you're paying for a 1Gbps internet connection and getting around 940Mbps on a speed test, I wouldn't lose sleep over the remaining 60Mbps. In fact, that's just about what I used to get when I was on a gigabit plan before I downgraded to 500Mbps. However, if you're only getting 94Mbps over Ethernet, you have a problem that I'm very familiar with. Why 94Mbps specifically, you ask? Well, it's the",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first",
+          "url": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+          "why_relevant": "XDA thread about If your gigabit internet keeps topping out at 94Mbps, I know"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first",
+      "url": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/"
+    }
+  ],
+  "topic": "\"worth paying for\" app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
