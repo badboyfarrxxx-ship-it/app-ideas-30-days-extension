@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "farmers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-27T05:20:25.455981+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play\nIf you've dipped a toe into the world of retro gaming, you'll know that there has been a huge storm of ports in recent months. It's been made possible due to advancements in LLM decompiling and recompiling ability, especially with Claude Opus 5.5. People have been taking classic retro games, having an LLM decompile them, and then rebuilding them so they run natively on PC.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+        "local_rank_score": 0.38,
+        "local_relevance": 0.2,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.24,
+        "snippet": "If you've dipped a toe into the world of retro gaming, you'll know that there has been a huge storm of ports in recent months. It's been made possible due to advancements in LLM decompiling and recompiling ability, especially with Claude Opus 5.5. People have been taking classic retro games, having an LLM decompile them, and then rebuilding them so they run natively on PC.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play",
+        "url": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+        "why_relevant": "XDA thread about There are now two PC fan ports for the PS2 racer Jak X, and"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "farmers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to farmers \"is there an app\", especially about farmers \"is there app\"?",
+        "search_query": "farmers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-27",
+  "range_to": "2026-12-27",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 17.0,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If you've dipped a toe into the world of retro gaming, you'll know that there has been a huge storm of ports in recent months. It's been made possible due to advancements in LLM decompiling and recompiling ability, especially with Claude Opus 5.5. People have been taking classic retro games, having an LLM decompile them, and then rebuilding them so they run natively on PC.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play\nIf you've dipped a toe into the world of retro gaming, you'll know that there has been a huge storm of ports in recent months. It's been made possible due to advancements in LLM decompiling and recompiling ability, especially with Claude Opus 5.5. People have been taking classic retro games, having an LLM decompile them, and then rebuilding them so they run natively on PC.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+          "local_rank_score": 0.38,
+          "local_relevance": 0.2,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.24,
+          "snippet": "If you've dipped a toe into the world of retro gaming, you'll know that there has been a huge storm of ports in recent months. It's been made possible due to advancements in LLM decompiling and recompiling ability, especially with Claude Opus 5.5. People have been taking classic retro games, having an LLM decompile them, and then rebuilding them so they run natively on PC.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play",
+          "url": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+          "why_relevant": "XDA thread about There are now two PC fan ports for the PS2 racer Jak X, and"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play",
+      "url": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/"
+    }
+  ],
+  "topic": "farmers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

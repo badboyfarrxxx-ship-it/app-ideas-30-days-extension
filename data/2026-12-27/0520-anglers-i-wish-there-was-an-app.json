@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "anglers \"I wish there was an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I used Claude Code to add the one feature my favorite open-source app was missing"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-27T05:20:28.250886+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing\nIf you've used Claude Code to any extent, there's a good chance you saw a cute little orange crab-like mascot as part of the app. He's called Clawd (a mix of 'Claude' and 'claw'), and while he's a great face for the software, he doesn't do much more than look pretty. Now, someone has used Claude Code to make itself an adorable animated Clawd mascot that shows what Claude is doing at any given time.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+        "local_rank_score": 0.328,
+        "local_relevance": 0.12,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.39,
+        "snippet": "If you've used Claude Code to any extent, there's a good chance you saw a cute little orange crab-like mascot as part of the app. He's called Clawd (a mix of 'Claude' and 'claw'), and while he's a great face for the software, he doesn't do much more than look pretty. Now, someone has used Claude Code to make itself an adorable animated Clawd mascot that shows what Claude is doing at any given time",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
+        "url": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+        "why_relevant": "XDA thread about Someone used Claude Code to make a mini-Clawd that acts out"
+      },
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I used Claude Code to add the one feature my favorite open-source app was missing\nThere was once a time when you needed one of two things to bring a random idea you had in the shower to life. You either needed pockets deep enough to hire a developer with experience bringing other such ideas to life, or a considerable amount of time, patience, and dedication to take it upon yourself to learn how to code.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+        "local_rank_score": 0.328,
+        "local_relevance": 0.12,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.39,
+        "snippet": "There was once a time when you needed one of two things to bring a random idea you had in the shower to life. You either needed pockets deep enough to hire a developer with experience bringing other such ideas to life, or a considerable amount of time, patience, and dedication to take it upon yourself to learn how to code.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I used Claude Code to add the one feature my favorite open-source app was missing",
+        "url": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+        "why_relevant": "XDA thread about I used Claude Code to add the one feature my favorite open-s"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "anglers \"I wish there was an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to anglers \"I wish there was an app\", especially about anglers \"i wish there app\"?",
+        "search_query": "anglers \"i wish there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-27",
+  "range_to": "2026-12-27",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+      "local_relevance": 0.12,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.399999999999999,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If you've used Claude Code to any extent, there's a good chance you saw a cute little orange crab-like mascot as part of the app. He's called Clawd (a mix of 'Claude' and 'claw'), and while he's a great face for the software, he doesn't do much more than look pretty. Now, someone has used Claude Code to make itself an adorable animated Clawd mascot that shows what Claude is doing at any given time",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing\nIf you've used Claude Code to any extent, there's a good chance you saw a cute little orange crab-like mascot as part of the app. He's called Clawd (a mix of 'Claude' and 'claw'), and while he's a great face for the software, he doesn't do much more than look pretty. Now, someone has used Claude Code to make itself an adorable animated Clawd mascot that shows what Claude is doing at any given time.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+          "local_rank_score": 0.328,
+          "local_relevance": 0.12,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.39,
+          "snippet": "If you've used Claude Code to any extent, there's a good chance you saw a cute little orange crab-like mascot as part of the app. He's called Clawd (a mix of 'Claude' and 'claw'), and while he's a great face for the software, he doesn't do much more than look pretty. Now, someone has used Claude Code to make itself an adorable animated Clawd mascot that shows what Claude is doing at any given time",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
+          "url": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+          "why_relevant": "XDA thread about Someone used Claude Code to make a mini-Clawd that acts out"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
+      "url": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+      "local_relevance": 0.12,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 11.399999999999999,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "There was once a time when you needed one of two things to bring a random idea you had in the shower to life. You either needed pockets deep enough to hire a developer with experience bringing other such ideas to life, or a considerable amount of time, patience, and dedication to take it upon yourself to learn how to code.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I used Claude Code to add the one feature my favorite open-source app was missing\nThere was once a time when you needed one of two things to bring a random idea you had in the shower to life. You either needed pockets deep enough to hire a developer with experience bringing other such ideas to life, or a considerable amount of time, patience, and dedication to take it upon yourself to learn how to code.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+          "local_rank_score": 0.328,
+          "local_relevance": 0.12,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.39,
+          "snippet": "There was once a time when you needed one of two things to bring a random idea you had in the shower to life. You either needed pockets deep enough to hire a developer with experience bringing other such ideas to life, or a considerable amount of time, patience, and dedication to take it upon yourself to learn how to code.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I used Claude Code to add the one feature my favorite open-source app was missing",
+          "url": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+          "why_relevant": "XDA thread about I used Claude Code to add the one feature my favorite open-s"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I used Claude Code to add the one feature my favorite open-source app was missing",
+      "url": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/"
+    }
+  ],
+  "topic": "anglers \"I wish there was an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
