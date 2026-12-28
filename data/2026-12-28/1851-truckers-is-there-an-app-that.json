@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-28T18:51:17.545666+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Harish Jonnalagadda",
+        "body": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch\nThere are all varieties of power banks these days, from tiny 5,000mAh products to 25,000mAh 200W power banks that charge all of your devices at once. I prefer magnetic power banks as they're convenient to use and not too bulky when attached to a phone.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-28",
+        "relevance_hint": 0.24,
+        "snippet": "There are all varieties of power banks these days, from tiny 5,000mAh products to 25,000mAh 200W power banks that charge all of your devices at once. I prefer magnetic power banks as they're convenient to use and not too bulky when attached to a phone.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch",
+        "url": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+        "why_relevant": "XDA thread about I used a Qi 2 power bank with liquid cooling, and it actuall"
+      },
+      {
+        "author": "Abhishek Kumar Mishra",
+        "body": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC\nVLC media player needs no introduction. I've been using it since Windows 7, and that says a lot about its stability. The software is still free and doesn't lack features if you compare it to anything else. Even a beginner knows that there's no simpler option than picking up VLC as a third-party media player. Despite Microsoft's efforts to improve native apps in Windows 11, the built-in media player doesn't get the same level of attention. I've tried many other players, including PotPlayer and a few others. But I still came back to VLC for one reason or another.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-28",
+        "relevance_hint": 0.24,
+        "snippet": "VLC media player needs no introduction. I've been using it since Windows 7, and that says a lot about its stability. The software is still free and doesn't lack features if you compare it to anything else. Even a beginner knows that there's no simpler option than picking up VLC as a third-party media player. Despite Microsoft's efforts to improve native apps in Windows 11, the built-in media playe",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC",
+        "url": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+        "why_relevant": "XDA thread about I ditched VLC for this lightweight video player, and everyth"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc\nDid you get everything you wanted for Christmas? If not, you can take solace in the fact that someone, somewhere, gave us one of the coolest Christmas presents out there. Someone has managed to get their hands on Windows 3.1's source code from an old IBM OS/2 disc, and they published the entire thing on Christmas Day. Thanks, Santa.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-28",
+        "relevance_hint": 0.24,
+        "snippet": "Did you get everything you wanted for Christmas? If not, you can take solace in the fact that someone, somewhere, gave us one of the coolest Christmas presents out there. Someone has managed to get their hands on Windows 3.1's source code from an old IBM OS/2 disc, and they published the entire thing on Christmas Day. Thanks, Santa.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc",
+        "url": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+        "why_relevant": "XDA thread about Someone just leaked Windows 3.1's source code from an IBM OS"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\", especially about truckers \"is there app that\"?",
+        "search_query": "truckers \"is there app that\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-28",
+  "range_to": "2026-12-28",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There are all varieties of power banks these days, from tiny 5,000mAh products to 25,000mAh 200W power banks that charge all of your devices at once. I prefer magnetic power banks as they're convenient to use and not too bulky when attached to a phone.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Harish Jonnalagadda",
+          "body": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch\nThere are all varieties of power banks these days, from tiny 5,000mAh products to 25,000mAh 200W power banks that charge all of your devices at once. I prefer magnetic power banks as they're convenient to use and not too bulky when attached to a phone.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-28",
+          "relevance_hint": 0.24,
+          "snippet": "There are all varieties of power banks these days, from tiny 5,000mAh products to 25,000mAh 200W power banks that charge all of your devices at once. I prefer magnetic power banks as they're convenient to use and not too bulky when attached to a phone.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch",
+          "url": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/",
+          "why_relevant": "XDA thread about I used a Qi 2 power bank with liquid cooling, and it actuall"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I used a Qi 2 power bank with liquid cooling, and it actually works \u2014 but there's a catch",
+      "url": "https://www.xda-developers.com/ugreen-magflow-pro-qi-22-power-bank-uses-liquid-cooling-and-it-works/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "VLC media player needs no introduction. I've been using it since Windows 7, and that says a lot about its stability. The software is still free and doesn't lack features if you compare it to anything else. Even a beginner knows that there's no simpler option than picking up VLC as a third-party media player. Despite Microsoft's efforts to improve native apps in Windows 11, the built-in media playe",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhishek Kumar Mishra",
+          "body": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC\nVLC media player needs no introduction. I've been using it since Windows 7, and that says a lot about its stability. The software is still free and doesn't lack features if you compare it to anything else. Even a beginner knows that there's no simpler option than picking up VLC as a third-party media player. Despite Microsoft's efforts to improve native apps in Windows 11, the built-in media player doesn't get the same level of attention. I've tried many other players, including PotPlayer and a few others. But I still came back to VLC for one reason or another.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-28",
+          "relevance_hint": 0.24,
+          "snippet": "VLC media player needs no introduction. I've been using it since Windows 7, and that says a lot about its stability. The software is still free and doesn't lack features if you compare it to anything else. Even a beginner knows that there's no simpler option than picking up VLC as a third-party media player. Despite Microsoft's efforts to improve native apps in Windows 11, the built-in media playe",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC",
+          "url": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/",
+          "why_relevant": "XDA thread about I ditched VLC for this lightweight video player, and everyth"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I ditched VLC for this lightweight video player, and everything feels snappier on my Windows PC",
+      "url": "https://www.xda-developers.com/i-ditched-vlc-for-this-lightweight-video-player-and-everything-feels-snappy/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Did you get everything you wanted for Christmas? If not, you can take solace in the fact that someone, somewhere, gave us one of the coolest Christmas presents out there. Someone has managed to get their hands on Windows 3.1's source code from an old IBM OS/2 disc, and they published the entire thing on Christmas Day. Thanks, Santa.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc\nDid you get everything you wanted for Christmas? If not, you can take solace in the fact that someone, somewhere, gave us one of the coolest Christmas presents out there. Someone has managed to get their hands on Windows 3.1's source code from an old IBM OS/2 disc, and they published the entire thing on Christmas Day. Thanks, Santa.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-28",
+          "relevance_hint": 0.24,
+          "snippet": "Did you get everything you wanted for Christmas? If not, you can take solace in the fact that someone, somewhere, gave us one of the coolest Christmas presents out there. Someone has managed to get their hands on Windows 3.1's source code from an old IBM OS/2 disc, and they published the entire thing on Christmas Day. Thanks, Santa.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc",
+          "url": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/",
+          "why_relevant": "XDA thread about Someone just leaked Windows 3.1's source code from an IBM OS"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Someone just leaked Windows 3.1's source code from an IBM OS/2 disc",
+      "url": "https://www.xda-developers.com/someone-just-leaked-windows-31s-source-code-from-an-ibm-os2-disc/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
