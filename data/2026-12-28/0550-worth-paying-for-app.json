@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"worth paying for\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-28T05:50:45.596040+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Tanveer Singh",
+        "body": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long\nPlex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+        "local_rank_score": 0.33999999999999997,
+        "local_relevance": 0.15,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.28,
+        "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+        "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+        "why_relevant": "XDA thread about I've used Plex for years, but I can't believe I slept on its"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"worth paying for\" app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"worth paying for\" app?",
+        "search_query": "\"worth paying for\" app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-28",
+  "range_to": "2026-12-28",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+      "local_relevance": 0.15,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.900000000000006,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Tanveer Singh",
+          "body": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long\nPlex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+          "local_rank_score": 0.33999999999999997,
+          "local_relevance": 0.15,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.28,
+          "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+          "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+          "why_relevant": "XDA thread about I've used Plex for years, but I can't believe I slept on its"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+      "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/"
+    }
+  ],
+  "topic": "\"worth paying for\" app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

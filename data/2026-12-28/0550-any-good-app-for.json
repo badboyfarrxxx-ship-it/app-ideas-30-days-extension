@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I changed one setting on my Samsung phone, and now it barely loses battery overnight"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-28T05:50:39.875085+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Tanveer Singh",
+        "body": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long\nPlex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.24,
+        "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+        "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+        "why_relevant": "XDA thread about I've used Plex for years, but I can't believe I slept on its"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I changed one setting on my Samsung phone, and now it barely loses battery overnight\nI can live with my Samsung Galaxy S25 Ultra losing a good chunk of its battery after a long drive with wireless Android Auto or an extended photography session. What I couldn\u2019t wrap my head around was how much battery it managed to lose while sitting idle on my nightstand.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.24,
+        "snippet": "I can live with my Samsung Galaxy S25 Ultra losing a good chunk of its battery after a long drive with wireless Android Auto or an extended photography session. What I couldn\u2019t wrap my head around was how much battery it managed to lose while sitting idle on my nightstand.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I changed one setting on my Samsung phone, and now it barely loses battery overnight",
+        "url": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+        "why_relevant": "XDA thread about I changed one setting on my Samsung phone, and now it barely"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"any good app for\", especially about \"any app for\"?",
+        "search_query": "\"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-28",
+  "range_to": "2026-12-28",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Tanveer Singh",
+          "body": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long\nPlex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.24,
+          "snippet": "Plex is the only media server platform I've ever used. Despite its shortcomings, it does the job for me. That said, even after years of hosting my local library on Plex, I've rarely used the app's plethora of live channels. Plex pushes its FAST (free ad-supported streaming) channels to every user, but most people dismiss them as generic and useless content.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+          "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+          "why_relevant": "XDA thread about I've used Plex for years, but I can't believe I slept on its"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+      "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I can live with my Samsung Galaxy S25 Ultra losing a good chunk of its battery after a long drive with wireless Android Auto or an extended photography session. What I couldn\u2019t wrap my head around was how much battery it managed to lose while sitting idle on my nightstand.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I changed one setting on my Samsung phone, and now it barely loses battery overnight\nI can live with my Samsung Galaxy S25 Ultra losing a good chunk of its battery after a long drive with wireless Android Auto or an extended photography session. What I couldn\u2019t wrap my head around was how much battery it managed to lose while sitting idle on my nightstand.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.24,
+          "snippet": "I can live with my Samsung Galaxy S25 Ultra losing a good chunk of its battery after a long drive with wireless Android Auto or an extended photography session. What I couldn\u2019t wrap my head around was how much battery it managed to lose while sitting idle on my nightstand.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I changed one setting on my Samsung phone, and now it barely loses battery overnight",
+          "url": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
+          "why_relevant": "XDA thread about I changed one setting on my Samsung phone, and now it barely"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I changed one setting on my Samsung phone, and now it barely loses battery overnight",
+      "url": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/"
+    }
+  ],
+  "topic": "\"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
