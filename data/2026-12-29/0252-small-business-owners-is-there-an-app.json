@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "small business owners \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T02:52:24.199016+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Shekhar Vaidya",
+        "body": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone\nFor a small homelab like mine, I have a complex home network setup. From dual ISPs to the gateway, switch, and APs , I had planned out the wired network around my homelab perfectly, but I never optimized the Wi-Fi network to work seamlessly from each corner of my house. One of the reasons behind not optimizing it was the usage. I spend almost all of my day in front of the work desk, and the routers are in front of me. 90% of my devices are connected via Ethernet; only my iPhone and Galaxy are connected wirelessly. So I never faced any issues.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+        "local_rank_score": 0.314,
+        "local_relevance": 0.11,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-28",
+        "relevance_hint": 0.3,
+        "snippet": "For a small homelab like mine, I have a complex home network setup. From dual ISPs to the gateway, switch, and APs , I had planned out the wired network around my homelab perfectly, but I never optimized the Wi-Fi network to work seamlessly from each corner of my house. One of the reasons behind not optimizing it was the usage. I spend almost all of my day in front of the work desk, and the router",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone",
+        "url": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+        "why_relevant": "XDA thread about A $5 ESP32 found my Wi-Fi dead zone faster than any app on m"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "small business owners \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to small business owners \"is there an app\", especially about small business owners \"is there app\"?",
+        "search_query": "small business owners \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+      "local_relevance": 0.11,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 10.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "For a small homelab like mine, I have a complex home network setup. From dual ISPs to the gateway, switch, and APs , I had planned out the wired network around my homelab perfectly, but I never optimized the Wi-Fi network to work seamlessly from each corner of my house. One of the reasons behind not optimizing it was the usage. I spend almost all of my day in front of the work desk, and the router",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Shekhar Vaidya",
+          "body": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone\nFor a small homelab like mine, I have a complex home network setup. From dual ISPs to the gateway, switch, and APs , I had planned out the wired network around my homelab perfectly, but I never optimized the Wi-Fi network to work seamlessly from each corner of my house. One of the reasons behind not optimizing it was the usage. I spend almost all of my day in front of the work desk, and the routers are in front of me. 90% of my devices are connected via Ethernet; only my iPhone and Galaxy are connected wirelessly. So I never faced any issues.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+          "local_rank_score": 0.314,
+          "local_relevance": 0.11,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-28",
+          "relevance_hint": 0.3,
+          "snippet": "For a small homelab like mine, I have a complex home network setup. From dual ISPs to the gateway, switch, and APs , I had planned out the wired network around my homelab perfectly, but I never optimized the Wi-Fi network to work seamlessly from each corner of my house. One of the reasons behind not optimizing it was the usage. I spend almost all of my day in front of the work desk, and the router",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone",
+          "url": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
+          "why_relevant": "XDA thread about A $5 ESP32 found my Wi-Fi dead zone faster than any app on m"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone",
+      "url": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/"
+    }
+  ],
+  "topic": "small business owners \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
