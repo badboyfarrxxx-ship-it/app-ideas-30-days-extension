@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Three 3D prints that have lasted years, and I still use them every single day"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T22:06:53.419770+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ty Sherback",
+        "body": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere\nPart of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because of it, I can open Immich on my phone, stream from Jellyfin, SSH into my servers, or talk to a local LLM from wherever I have a connection.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+        "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+        "why_relevant": "XDA thread about I put NetBird on a $3 VPS, and now my home lab is accessible"
+      },
+      {
+        "author": "Richard Sezov",
+        "body": "Three 3D prints that have lasted years, and I still use them every single day\nI\u2019m always on the hunt for useful things to print. I prefer these to decorations and knick-knacks; my living space is cluttered enough. I find that functional things can also save money, though admittedly the kinds of things you can print tend not to be particularly expensive items if purchased. And often, the printed versions can tend to be more fragile than what you\u2019d buy (I\u2019m looking at you, drain snake ). Since I\u2019ve been 3D printing for a while, there are some things I\u2019ve found that have stood the test of time. It\u2019s only fair that I share them as widely as I can.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "I\u2019m always on the hunt for useful things to print. I prefer these to decorations and knick-knacks; my living space is cluttered enough. I find that functional things can also save money, though admittedly the kinds of things you can print tend not to be particularly expensive items if purchased. And often, the printed versions can tend to be more fragile than what you\u2019d buy (I\u2019m looking at you, dr",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Three 3D prints that have lasted years, and I still use them every single day",
+        "url": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+        "why_relevant": "XDA thread about Three 3D prints that have lasted years, and I still use them"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network\nIf you've been keeping up with the retro gaming scene, there's a good chance you know about the effect LLMs have had on it. They've gotten so powerful that people can decompile and recompile games for other systems, creating native ports for titles that never got one.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "If you've been keeping up with the retro gaming scene, there's a good chance you know about the effect LLMs have had on it. They've gotten so powerful that people can decompile and recompile games for other systems, creating native ports for titles that never got one.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network",
+        "url": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+        "why_relevant": "XDA thread about Someone used Gemini 4 Neon to make Super Mario Bros. play it"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere\nPart of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because of it, I can open Immich on my phone, stream from Jellyfin, SSH into my servers, or talk to a local LLM from wherever I have a connection.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+          "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+          "why_relevant": "XDA thread about I put NetBird on a $3 VPS, and now my home lab is accessible"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+      "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I\u2019m always on the hunt for useful things to print. I prefer these to decorations and knick-knacks; my living space is cluttered enough. I find that functional things can also save money, though admittedly the kinds of things you can print tend not to be particularly expensive items if purchased. And often, the printed versions can tend to be more fragile than what you\u2019d buy (I\u2019m looking at you, dr",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Richard Sezov",
+          "body": "Three 3D prints that have lasted years, and I still use them every single day\nI\u2019m always on the hunt for useful things to print. I prefer these to decorations and knick-knacks; my living space is cluttered enough. I find that functional things can also save money, though admittedly the kinds of things you can print tend not to be particularly expensive items if purchased. And often, the printed versions can tend to be more fragile than what you\u2019d buy (I\u2019m looking at you, drain snake ). Since I\u2019ve been 3D printing for a while, there are some things I\u2019ve found that have stood the test of time. It\u2019s only fair that I share them as widely as I can.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "I\u2019m always on the hunt for useful things to print. I prefer these to decorations and knick-knacks; my living space is cluttered enough. I find that functional things can also save money, though admittedly the kinds of things you can print tend not to be particularly expensive items if purchased. And often, the printed versions can tend to be more fragile than what you\u2019d buy (I\u2019m looking at you, dr",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Three 3D prints that have lasted years, and I still use them every single day",
+          "url": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/",
+          "why_relevant": "XDA thread about Three 3D prints that have lasted years, and I still use them"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Three 3D prints that have lasted years, and I still use them every single day",
+      "url": "https://www.xda-developers.com/three-3d-prints-that-have-lasted-years-and-i-still-use-them-every-single-day/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "If you've been keeping up with the retro gaming scene, there's a good chance you know about the effect LLMs have had on it. They've gotten so powerful that people can decompile and recompile games for other systems, creating native ports for titles that never got one.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network\nIf you've been keeping up with the retro gaming scene, there's a good chance you know about the effect LLMs have had on it. They've gotten so powerful that people can decompile and recompile games for other systems, creating native ports for titles that never got one.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "If you've been keeping up with the retro gaming scene, there's a good chance you know about the effect LLMs have had on it. They've gotten so powerful that people can decompile and recompile games for other systems, creating native ports for titles that never got one.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network",
+          "url": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/",
+          "why_relevant": "XDA thread about Someone used Gemini 4 Neon to make Super Mario Bros. play it"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network",
+      "url": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-make-super-mario-bros-play-itself-with-a-neural-network/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I would pay for an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T22:06:54.531586+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Ty Sherback",
+        "body": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere\nPart of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because of it, I can open Immich on my phone, stream from Jellyfin, SSH into my servers, or talk to a local LLM from wherever I have a connection.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+        "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+        "why_relevant": "XDA thread about I put NetBird on a $3 VPS, and now my home lab is accessible"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I would pay for an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I would pay for an app\", especially about \"i pay app\"?",
+        "search_query": "\"i pay app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Ty Sherback",
+          "body": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere\nPart of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because of it, I can open Immich on my phone, stream from Jellyfin, SSH into my servers, or talk to a local LLM from wherever I have a connection.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "Part of the reason I started my home lab was to move away from monthly and yearly subscriptions, but there's one I do keep around, and it happens to be one of the most important parts of my setup. The cheap VPS I rent is a crucial part of my setup, and without it, my home lab would be significantly less useful . It's a bottom-tier VPS with one CPU core and 2GB of RAM, and it runs NetBird . Because",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+          "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/",
+          "why_relevant": "XDA thread about I put NetBird on a $3 VPS, and now my home lab is accessible"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I put NetBird on a $3 VPS, and now my home lab is accessible from anywhere",
+      "url": "https://www.xda-developers.com/i-put-netbird-on-a-cheap-vps-and-now-my-home-lab-is-accessible-from-anywhere/"
+    }
+  ],
+  "topic": "\"I would pay for an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
