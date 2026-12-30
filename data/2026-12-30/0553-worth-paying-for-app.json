@@ -1,0 +1,268 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"worth paying for\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-30T05:53:11.782862+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes\nThere's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+        "local_rank_score": 0.2955,
+        "local_relevance": 0.07,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-30",
+        "relevance_hint": 0.28,
+        "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+        "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+        "why_relevant": "XDA thread about I moved everything out of Notion into plain Markdown files,"
+      },
+      {
+        "author": "Anurag Singh",
+        "body": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations\nIFTTT introduced me to the world of automation years ago. I could connect apps and services that had no native integrations without writing a single line of code. But as my reliance on automations grew, I found it increasingly difficult to justify paying for another subscription just to make the services I already use work together.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+        "local_rank_score": 0.288,
+        "local_relevance": 0.07,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.28,
+        "snippet": "IFTTT introduced me to the world of automation years ago. I could connect apps and services that had no native integrations without writing a single line of code. But as my reliance on automations grew, I found it increasingly difficult to justify paying for another subscription just to make the services I already use work together.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations",
+        "url": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+        "why_relevant": "XDA thread about I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm do"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"worth paying for\" app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"worth paying for\" app?",
+        "search_query": "\"worth paying for\" app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-30",
+  "range_to": "2026-12-30",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+      "local_relevance": 0.07,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.899999999999999,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes\nThere's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+          "local_rank_score": 0.2955,
+          "local_relevance": 0.07,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-30",
+          "relevance_hint": 0.28,
+          "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+          "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+          "why_relevant": "XDA thread about I moved everything out of Notion into plain Markdown files,"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+      "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+      "local_relevance": 0.07,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.300000000000004,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "IFTTT introduced me to the world of automation years ago. I could connect apps and services that had no native integrations without writing a single line of code. But as my reliance on automations grew, I found it increasingly difficult to justify paying for another subscription just to make the services I already use work together.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Anurag Singh",
+          "body": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations\nIFTTT introduced me to the world of automation years ago. I could connect apps and services that had no native integrations without writing a single line of code. But as my reliance on automations grew, I found it increasingly difficult to justify paying for another subscription just to make the services I already use work together.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+          "local_rank_score": 0.288,
+          "local_relevance": 0.07,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.28,
+          "snippet": "IFTTT introduced me to the world of automation years ago. I could connect apps and services that had no native integrations without writing a single line of code. But as my reliance on automations grew, I found it increasingly difficult to justify paying for another subscription just to make the services I already use work together.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations",
+          "url": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/",
+          "why_relevant": "XDA thread about I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm do"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced IFTTT with Node-RED on a Raspberry Pi, and I'm done paying for automations",
+      "url": "https://www.xda-developers.com/replaced-ifttt-node-red-raspberry-pi-done-paying-automations/"
+    }
+  ],
+  "topic": "\"worth paying for\" app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

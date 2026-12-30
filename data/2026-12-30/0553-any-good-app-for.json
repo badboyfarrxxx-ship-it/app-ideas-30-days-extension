@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"any good app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/kodi-mini-pc-4k-blu-ray-rips"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/kodi-mini-pc-4k-blu-ray-rips"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-30T05:53:05.941241+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes\nThere's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-30",
+        "relevance_hint": 0.54,
+        "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+        "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+        "why_relevant": "XDA thread about I moved everything out of Notion into plain Markdown files,"
+      },
+      {
+        "author": "Abhinav Raj",
+        "body": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed\nI've always maintained that the defaults that ship with various PC hardware components aren't questioned nearly as much as they should be. The truth is, a lot of the settings manufacturers design for every SKU they ship are tuned to prove their worth in benchmarks, and yet, the heat and the noise they create to hit those numbers aren't a very good deal for the average user.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "I've always maintained that the defaults that ship with various PC hardware components aren't questioned nearly as much as they should be. The truth is, a lot of the settings manufacturers design for every SKU they ship are tuned to prove their worth in benchmarks, and yet, the heat and the noise they create to hit those numbers aren't a very good deal for the average user.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed",
+        "url": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+        "why_relevant": "XDA thread about Most motherboards ship with power settings tuned for benchma"
+      },
+      {
+        "author": "Korbin Brown",
+        "body": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV\nI've spent a lot of time curating a library of 4K remuxes , which are files that contain an untouched video and audio track ripped from a Blu-ray disc. The files are huge, so storing them has always been half the battle, and playing them has been the other half.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-29",
+        "relevance_hint": 0.24,
+        "snippet": "I've spent a lot of time curating a library of 4K remuxes , which are files that contain an untouched video and audio track ripped from a Blu-ray disc. The files are huge, so storing them has always been half the battle, and playing them has been the other half.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV",
+        "url": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+        "why_relevant": "XDA thread about Kodi on a cheap mini PC is still the best way to play a 4K B"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"any good app for\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"any good app for\", especially about \"any app for\"?",
+        "search_query": "\"any app for\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-30",
+  "range_to": "2026-12-30",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes\nThere's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-30",
+          "relevance_hint": 0.54,
+          "snippet": "There's been no shortage of conversations surrounding how AI is changing the software engineering industry, the way students learn, and even how creatives approach tasks like video editing . What's not talked about nearly enough, in my opinion, is just how much LLMs have changed the way we interact with and navigate the apps we use on a daily basis.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+          "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/",
+          "why_relevant": "XDA thread about I moved everything out of Notion into plain Markdown files,"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I moved everything out of Notion into plain Markdown files, and now any app I want can search my notes",
+      "url": "https://www.xda-developers.com/moved-everything-out-of-notion-into-plain-markdown-files-now-any-app-can-search-my-notes/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I've always maintained that the defaults that ship with various PC hardware components aren't questioned nearly as much as they should be. The truth is, a lot of the settings manufacturers design for every SKU they ship are tuned to prove their worth in benchmarks, and yet, the heat and the noise they create to hit those numbers aren't a very good deal for the average user.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhinav Raj",
+          "body": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed\nI've always maintained that the defaults that ship with various PC hardware components aren't questioned nearly as much as they should be. The truth is, a lot of the settings manufacturers design for every SKU they ship are tuned to prove their worth in benchmarks, and yet, the heat and the noise they create to hit those numbers aren't a very good deal for the average user.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "I've always maintained that the defaults that ship with various PC hardware components aren't questioned nearly as much as they should be. The truth is, a lot of the settings manufacturers design for every SKU they ship are tuned to prove their worth in benchmarks, and yet, the heat and the noise they create to hit those numbers aren't a very good deal for the average user.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed",
+          "url": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/",
+          "why_relevant": "XDA thread about Most motherboards ship with power settings tuned for benchma"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Most motherboards ship with power settings tuned for benchmarks, and changing two made my PC quieter at the same speed",
+      "url": "https://www.xda-developers.com/most-motherboards-ship-with-power-settings-tuned-for-benchmarks-and-changing-two-made-my-pc-quieter-at-the-same-speed/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/kodi-mini-pc-4k-blu-ray-rips",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "I've spent a lot of time curating a library of 4K remuxes , which are files that contain an untouched video and audio track ripped from a Blu-ray disc. The files are huge, so storing them has always been half the battle, and playing them has been the other half.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV\nI've spent a lot of time curating a library of 4K remuxes , which are files that contain an untouched video and audio track ripped from a Blu-ray disc. The files are huge, so storing them has always been half the battle, and playing them has been the other half.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-29",
+          "relevance_hint": 0.24,
+          "snippet": "I've spent a lot of time curating a library of 4K remuxes , which are files that contain an untouched video and audio track ripped from a Blu-ray disc. The files are huge, so storing them has always been half the battle, and playing them has been the other half.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV",
+          "url": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/",
+          "why_relevant": "XDA thread about Kodi on a cheap mini PC is still the best way to play a 4K B"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Kodi on a cheap mini PC is still the best way to play a 4K Blu-ray rip on any TV",
+      "url": "https://www.xda-developers.com/kodi-mini-pc-4k-blu-ray-rips/"
+    }
+  ],
+  "topic": "\"any good app for\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
