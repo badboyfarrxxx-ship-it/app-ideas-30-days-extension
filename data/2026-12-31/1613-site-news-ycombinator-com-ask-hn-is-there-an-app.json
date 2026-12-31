@@ -1,0 +1,391 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/meridian-16"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://producthunt.com/products/meridian-16"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Inflow AI: Bring AI to every text field for context aware output",
+      "uncertainty": "single-source"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T16:13:41.164077+00:00",
+  "items_by_source": {
+    "github": [],
+    "producthunt": [
+      {
+        "author": "rohanrecommends",
+        "body": "Inflow AI: Bring AI to every text field for context aware output\nInflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.\n<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 121,
+          "votes": 403
+        },
+        "engagement_score": 43,
+        "freshness": 56,
+        "item_id": "1367462",
+        "local_rank_score": 0.3455,
+        "local_relevance": 0.25,
+        "metadata": {
+          "tagline": "Bring AI to every text field for context aware output",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI",
+              "votes": 14
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I ",
+              "votes": 1
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "Artificial Intelligence",
+            "OpenAI Day"
+          ]
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.67,
+        "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Inflow AI: Bring AI to every text field for context aware output",
+        "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Inflow AI: Bring AI to every text field for context aware ou"
+      },
+      {
+        "author": "garrytan",
+        "body": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant\nBuffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com\n<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 236,
+          "votes": 730
+        },
+        "engagement_score": 91,
+        "freshness": 23,
+        "item_id": "1344231",
+        "local_rank_score": 0.272,
+        "local_relevance": 0.19,
+        "metadata": {
+          "tagline": "Your 100% free, unlimited personal AI assistant",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he ",
+              "votes": 96
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "Artificial Intelligence",
+            "Vibe coding"
+          ]
+        },
+        "published_at": "2026-12-08",
+        "relevance_hint": 0.79,
+        "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+        "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Buffy by Freebuff: Your 100% free, unlimited personal AI ass"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "story",
+    "freshness_mode": "strict_recent",
+    "intent": "breaking_news",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+    "source_weights": {
+      "github": 0.5,
+      "producthunt": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:news.ycombinator.com \"Ask HN\" \"is there an app\", especially about site:news.ycombinator.com \"ask hn\" \"is there app\"?",
+        "search_query": "site:news.ycombinator.com \"ask hn\" \"is there app\"",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.5882352941176471
+      },
+      {
+        "label": "reaction",
+        "ranking_query": "What new reactions or follow-up reporting from the last 30 days matter for site:news.ycombinator.com \"Ask HN\" \"is there an app\"?",
+        "search_query": "site:news.ycombinator.com \"ask hn\" \"is there app\" reaction update",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.4117647058823529
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff",
+      "cluster_id": "cluster-1",
+      "engagement": 91,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 23,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1344231",
+      "local_relevance": 0.19,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1344231",
+            "native_rank": 2,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "1344231",
+            "native_rank": 2,
+            "source": "producthunt",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 2,
+        "reaction:producthunt": 2
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "garrytan",
+          "body": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant\nBuffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com\n<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 236,
+            "votes": 730
+          },
+          "engagement_score": 91,
+          "freshness": 23,
+          "item_id": "1344231",
+          "local_rank_score": 0.272,
+          "local_relevance": 0.19,
+          "metadata": {
+            "tagline": "Your 100% free, unlimited personal AI assistant",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he ",
+                "votes": 96
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "Vibe coding"
+            ]
+          },
+          "published_at": "2026-12-08",
+          "relevance_hint": 0.79,
+          "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+          "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Buffy by Freebuff: Your 100% free, unlimited personal AI ass"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+      "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/meridian-16",
+      "cluster_id": "cluster-2",
+      "engagement": 43,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 56,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1367462",
+      "local_relevance": 0.25,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1367462",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "1367462",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 1,
+        "reaction:producthunt": 1
+      },
+      "rerank_score": 10.700000000000003,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "rohanrecommends",
+          "body": "Inflow AI: Bring AI to every text field for context aware output\nInflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.\n<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 121,
+            "votes": 403
+          },
+          "engagement_score": 43,
+          "freshness": 56,
+          "item_id": "1367462",
+          "local_rank_score": 0.3455,
+          "local_relevance": 0.25,
+          "metadata": {
+            "tagline": "Bring AI to every text field for context aware output",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI",
+                "votes": 14
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I ",
+                "votes": 1
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "OpenAI Day"
+            ]
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.67,
+          "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Inflow AI: Bring AI to every text field for context aware output",
+          "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Inflow AI: Bring AI to every text field for context aware ou"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "Inflow AI: Bring AI to every text field for context aware output",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    }
+  ],
+  "topic": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

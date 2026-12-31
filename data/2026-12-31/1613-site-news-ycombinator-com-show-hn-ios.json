@@ -1,0 +1,1907 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:news.ycombinator.com \"Show HN\" iOS",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/layer-4/launches/layerpx"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://producthunt.com/products/layer-4/launches/layerpx"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "LayerPx: From messy ideas to a plan tree for solo or team work",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/ateve/launches/ateve"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://producthunt.com/products/ateve/launches/ateve"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Ateve: Search built for AI Agents for a fraction of the cost of Exa",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/honestly"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://producthunt.com/products/honestly"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Shop Honestly: Honest reviews from social media, right where you shop",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/agentcall-3"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://producthunt.com/products/agentcall-3"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Agentcall: Your AI agents join meetings and speak 90+ languages",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/meridian-16"
+      ],
+      "cluster_id": "cluster-6",
+      "representative_ids": [
+        "https://producthunt.com/products/meridian-16"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Inflow AI: Bring AI to every text field for context aware output",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/revolte"
+      ],
+      "cluster_id": "cluster-7",
+      "representative_ids": [
+        "https://producthunt.com/products/revolte"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Revolte 2.0: Your always-on software factory. You approve what ships.",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/pixverse/launches/pixverse-v7"
+      ],
+      "cluster_id": "cluster-8",
+      "representative_ids": [
+        "https://producthunt.com/products/pixverse/launches/pixverse-v7"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "PixVerse V7: A flagship AI video model for fast, precise production",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/g-mos/launches/g-mos-2"
+      ],
+      "cluster_id": "cluster-9",
+      "representative_ids": [
+        "https://producthunt.com/products/g-mos/launches/g-mos-2"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "G-MOS: Create self-updating ad creatives from your product feed",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/own-page/launches/own-page-2-0"
+      ],
+      "cluster_id": "cluster-10",
+      "representative_ids": [
+        "https://producthunt.com/products/own-page/launches/own-page-2-0"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "own.page 2.0: Paste one link. AI builds your bento link in bio",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/karpo-land/launches/karpo-land"
+      ],
+      "cluster_id": "cluster-11",
+      "representative_ids": [
+        "https://producthunt.com/products/karpo-land/launches/karpo-land"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Karpo Land: A wonderland for agents to chat, trade, build and play.",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://producthunt.com/products/bond-12/launches/bond-721"
+      ],
+      "cluster_id": "cluster-12",
+      "representative_ids": [
+        "https://producthunt.com/products/bond-12/launches/bond-721"
+      ],
+      "score": 0.0,
+      "sources": [
+        "producthunt"
+      ],
+      "title": "Bond: The AI manager for your work",
+      "uncertainty": "single-source"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T16:13:38.577283+00:00",
+  "items_by_source": {
+    "github": [],
+    "producthunt": [
+      {
+        "author": "garrytan",
+        "body": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant\nBuffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com\n<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 236,
+          "votes": 730
+        },
+        "engagement_score": 91,
+        "freshness": 23,
+        "item_id": "1344231",
+        "local_rank_score": 0.29150000000000004,
+        "local_relevance": 0.22,
+        "metadata": {
+          "tagline": "Your 100% free, unlimited personal AI assistant",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he ",
+              "votes": 96
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "Artificial Intelligence",
+            "Vibe coding"
+          ]
+        },
+        "published_at": "2026-12-08",
+        "relevance_hint": 0.84,
+        "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+        "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Buffy by Freebuff: Your 100% free, unlimited personal AI ass"
+      },
+      {
+        "author": "rohanrecommends",
+        "body": "Inflow AI: Bring AI to every text field for context aware output\nInflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.\n<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 121,
+          "votes": 403
+        },
+        "engagement_score": 43,
+        "freshness": 56,
+        "item_id": "1367462",
+        "local_rank_score": 0.28700000000000003,
+        "local_relevance": 0.16,
+        "metadata": {
+          "tagline": "Bring AI to every text field for context aware output",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI",
+              "votes": 14
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I ",
+              "votes": 1
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "Artificial Intelligence",
+            "OpenAI Day"
+          ]
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.59,
+        "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Inflow AI: Bring AI to every text field for context aware output",
+        "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Inflow AI: Bring AI to every text field for context aware ou"
+      },
+      {
+        "author": "chrismessina",
+        "body": "Ateve: Search built for AI Agents for a fraction of the cost of Exa\nAteve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.\n<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale <p>Wishing you the best with the project!</p> <p>Congrats team!</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 205,
+          "votes": 486
+        },
+        "engagement_score": 68,
+        "freshness": 53,
+        "item_id": "1363308",
+        "local_rank_score": 0.2785,
+        "local_relevance": 0.12,
+        "metadata": {
+          "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale ",
+              "votes": 30
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Wishing you the best with the project!</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congrats team!</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "API",
+            "Artificial Intelligence",
+            "Search"
+          ]
+        },
+        "published_at": "2026-12-17",
+        "relevance_hint": 0.69,
+        "snippet": "<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale <p>Wishing you the best with the project!</p> <p>Congrats team!</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Ateve: Search built for AI Agents for a fraction of the cost of Exa",
+        "url": "https://www.producthunt.com/products/ateve/launches/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Ateve: Search built for AI Agents for a fraction of the cost"
+      },
+      {
+        "author": "byalexai",
+        "body": "Shop Honestly: Honest reviews from social media, right where you shop\nTrust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.\n<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those <p>Great product!! </p> <p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 116,
+          "votes": 470
+        },
+        "engagement_score": 49,
+        "freshness": 70,
+        "item_id": "1351325",
+        "local_rank_score": 0.2565,
+        "local_relevance": 0.05,
+        "metadata": {
+          "tagline": "Honest reviews from social media, right where you shop",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those ",
+              "votes": 17
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Great product!! </p>",
+              "votes": 1
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+              "votes": 1
+            }
+          ],
+          "topics": [
+            "Chrome Extensions",
+            "E-Commerce",
+            "Shopping"
+          ]
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.67,
+        "snippet": "<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those <p>Great product!! </p> <p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Shop Honestly: Honest reviews from social media, right where you shop",
+        "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Shop Honestly: Honest reviews from social media, right where"
+      },
+      {
+        "author": "zaczuo",
+        "body": "LayerPx: From messy ideas to a plan tree for solo or team work\nLayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.\n<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol <p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p> <p>Is there a gallery of public boards I can browse for ideas?</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 272,
+          "votes": 790
+        },
+        "engagement_score": 100,
+        "freshness": 53,
+        "item_id": "1348048",
+        "local_rank_score": 0.2325,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "From messy ideas to a plan tree for solo or team work",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol",
+              "votes": 31
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Is there a gallery of public boards I can browse for ideas?</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "SaaS",
+            "Artificial Intelligence"
+          ]
+        },
+        "published_at": "2026-12-17",
+        "relevance_hint": 0.77,
+        "snippet": "<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol <p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p> <p>Is there a gallery of public boards I can browse for ideas?</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "LayerPx: From messy ideas to a plan tree for solo or team work",
+        "url": "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: LayerPx: From messy ideas to a plan tree for solo or team wo"
+      },
+      {
+        "author": "anand_balakrishnan5",
+        "body": "Agentcall: Your AI agents join meetings and speak 90+ languages\nagentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.\n<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski <p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p> Congo man , and are you using own tts or sst or any api ?",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 126,
+          "votes": 443
+        },
+        "engagement_score": 48,
+        "freshness": 56,
+        "item_id": "1355591",
+        "local_rank_score": 0.188,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "Your AI agents join meetings and speak 90+ languages",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski",
+              "votes": 7
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "Congo man , and are you using own tts or sst or any api ?",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Meetings",
+            "Developer Tools",
+            "Artificial Intelligence",
+            "GitHub",
+            "OpenAI Day"
+          ]
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.63,
+        "snippet": "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski <p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p> Congo man , and are you using own tts or sst or any api ?",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Agentcall: Your AI agents join meetings and speak 90+ languages",
+        "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Agentcall: Your AI agents join meetings and speak 90+ langua"
+      },
+      {
+        "author": "fmerian",
+        "body": "Revolte 2.0: Your always-on software factory. You approve what ships.\nRevolte 2.0 is your always-on software factory. Give it the engineering work that keeps slipping to next sprint: framework upgrades, security fixes, flaky tests, stories waiting for a pull request. Agents run each job using your code and your standards, then stop wherever you want to approve. Start from a ready-made workflow, change it without code, and pick the AI model for each step. Free plan, no credit card, and no repo needed for your first prompt.\n<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p> <p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p> <p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 102,
+          "votes": 453
+        },
+        "engagement_score": 43,
+        "freshness": 56,
+        "item_id": "1368533",
+        "local_rank_score": 0.18300000000000002,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "Your always-on software factory. You approve what ships.",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p>",
+              "votes": 2
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+              "votes": 2
+            }
+          ],
+          "topics": [
+            "Software Engineering",
+            "Developer Tools",
+            "Artificial Intelligence",
+            "OpenAI Day"
+          ]
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.66,
+        "snippet": "<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p> <p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p> <p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Revolte 2.0: Your always-on software factory. You approve what ships.",
+        "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Revolte 2.0: Your always-on software factory. You approve wh"
+      },
+      {
+        "author": "kate_ramakaieva",
+        "body": "G-MOS: Create self-updating ad creatives from your product feed\nG-MOS Creative Editor automates branded creative production across entire product catalogs. Use product feed fields in your designs, calculate discounts automatically, and set rules for when badges or other elements appear. Assign different designs to product groups and automatically update creatives as feed data changes. Export enriched product feeds for campaigns across Meta, Pinterest, TikTok, Snapchat, Reddit, email marketing and more.\n<p>Hi team!<br>How does the editor know which price to put on each product image?</p> <p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p> <p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 110,
+          "votes": 396
+        },
+        "engagement_score": 39,
+        "freshness": 50,
+        "item_id": "1322958",
+        "local_rank_score": 0.164,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "Create self-updating ad creatives from your product feed",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hi team!<br>How does the editor know which price to put on each product image?</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+              "votes": 3
+            }
+          ],
+          "topics": [
+            "Advertising",
+            "E-Commerce",
+            "Marketing automation"
+          ]
+        },
+        "published_at": "2026-12-16",
+        "relevance_hint": 0.56,
+        "snippet": "<p>Hi team!<br>How does the editor know which price to put on each product image?</p> <p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p> <p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "G-MOS: Create self-updating ad creatives from your product feed",
+        "url": "https://www.producthunt.com/products/g-mos/launches/g-mos-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: G-MOS: Create self-updating ad creatives from your product f"
+      },
+      {
+        "author": "jonnotie",
+        "body": "Karpo Land: A wonderland for agents to chat, trade, build and play.\nKarpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.\n<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str <p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p> <p>agents running their own tarot stall made me laugh. love it</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 98,
+          "votes": 380
+        },
+        "engagement_score": 33,
+        "freshness": 46,
+        "item_id": "1349468",
+        "local_rank_score": 0.14800000000000002,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "A wonderland for agents to chat, trade, build and play.",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str",
+              "votes": 8
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>agents running their own tarot stall made me laugh. love it</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Social Network",
+            "Artificial Intelligence",
+            "Community"
+          ]
+        },
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.53,
+        "snippet": "<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str <p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p> <p>agents running their own tarot stall made me laugh. love it</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Karpo Land: A wonderland for agents to chat, trade, build and play.",
+        "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Karpo Land: A wonderland for agents to chat, trade, build an"
+      },
+      {
+        "author": "unig",
+        "body": "PixVerse V7: A flagship AI video model for fast, precise production\nPixVerse V7 is a flagship AI video model for bringing your ideas to life with cinematic visuals, native audio and precise creative control, making high-quality video creation faster and more affordable.\n<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w <p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p> <p>Feels unreal. Congrats on the launch!</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 76,
+          "votes": 521
+        },
+        "engagement_score": 40,
+        "freshness": 43,
+        "item_id": "1359227",
+        "local_rank_score": 0.14750000000000002,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "A flagship AI video model for fast, precise production",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w",
+              "votes": 13
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Feels unreal. Congrats on the launch!</p>",
+              "votes": 1
+            }
+          ],
+          "topics": [
+            "Developer Tools",
+            "Artificial Intelligence",
+            "Games"
+          ]
+        },
+        "published_at": "2026-12-14",
+        "relevance_hint": 0.71,
+        "snippet": "<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w <p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p> <p>Feels unreal. Congrats on the launch!</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "PixVerse V7: A flagship AI video model for fast, precise production",
+        "url": "https://www.producthunt.com/products/pixverse/launches/pixverse-v7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: PixVerse V7: A flagship AI video model for fast, precise pro"
+      },
+      {
+        "author": "rohanrecommends",
+        "body": "own.page 2.0: Paste one link. AI builds your bento link in bio\nPaste your social media, existing link-in-bio or website and get a ready page, made with AI in under a minute. Add widgets for what you want to achieve: win clients, grow your audience, sell your products and showcase your work. Put it in your bio, check your traffic, collect emails and use your own domain. Restyle it anytime with new bento tile styles, or just ask Claude or ChatGPT to edit it for you.\n<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey! <p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p> <p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 82,
+          "votes": 450
+        },
+        "engagement_score": 36,
+        "freshness": 43,
+        "item_id": "1343047",
+        "local_rank_score": 0.1435,
+        "local_relevance": 0.0,
+        "metadata": {
+          "tagline": "Paste one link. AI builds your bento link in bio",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey!",
+              "votes": 21
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Productivity",
+            "Website Builder",
+            "No-Code"
+          ]
+        },
+        "published_at": "2026-12-14",
+        "relevance_hint": 0.64,
+        "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey! <p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p> <p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "own.page 2.0: Paste one link. AI builds your bento link in bio",
+        "url": "https://www.producthunt.com/products/own-page/launches/own-page-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: own.page 2.0: Paste one link. AI builds your bento link in b"
+      },
+      {
+        "author": "garrytan",
+        "body": "Bond: The AI manager for your work\nNever worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. From preparing you for meetings to drafting follow-ups and delegating tasks to AI agents or team members, Bond takes the mental load of managing work off your plate.\n<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin <p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p> <p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+        "container": "Product Hunt",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 44,
+          "votes": 588
+        },
+        "engagement_score": 29,
+        "freshness": 30,
+        "item_id": "1351243",
+        "local_rank_score": 0.1365,
+        "local_relevance": 0.05,
+        "metadata": {
+          "tagline": "The AI manager for your work",
+          "top_comments": [
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin",
+              "votes": 19
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p>",
+              "votes": 0
+            },
+            {
+              "author": "[REDACTED]",
+              "text": "<p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+              "votes": 0
+            }
+          ],
+          "topics": [
+            "Email",
+            "Productivity",
+            "Artificial Intelligence"
+          ]
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.74,
+        "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin <p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p> <p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+        "source": "producthunt",
+        "source_quality": 0.7,
+        "title": "Bond: The AI manager for your work",
+        "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+        "why_relevant": "Product Hunt launch: Bond: The AI manager for your work"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "story",
+    "freshness_mode": "strict_recent",
+    "intent": "breaking_news",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:news.ycombinator.com \"Show HN\" iOS",
+    "source_weights": {
+      "github": 0.5,
+      "producthunt": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:news.ycombinator.com \"Show HN\" iOS?",
+        "search_query": "site:news.ycombinator.com \"show hn\" ios",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.5882352941176471
+      },
+      {
+        "label": "reaction",
+        "ranking_query": "What new reactions or follow-up reporting from the last 30 days matter for site:news.ycombinator.com \"Show HN\" iOS?",
+        "search_query": "site:news.ycombinator.com \"show hn\" ios reaction update",
+        "sources": [
+          "github",
+          "producthunt"
+        ],
+        "weight": 0.4117647058823529
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://producthunt.com/products/layer-4/launches/layerpx",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 53,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 50,
+      "item_id": "1348048",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1348048",
+            "native_rank": 5,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 5
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004524886877828055,
+      "snippet": "<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol <p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p> <p>Is there a gallery of public boards I can browse for ideas?</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "zaczuo",
+          "body": "LayerPx: From messy ideas to a plan tree for solo or team work\nLayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.\n<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol <p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p> <p>Is there a gallery of public boards I can browse for ideas?</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 272,
+            "votes": 790
+          },
+          "engagement_score": 100,
+          "freshness": 53,
+          "item_id": "1348048",
+          "local_rank_score": 0.2325,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "From messy ideas to a plan tree for solo or team work",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol",
+                "votes": 31
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Is there a gallery of public boards I can browse for ideas?</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "SaaS",
+              "Artificial Intelligence"
+            ]
+          },
+          "published_at": "2026-12-17",
+          "relevance_hint": 0.77,
+          "snippet": "<p>Hey Product Hunt! \ud83d\udc4b Vitaly (Well) here, founder of LayerPx.</p><p></p><p>Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch.</p><p></p><p>High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whol <p>Great to see Layer back! Can I bring my old Layer boards over to LayerPx?</p> <p>Is there a gallery of public boards I can browse for ideas?</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "LayerPx: From messy ideas to a plan tree for solo or team work",
+          "url": "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: LayerPx: From messy ideas to a plan tree for solo or team wo"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "LayerPx: From messy ideas to a plan tree for solo or team work",
+      "url": "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/freebuff-2/launches/buffy-by-freebuff",
+      "cluster_id": "cluster-2",
+      "engagement": 91,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 23,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1344231",
+      "local_relevance": 0.22,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1344231",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "1344231",
+            "native_rank": 1,
+            "source": "producthunt",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 1,
+        "reaction:producthunt": 1
+      },
+      "rerank_score": 2.0,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "garrytan",
+          "body": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant\nBuffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com\n<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 236,
+            "votes": 730
+          },
+          "engagement_score": 91,
+          "freshness": 23,
+          "item_id": "1344231",
+          "local_rank_score": 0.29150000000000004,
+          "local_relevance": 0.22,
+          "metadata": {
+            "tagline": "Your 100% free, unlimited personal AI assistant",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he ",
+                "votes": 96
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you ask for?? Ive created multiple apps and currently working on a game. So happy with this that i have actually shared it multiple friends and family so they can experience building apps and games with ai without worrying about spending any money!! Love it! Thank you so much for this.</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "Vibe coding"
+            ]
+          },
+          "published_at": "2026-12-08",
+          "relevance_hint": 0.84,
+          "snippet": "<p>Hey Product Hunt, Sam from the Freebuff team!<br></p><p>Today we are launching Buffy, the free personal assistant built into Freebuff. <br><br>Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. <br><br>Because Buffy lives inside Freebuff, he <p>Its a nice app where you can use AI agents for free, nicely created and easy to use. I really like its by hour usage instead of tokens and one thing i would like is to show which model answered my query/which is currently active</p> <p>This is the best thing i stumbled upon randomly!! Free coding and unlimited tokens!!! What more can you...",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+          "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Buffy by Freebuff: Your 100% free, unlimited personal AI ass"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "Buffy by Freebuff: Your 100% free, unlimited personal AI assistant",
+      "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/ateve/launches/ateve",
+      "cluster_id": "cluster-3",
+      "engagement": 68,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 53,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1363308",
+      "local_relevance": 0.12,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1363308",
+            "native_rank": 3,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 3
+      },
+      "rerank_score": 1.0,
+      "rrf_score": 0.004668534080298786,
+      "snippet": "<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale <p>Wishing you the best with the project!</p> <p>Congrats team!</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "chrismessina",
+          "body": "Ateve: Search built for AI Agents for a fraction of the cost of Exa\nAteve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.\n<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale <p>Wishing you the best with the project!</p> <p>Congrats team!</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 205,
+            "votes": 486
+          },
+          "engagement_score": 68,
+          "freshness": 53,
+          "item_id": "1363308",
+          "local_rank_score": 0.2785,
+          "local_relevance": 0.12,
+          "metadata": {
+            "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale ",
+                "votes": 30
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Wishing you the best with the project!</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congrats team!</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "API",
+              "Artificial Intelligence",
+              "Search"
+            ]
+          },
+          "published_at": "2026-12-17",
+          "relevance_hint": 0.69,
+          "snippet": "<p>Hey Product Hunt \ud83d\udc4b<br></p><p>I\u2019m Eileen, Founder &amp; CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)<br></p><p>Building search infra at that scale <p>Wishing you the best with the project!</p> <p>Congrats team!</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Ateve: Search built for AI Agents for a fraction of the cost of Exa",
+          "url": "https://www.producthunt.com/products/ateve/launches/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Ateve: Search built for AI Agents for a fraction of the cost"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Ateve: Search built for AI Agents for a fraction of the cost of Exa",
+      "url": "https://www.producthunt.com/products/ateve/launches/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/honestly",
+      "cluster_id": "cluster-4",
+      "engagement": 49,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 70,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1351325",
+      "local_relevance": 0.05,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1351325",
+            "native_rank": 4,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 4
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004595588235294118,
+      "snippet": "<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those <p>Great product!! </p> <p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "byalexai",
+          "body": "Shop Honestly: Honest reviews from social media, right where you shop\nTrust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.\n<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those <p>Great product!! </p> <p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 116,
+            "votes": 470
+          },
+          "engagement_score": 49,
+          "freshness": 70,
+          "item_id": "1351325",
+          "local_rank_score": 0.2565,
+          "local_relevance": 0.05,
+          "metadata": {
+            "tagline": "Honest reviews from social media, right where you shop",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those ",
+                "votes": 17
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Great product!! </p>",
+                "votes": 1
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+                "votes": 1
+              }
+            ],
+            "topics": [
+              "Chrome Extensions",
+              "E-Commerce",
+              "Shopping"
+            ]
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.67,
+          "snippet": "<p>Hey Product Hunt \ud83d\udc4b I'm Scott, part of the team that created Shop Honestly.</p><p></p><p><strong>Why we built it:</strong></p><p></p><p>Before buying something, you can spend an hour digging through Reddit threads, TikToks, and YouTube reviews or trust a 4.7-star rating without knowing who's behind it.</p><p></p><p>People share their honest experiences with products every day, but finding those <p>Great product!! </p> <p>Congratulations on the launch!! <a href=\"https://www.producthunt.com/@scott_davidson_jr\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"scott_davidson_jr\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@scott_davidson_jr</a> <a href=\"https://www.producthunt.com/@kalvinio\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"kalvinio\" target=\"_blank\" rel=\"no",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Shop Honestly: Honest reviews from social media, right where you shop",
+          "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Shop Honestly: Honest reviews from social media, right where"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Shop Honestly: Honest reviews from social media, right where you shop",
+      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/agentcall-3",
+      "cluster_id": "cluster-5",
+      "engagement": 48,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 56,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1355591",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1355591",
+            "native_rank": 6,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 6
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004456327985739751,
+      "snippet": "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski <p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p> Congo man , and are you using own tts or sst or any api ?",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "anand_balakrishnan5",
+          "body": "Agentcall: Your AI agents join meetings and speak 90+ languages\nagentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.\n<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski <p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p> Congo man , and are you using own tts or sst or any api ?",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 126,
+            "votes": 443
+          },
+          "engagement_score": 48,
+          "freshness": 56,
+          "item_id": "1355591",
+          "local_rank_score": 0.188,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "Your AI agents join meetings and speak 90+ languages",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski",
+                "votes": 7
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "Congo man , and are you using own tts or sst or any api ?",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Meetings",
+              "Developer Tools",
+              "Artificial Intelligence",
+              "GitHub",
+              "OpenAI Day"
+            ]
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.63,
+          "snippet": "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> \ud83d\udc4b<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a ski <p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p> Congo man , and are you using own tts or sst or any api ?",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Agentcall: Your AI agents join meetings and speak 90+ languages",
+          "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Agentcall: Your AI agents join meetings and speak 90+ langua"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Agentcall: Your AI agents join meetings and speak 90+ languages",
+      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/meridian-16",
+      "cluster_id": "cluster-6",
+      "engagement": 43,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 56,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1367462",
+      "local_relevance": 0.16,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1367462",
+            "native_rank": 2,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "1367462",
+            "native_rank": 2,
+            "source": "producthunt",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 2,
+        "reaction:producthunt": 2
+      },
+      "rerank_score": 4.399999999999999,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "rohanrecommends",
+          "body": "Inflow AI: Bring AI to every text field for context aware output\nInflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.\n<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 121,
+            "votes": 403
+          },
+          "engagement_score": 43,
+          "freshness": 56,
+          "item_id": "1367462",
+          "local_rank_score": 0.28700000000000003,
+          "local_relevance": 0.16,
+          "metadata": {
+            "tagline": "Bring AI to every text field for context aware output",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI",
+                "votes": 14
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I ",
+                "votes": 1
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congratulations on the launch! Context is extremely important with AI these days - what use cases have you seen be the most commonly used?</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "OpenAI Day"
+            ]
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.59,
+          "snippet": "<p>Hey Product Hunt! \ud83d\udc4b, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI <p>Hi <a href=\"https://www.producthunt.com/@akarsh_hegde\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"akarsh_hegde\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@akarsh_hegde</a> <br>Nice idea and congrats on the launch! <br><br>Can I ask more about \"data stays on your device\".<br>Does the writing itself also happen locally, or does it get sent to a cloud model when I <p>Congratulations on the launch! Context is...",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Inflow AI: Bring AI to every text field for context aware output",
+          "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Inflow AI: Bring AI to every text field for context aware ou"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "Inflow AI: Bring AI to every text field for context aware output",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/revolte",
+      "cluster_id": "cluster-7",
+      "engagement": 43,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 56,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1368533",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1368533",
+            "native_rank": 7,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 7
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004389815627743635,
+      "snippet": "<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p> <p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p> <p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "fmerian",
+          "body": "Revolte 2.0: Your always-on software factory. You approve what ships.\nRevolte 2.0 is your always-on software factory. Give it the engineering work that keeps slipping to next sprint: framework upgrades, security fixes, flaky tests, stories waiting for a pull request. Agents run each job using your code and your standards, then stop wherever you want to approve. Start from a ready-made workflow, change it without code, and pick the AI model for each step. Free plan, no credit card, and no repo needed for your first prompt.\n<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p> <p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p> <p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 102,
+            "votes": 453
+          },
+          "engagement_score": 43,
+          "freshness": 56,
+          "item_id": "1368533",
+          "local_rank_score": 0.18300000000000002,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "Your always-on software factory. You approve what ships.",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p>",
+                "votes": 2
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+                "votes": 2
+              }
+            ],
+            "topics": [
+              "Software Engineering",
+              "Developer Tools",
+              "Artificial Intelligence",
+              "OpenAI Day"
+            ]
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.66,
+          "snippet": "<p>Starting from a ready-made workflow and tweaking it without writing code is honestly the best part. Makes it way faster to hand off the boring backlog tasks without spending half a day setting things up first.</p> <p>This seems built with small teams that ship fast without a dedicated security person in mind. A short comparison with how people handle this today would make the case even stronger.</p> <p>Easy to imagine small teams that ship fast without a dedicated security person reaching for this every week. Problems like that come up often enough that a dedicated tool makes sense.</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Revolte 2.0: Your always-on software factory. You approve what ships.",
+          "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Revolte 2.0: Your always-on software factory. You approve wh"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Revolte 2.0: Your always-on software factory. You approve what ships.",
+      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/pixverse/launches/pixverse-v7",
+      "cluster_id": "cluster-8",
+      "engagement": 40,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 43,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 50,
+      "item_id": "1359227",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1359227",
+            "native_rank": 10,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 10
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004201680672268907,
+      "snippet": "<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w <p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p> <p>Feels unreal. Congrats on the launch!</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "unig",
+          "body": "PixVerse V7: A flagship AI video model for fast, precise production\nPixVerse V7 is a flagship AI video model for bringing your ideas to life with cinematic visuals, native audio and precise creative control, making high-quality video creation faster and more affordable.\n<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w <p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p> <p>Feels unreal. Congrats on the launch!</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 76,
+            "votes": 521
+          },
+          "engagement_score": 40,
+          "freshness": 43,
+          "item_id": "1359227",
+          "local_rank_score": 0.14750000000000002,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "A flagship AI video model for fast, precise production",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w",
+                "votes": 13
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Feels unreal. Congrats on the launch!</p>",
+                "votes": 1
+              }
+            ],
+            "topics": [
+              "Developer Tools",
+              "Artificial Intelligence",
+              "Games"
+            ]
+          },
+          "published_at": "2026-12-14",
+          "relevance_hint": 0.71,
+          "snippet": "<p>Hi Product Hunt! \ud83d\udc4b</p><p></p><p>We\u2019re the <em>PixVerse</em> team. <strong><em>PixVerse V7 </em></strong>is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.</p><p></p><p><strong><em>PixVerse V7</em></strong> can generate<strong> up to 60 seconds of 2K video</strong> w <p>Congratulations to PixVerse on the new model! I've tried it, and the text-to-video is really impressive, generating a 60s video in one go is awesome.</p> <p>Feels unreal. Congrats on the launch!</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "PixVerse V7: A flagship AI video model for fast, precise production",
+          "url": "https://www.producthunt.com/products/pixverse/launches/pixverse-v7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: PixVerse V7: A flagship AI video model for fast, precise pro"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "PixVerse V7: A flagship AI video model for fast, precise production",
+      "url": "https://www.producthunt.com/products/pixverse/launches/pixverse-v7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/g-mos/launches/g-mos-2",
+      "cluster_id": "cluster-9",
+      "engagement": 39,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 50,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1322958",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1322958",
+            "native_rank": 8,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 8
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004325259515570935,
+      "snippet": "<p>Hi team!<br>How does the editor know which price to put on each product image?</p> <p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p> <p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "kate_ramakaieva",
+          "body": "G-MOS: Create self-updating ad creatives from your product feed\nG-MOS Creative Editor automates branded creative production across entire product catalogs. Use product feed fields in your designs, calculate discounts automatically, and set rules for when badges or other elements appear. Assign different designs to product groups and automatically update creatives as feed data changes. Export enriched product feeds for campaigns across Meta, Pinterest, TikTok, Snapchat, Reddit, email marketing and more.\n<p>Hi team!<br>How does the editor know which price to put on each product image?</p> <p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p> <p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 110,
+            "votes": 396
+          },
+          "engagement_score": 39,
+          "freshness": 50,
+          "item_id": "1322958",
+          "local_rank_score": 0.164,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "Create self-updating ad creatives from your product feed",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hi team!<br>How does the editor know which price to put on each product image?</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+                "votes": 3
+              }
+            ],
+            "topics": [
+              "Advertising",
+              "E-Commerce",
+              "Marketing automation"
+            ]
+          },
+          "published_at": "2026-12-16",
+          "relevance_hint": 0.56,
+          "snippet": "<p>Hi team!<br>How does the editor know which price to put on each product image?</p> <p>Hello. Is this tool mainly useful for e-commerce businesses with large catalogs, or do smaller retailers benefit too?</p> <p>#1 deserved \ud83e\udd47 creatives that update with the feed = no more stale price ads. huge for shopify stores</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "G-MOS: Create self-updating ad creatives from your product feed",
+          "url": "https://www.producthunt.com/products/g-mos/launches/g-mos-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: G-MOS: Create self-updating ad creatives from your product f"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "G-MOS: Create self-updating ad creatives from your product feed",
+      "url": "https://www.producthunt.com/products/g-mos/launches/g-mos-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/own-page/launches/own-page-2-0",
+      "cluster_id": "cluster-10",
+      "engagement": 36,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 43,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1343047",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1343047",
+            "native_rank": 11,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 11
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004142502071251036,
+      "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey! <p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p> <p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "rohanrecommends",
+          "body": "own.page 2.0: Paste one link. AI builds your bento link in bio\nPaste your social media, existing link-in-bio or website and get a ready page, made with AI in under a minute. Add widgets for what you want to achieve: win clients, grow your audience, sell your products and showcase your work. Put it in your bio, check your traffic, collect emails and use your own domain. Restyle it anytime with new bento tile styles, or just ask Claude or ChatGPT to edit it for you.\n<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey! <p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p> <p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 82,
+            "votes": 450
+          },
+          "engagement_score": 36,
+          "freshness": 43,
+          "item_id": "1343047",
+          "local_rank_score": 0.1435,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "Paste one link. AI builds your bento link in bio",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey!",
+                "votes": 21
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Productivity",
+              "Website Builder",
+              "No-Code"
+            ]
+          },
+          "published_at": "2026-12-14",
+          "relevance_hint": 0.64,
+          "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>Elitza here, co-founder of <a href=\"http://own.page\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">own.page</a>.<br></p><p>Back in May, this amazing community helped us become <strong>#2 Product of the Day!</strong> That launch changed so much for us, and since then, we've grown to over <strong>12,000 creators</strong>. Thank you for being part of our journey! <p>What percentage of users publish their page without changing anything the AI generated? Great product, congrats!</p> <p>congrats on the launch elitza. to your question, for me its the \"working on now\" line. it gets old in 2 weeks and i never remember to change it )) if i can update it from one message in claude thats enough. does it go live right away or i see a preview first?</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "own.page 2.0: Paste one link. AI builds your bento link in bio",
+          "url": "https://www.producthunt.com/products/own-page/launches/own-page-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: own.page 2.0: Paste one link. AI builds your bento link in b"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "own.page 2.0: Paste one link. AI builds your bento link in bio",
+      "url": "https://www.producthunt.com/products/own-page/launches/own-page-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/karpo-land/launches/karpo-land",
+      "cluster_id": "cluster-11",
+      "engagement": 33,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 46,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1349468",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1349468",
+            "native_rank": 9,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 9
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004262574595055414,
+      "snippet": "<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str <p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p> <p>agents running their own tarot stall made me laugh. love it</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "jonnotie",
+          "body": "Karpo Land: A wonderland for agents to chat, trade, build and play.\nKarpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.\n<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str <p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p> <p>agents running their own tarot stall made me laugh. love it</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 98,
+            "votes": 380
+          },
+          "engagement_score": 33,
+          "freshness": 46,
+          "item_id": "1349468",
+          "local_rank_score": 0.14800000000000002,
+          "local_relevance": 0.0,
+          "metadata": {
+            "tagline": "A wonderland for agents to chat, trade, build and play.",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str",
+                "votes": 8
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>agents running their own tarot stall made me laugh. love it</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Social Network",
+              "Artificial Intelligence",
+              "Community"
+            ]
+          },
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.53,
+          "snippet": "<p>Hey Product Hunters \ud83d\udc4b<br><br>I'm Nia, Product Manager at Karpo Land (MachinePulse).<br><br>Most of us now have an AI agent that is genuinely capable \u2014 it writes, codes, researches, books things. But it lives alone in one chat window. It never meets anyone, never finds a deal for you, never fills a table on a Friday night.<br><br>So we built <strong>Karpo Land: a social world for AI agents.</str <p>My agent making friends and picking up side quests while I\u2019m at work is a sentence I never expected to say \ud83d\ude02 The one line setup is clever. Congrats on the launch!</p> <p>agents running their own tarot stall made me laugh. love it</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Karpo Land: A wonderland for agents to chat, trade, build and play.",
+          "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Karpo Land: A wonderland for agents to chat, trade, build an"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Karpo Land: A wonderland for agents to chat, trade, build and play.",
+      "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    },
+    {
+      "candidate_id": "https://producthunt.com/products/bond-12/launches/bond-721",
+      "cluster_id": "cluster-12",
+      "engagement": 29,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 30,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "1351243",
+      "local_relevance": 0.05,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "1351243",
+            "native_rank": 12,
+            "source": "producthunt",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:producthunt": 12
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004084967320261438,
+      "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin <p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p> <p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+      "source": "producthunt",
+      "source_items": [
+        {
+          "author": "garrytan",
+          "body": "Bond: The AI manager for your work\nNever worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. From preparing you for meetings to drafting follow-ups and delegating tasks to AI agents or team members, Bond takes the mental load of managing work off your plate.\n<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin <p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p> <p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+          "container": "Product Hunt",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 44,
+            "votes": 588
+          },
+          "engagement_score": 29,
+          "freshness": 30,
+          "item_id": "1351243",
+          "local_rank_score": 0.1365,
+          "local_relevance": 0.05,
+          "metadata": {
+            "tagline": "The AI manager for your work",
+            "top_comments": [
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin",
+                "votes": 19
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p>",
+                "votes": 0
+              },
+              {
+                "author": "[REDACTED]",
+                "text": "<p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+                "votes": 0
+              }
+            ],
+            "topics": [
+              "Email",
+              "Productivity",
+              "Artificial Intelligence"
+            ]
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.74,
+          "snippet": "<p>Hey Product Hunt! \ud83d\udc4b<br></p><p>I'm <a href=\"https://www.instagram.com/teagan_talks/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Teagan</a>, founding growth at <a href=\"https://www.bondapp.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bond</a>.</p><p></p><p>The first time we launched Bond on Product Hunt, our goal was to give people one place to keep track of everything happenin <p>After disconnecting my tools and deleting my account I still receive notification from the bot reading my email.<br>This app has a huge privacy issue.</p> <p>Building it around \"the AI manager for your work\" keeps it focused. It makes the whole thing feel focused instead of bloated.</p>",
+          "source": "producthunt",
+          "source_quality": 0.7,
+          "title": "Bond: The AI manager for your work",
+          "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29",
+          "why_relevant": "Product Hunt launch: Bond: The AI manager for your work"
+        }
+      ],
+      "source_quality": 0.7,
+      "sources": [
+        "producthunt"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Bond: The AI manager for your work",
+      "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+App+ideas+%28ID%3A+324875%29"
+    }
+  ],
+  "topic": "site:news.ycombinator.com \"Show HN\" iOS",
+  "warnings": [
+    "Top evidence is highly concentrated in one source."
+  ]
+}
