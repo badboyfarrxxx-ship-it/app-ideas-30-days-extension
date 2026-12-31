@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "farmers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "5 Google Maps habits that are secretly draining your phone battery"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I replaced Outlook with a free Rust app that uses almost no RAM"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T05:55:11.581928+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year\nIf you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-31",
+        "relevance_hint": 0.54,
+        "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+        "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+        "why_relevant": "XDA thread about FlatHub broke a major record in 2026 as it reported over 1 b"
+      },
+      {
+        "author": "Yash Patel",
+        "body": "5 Google Maps habits that are secretly draining your phone battery\nI never pay much attention to Google Maps' battery usage until I'm halfway through a long drive and notice how quickly my battery percentage drops. Navigation is convenient, but some everyday habits can make the app more demanding on your phone than necessary. What's surprising is that not all battery-draining behaviors are obvious. A few settings and usage patterns are easy to overlook, even if you use Maps almost every day.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-31",
+        "relevance_hint": 0.24,
+        "snippet": "I never pay much attention to Google Maps' battery usage until I'm halfway through a long drive and notice how quickly my battery percentage drops. Navigation is convenient, but some everyday habits can make the app more demanding on your phone than necessary. What's surprising is that not all battery-draining behaviors are obvious. A few settings and usage patterns are easy to overlook, even if y",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "5 Google Maps habits that are secretly draining your phone battery",
+        "url": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+        "why_relevant": "XDA thread about 5 Google Maps habits that are secretly draining your phone b"
+      },
+      {
+        "author": "Simon Batt",
+        "body": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support\nIf you're a newcomer to Linux and you want to give Arch a try, there are plenty of ways you can install it without having to go through the complex setup process. Besides using Arch's own archinstall command, you can also use a distro based on Arch and let the maintainers do all the hard work instead.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-30",
+        "relevance_hint": 0.24,
+        "snippet": "If you're a newcomer to Linux and you want to give Arch a try, there are plenty of ways you can install it without having to go through the complex setup process. Besides using Arch's own archinstall command, you can also use a distro based on Arch and let the maintainers do all the hard work instead.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support",
+        "url": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+        "why_relevant": "XDA thread about The beginner-friendly Arch distro EndeavourOS closes out 202"
+      },
+      {
+        "author": "Mainak Kumar Dey",
+        "body": "I replaced Outlook with a free Rust app that uses almost no RAM\nI have been a Classic Outlook user for quite a while and really liked what it offered. With the new Outlook for Windows, which runs on Microsoft Edge WebView2, I noticed decent responsiveness, but it also brought plenty of frustrations.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-30",
+        "relevance_hint": 0.24,
+        "snippet": "I have been a Classic Outlook user for quite a while and really liked what it offered. With the new Outlook for Windows, which runs on Microsoft Edge WebView2, I noticed decent responsiveness, but it also brought plenty of frustrations.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I replaced Outlook with a free Rust app that uses almost no RAM",
+        "url": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+        "why_relevant": "XDA thread about I replaced Outlook with a free Rust app that uses almost no"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "farmers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to farmers \"is there an app\", especially about farmers \"is there app\"?",
+        "search_query": "farmers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year\nIf you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-31",
+          "relevance_hint": 0.54,
+          "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+          "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+          "why_relevant": "XDA thread about FlatHub broke a major record in 2026 as it reported over 1 b"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+      "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "I never pay much attention to Google Maps' battery usage until I'm halfway through a long drive and notice how quickly my battery percentage drops. Navigation is convenient, but some everyday habits can make the app more demanding on your phone than necessary. What's surprising is that not all battery-draining behaviors are obvious. A few settings and usage patterns are easy to overlook, even if y",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Yash Patel",
+          "body": "5 Google Maps habits that are secretly draining your phone battery\nI never pay much attention to Google Maps' battery usage until I'm halfway through a long drive and notice how quickly my battery percentage drops. Navigation is convenient, but some everyday habits can make the app more demanding on your phone than necessary. What's surprising is that not all battery-draining behaviors are obvious. A few settings and usage patterns are easy to overlook, even if you use Maps almost every day.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-31",
+          "relevance_hint": 0.24,
+          "snippet": "I never pay much attention to Google Maps' battery usage until I'm halfway through a long drive and notice how quickly my battery percentage drops. Navigation is convenient, but some everyday habits can make the app more demanding on your phone than necessary. What's surprising is that not all battery-draining behaviors are obvious. A few settings and usage patterns are easy to overlook, even if y",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "5 Google Maps habits that are secretly draining your phone battery",
+          "url": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/",
+          "why_relevant": "XDA thread about 5 Google Maps habits that are secretly draining your phone b"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "5 Google Maps habits that are secretly draining your phone battery",
+      "url": "https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "If you're a newcomer to Linux and you want to give Arch a try, there are plenty of ways you can install it without having to go through the complex setup process. Besides using Arch's own archinstall command, you can also use a distro based on Arch and let the maintainers do all the hard work instead.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support\nIf you're a newcomer to Linux and you want to give Arch a try, there are plenty of ways you can install it without having to go through the complex setup process. Besides using Arch's own archinstall command, you can also use a distro based on Arch and let the maintainers do all the hard work instead.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-30",
+          "relevance_hint": 0.24,
+          "snippet": "If you're a newcomer to Linux and you want to give Arch a try, there are plenty of ways you can install it without having to go through the complex setup process. Besides using Arch's own archinstall command, you can also use a distro based on Arch and let the maintainers do all the hard work instead.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support",
+          "url": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/",
+          "why_relevant": "XDA thread about The beginner-friendly Arch distro EndeavourOS closes out 202"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The beginner-friendly Arch distro EndeavourOS closes out 2026 with COSMIC support",
+      "url": "https://www.xda-developers.com/the-beginner-friendly-arch-distro-endeavouros-closes-out-2026-with-cosmic-support/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram",
+      "cluster_id": "cluster-4",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+            "native_rank": 4,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 4
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005208333333333333,
+      "snippet": "I have been a Classic Outlook user for quite a while and really liked what it offered. With the new Outlook for Windows, which runs on Microsoft Edge WebView2, I noticed decent responsiveness, but it also brought plenty of frustrations.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mainak Kumar Dey",
+          "body": "I replaced Outlook with a free Rust app that uses almost no RAM\nI have been a Classic Outlook user for quite a while and really liked what it offered. With the new Outlook for Windows, which runs on Microsoft Edge WebView2, I noticed decent responsiveness, but it also brought plenty of frustrations.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-30",
+          "relevance_hint": 0.24,
+          "snippet": "I have been a Classic Outlook user for quite a while and really liked what it offered. With the new Outlook for Windows, which runs on Microsoft Edge WebView2, I noticed decent responsiveness, but it also brought plenty of frustrations.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I replaced Outlook with a free Rust app that uses almost no RAM",
+          "url": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/",
+          "why_relevant": "XDA thread about I replaced Outlook with a free Rust app that uses almost no"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I replaced Outlook with a free Rust app that uses almost no RAM",
+      "url": "https://www.xda-developers.com/i-replaced-outlook-with-a-free-rust-app-that-uses-almost-no-ram/"
+    }
+  ],
+  "topic": "farmers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}

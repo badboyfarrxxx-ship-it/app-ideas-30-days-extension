@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "small business owners \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T05:55:09.908714+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year\nIf you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+        "local_rank_score": 0.3215,
+        "local_relevance": 0.11,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-31",
+        "relevance_hint": 0.3,
+        "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+        "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+        "why_relevant": "XDA thread about FlatHub broke a major record in 2026 as it reported over 1 b"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "small business owners \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to small business owners \"is there an app\", especially about small business owners \"is there app\"?",
+        "search_query": "small business owners \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+      "local_relevance": 0.11,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 10.700000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year\nIf you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+          "local_rank_score": 0.3215,
+          "local_relevance": 0.11,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-31",
+          "relevance_hint": 0.3,
+          "snippet": "If you want to grab software for your Linux distro, the humble Flatpak is but one way to do it. As it turns out, people have been really taking to it lately, as FlatHub has posted a new record-breaking year for the tech. For the first time, FlatHub sent out over 1 billion updates for apps over a year, and there's no sign of it slowing down any time soon.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+          "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/",
+          "why_relevant": "XDA thread about FlatHub broke a major record in 2026 as it reported over 1 b"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "FlatHub broke a major record in 2026 as it reported over 1 billion app updates this year",
+      "url": "https://www.xda-developers.com/flathub-broke-a-major-record-in-2026-as-it-reported-over-1-billion-app-updates-this-year/"
+    }
+  ],
+  "topic": "small business owners \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

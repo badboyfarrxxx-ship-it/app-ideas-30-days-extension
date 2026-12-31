@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:reddit.com",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T05:55:15.608163+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Patrick O'Rourke",
+        "body": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser\nHalo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+        "local_rank_score": 0.3335,
+        "local_relevance": 0.14,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-30",
+        "relevance_hint": 0.24,
+        "snippet": "Halo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser",
+        "url": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+        "why_relevant": "XDA thread about Someone brought Halo 3's iconic multiplayer to the web, and"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:reddit.com",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:reddit.com?",
+        "search_query": "site:reddit.com",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+      "local_relevance": 0.14,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Halo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick O'Rourke",
+          "body": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser\nHalo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+          "local_rank_score": 0.3335,
+          "local_relevance": 0.14,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-30",
+          "relevance_hint": 0.24,
+          "snippet": "Halo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser",
+          "url": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+          "why_relevant": "XDA thread about Someone brought Halo 3's iconic multiplayer to the web, and"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser",
+      "url": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/"
+    }
+  ],
+  "topic": "site:reddit.com",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
