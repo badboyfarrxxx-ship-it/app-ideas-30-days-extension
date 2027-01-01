@@ -1,0 +1,370 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"why is there no app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2027-01-01T01:19:32.673100+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Abhishek Kumar Mishra",
+        "body": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools\nWindows File Explorer has received a few facelifts in the last five years. I'm optimistic about the native file manager because it's slowly starting to add features that actually matter. Tabs support is one of the cool ideas that really made me start using the tool again, but there's still a long road ahead. Tabs and a few other features, like phone storage in File Explorer or the dedicated icons for useful file actions in the context menu, are all nice additions.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+        "local_rank_score": 0.327,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2026-12-31",
+        "relevance_hint": 0.24,
+        "snippet": "Windows File Explorer has received a few facelifts in the last five years. I'm optimistic about the native file manager because it's slowly starting to add features that actually matter. Tabs support is one of the cool ideas that really made me start using the tool again, but there's still a long road ahead. Tabs and a few other features, like phone storage in File Explorer or the dedicated icons",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools",
+        "url": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+        "why_relevant": "XDA thread about Windows File Explorer still lags behind in these 5 things, s"
+      },
+      {
+        "author": "Mahnoor Faisal",
+        "body": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app\nUp until a few months ago, I used to spend at least half an hour after wrapping up an article writing descriptions for every single image I'd included in it. Of course, this was for good reason. Besides helping search engines understand the contents of an image, alt text makes articles more accessible to visually impaired readers who rely on screen readers.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "Up until a few months ago, I used to spend at least half an hour after wrapping up an article writing descriptions for every single image I'd included in it. Of course, this was for good reason. Besides helping search engines understand the contents of an image, alt text makes articles more accessible to visually impaired readers who rely on screen readers.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app",
+        "url": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+        "why_relevant": "XDA thread about I built a Claude Code skill for the one task I dread every w"
+      },
+      {
+        "author": "Patrick Hearn",
+        "body": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games\nThere has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit older. The problem I run into is that I forget to claim these free games , and the claim window can be somewhat narrow depending on the platform. That's when I found a browser extension that automatically claims free games from several different stores, including Epic, IndieGala, Amazon Prime, Steam, and GOG.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "There has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit older. The problem I run into is that I forget to claim these free games , and the claim window can be somewhat narrow depending on the platform. Th",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games",
+        "url": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+        "why_relevant": "XDA thread about My gaming backlog wasn\u2019t big enough, so I automated collecti"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"why is there no app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"why is there no app\", especially about \"why there no app\"?",
+        "search_query": "\"why there no app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-02",
+  "range_to": "2027-01-01",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 11.5,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "Windows File Explorer has received a few facelifts in the last five years. I'm optimistic about the native file manager because it's slowly starting to add features that actually matter. Tabs support is one of the cool ideas that really made me start using the tool again, but there's still a long road ahead. Tabs and a few other features, like phone storage in File Explorer or the dedicated icons",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Abhishek Kumar Mishra",
+          "body": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools\nWindows File Explorer has received a few facelifts in the last five years. I'm optimistic about the native file manager because it's slowly starting to add features that actually matter. Tabs support is one of the cool ideas that really made me start using the tool again, but there's still a long road ahead. Tabs and a few other features, like phone storage in File Explorer or the dedicated icons for useful file actions in the context menu, are all nice additions.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+          "local_rank_score": 0.327,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2026-12-31",
+          "relevance_hint": 0.24,
+          "snippet": "Windows File Explorer has received a few facelifts in the last five years. I'm optimistic about the native file manager because it's slowly starting to add features that actually matter. Tabs support is one of the cool ideas that really made me start using the tool again, but there's still a long road ahead. Tabs and a few other features, like phone storage in File Explorer or the dedicated icons",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools",
+          "url": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/",
+          "why_relevant": "XDA thread about Windows File Explorer still lags behind in these 5 things, s"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Windows File Explorer still lags behind in these 5 things, so I keep switching to third-party tools",
+      "url": "https://www.xda-developers.com/windows-file-explorer-still-lags-behind-in-these-features/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Up until a few months ago, I used to spend at least half an hour after wrapping up an article writing descriptions for every single image I'd included in it. Of course, this was for good reason. Besides helping search engines understand the contents of an image, alt text makes articles more accessible to visually impaired readers who rely on screen readers.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Mahnoor Faisal",
+          "body": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app\nUp until a few months ago, I used to spend at least half an hour after wrapping up an article writing descriptions for every single image I'd included in it. Of course, this was for good reason. Besides helping search engines understand the contents of an image, alt text makes articles more accessible to visually impaired readers who rely on screen readers.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "Up until a few months ago, I used to spend at least half an hour after wrapping up an article writing descriptions for every single image I'd included in it. Of course, this was for good reason. Besides helping search engines understand the contents of an image, alt text makes articles more accessible to visually impaired readers who rely on screen readers.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app",
+          "url": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/",
+          "why_relevant": "XDA thread about I built a Claude Code skill for the one task I dread every w"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I built a Claude Code skill for the one task I dread every week, and it's saved me more time than any app",
+      "url": "https://www.xda-developers.com/built-claude-code-skill-for-one-task-dread-every-week-saved-me-more-time-than-any-app/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "There has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit older. The problem I run into is that I forget to claim these free games , and the claim window can be somewhat narrow depending on the platform. Th",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Patrick Hearn",
+          "body": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games\nThere has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit older. The problem I run into is that I forget to claim these free games , and the claim window can be somewhat narrow depending on the platform. That's when I found a browser extension that automatically claims free games from several different stores, including Epic, IndieGala, Amazon Prime, Steam, and GOG.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "There has never been a better time to be a PC gamer. Dozens of games are given away for free each month, and while some might not be worth your time, plenty of these titles are fantastic experiences that are being given away just because they're a bit older. The problem I run into is that I forget to claim these free games , and the claim window can be somewhat narrow depending on the platform. Th",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games",
+          "url": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/",
+          "why_relevant": "XDA thread about My gaming backlog wasn\u2019t big enough, so I automated collecti"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "My gaming backlog wasn\u2019t big enough, so I automated collecting free games",
+      "url": "https://www.xda-developers.com/my-gaming-backlog-wasnt-big-enough-so-i-automated-collecting-free-games/"
+    }
+  ],
+  "topic": "\"why is there no app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
