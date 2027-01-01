@@ -1,0 +1,167 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "nurses shift app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2027-01-01T22:03:54.578431+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Parth Shah",
+        "body": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right\nI figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+        "local_rank_score": 0.289,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+        "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+        "why_relevant": "XDA thread about I tested Google Maps, Waze, and HERE WeGo in Android Auto fo"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "nurses shift app",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to nurses shift app?",
+        "search_query": "nurses shift app",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-02",
+  "range_to": "2027-01-01",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 7.200000000000003,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right\nI figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+          "local_rank_score": 0.289,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+          "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+          "why_relevant": "XDA thread about I tested Google Maps, Waze, and HERE WeGo in Android Auto fo"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+      "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/"
+    }
+  ],
+  "topic": "nurses shift app",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
