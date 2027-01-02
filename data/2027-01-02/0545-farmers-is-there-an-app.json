@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "farmers \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/replaced-every-adobe-app-acrobat-alternative"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://xda-developers.com/replaced-every-adobe-app-acrobat-alternative"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors"
+    },
+    {
+      "candidate_ids": [
+        "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right"
+      ],
+      "score": 0.0,
+      "sources": [
+        "xda"
+      ],
+      "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2027-01-02T05:45:01.983783+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [],
+    "xda": [
+      {
+        "author": "Simon Batt",
+        "body": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift\nThe past few days have not been great for Anthropic. It had only just gotten over the Umber Finch issue where the Claude Desktop app was gathering users' computer data, something Anthropic claims was done to catch people reselling Claude usage. Then, days after, claims emerged that Anthropic passed Claude chat names over to a third party called Sift .",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 100,
+        "item_id": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-02",
+        "relevance_hint": 0.24,
+        "snippet": "The past few days have not been great for Anthropic. It had only just gotten over the Umber Finch issue where the Claude Desktop app was gathering users' computer data, something Anthropic claims was done to catch people reselling Claude usage. Then, days after, claims emerged that Anthropic passed Claude chat names over to a third party called Sift .",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift",
+        "url": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+        "why_relevant": "XDA thread about Anthropic claims that it \u201cerroneously shared\u201d Claude chat na"
+      },
+      {
+        "author": "Korbin Brown",
+        "body": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part\nAdobe's Creative Cloud Pro subscription , which includes just about every app the company maintains, is a steep purchase at $70 per month. I previously had an employer that was covering the expense, and I became used to having that suite of software at my fingertips for a few years. Once I had to start shelling out for that subscription myself, I knew I would have to compromise down to free alternatives. Unless I'm using Adobe's software daily or to somehow turn a profit, that price is hard to justify.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "Adobe's Creative Cloud Pro subscription , which includes just about every app the company maintains, is a steep purchase at $70 per month. I previously had an employer that was covering the expense, and I became used to having that suite of software at my fingertips for a few years. Once I had to start shelling out for that subscription myself, I knew I would have to compromise down to free altern",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part",
+        "url": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+        "why_relevant": "XDA thread about I cancelled every Adobe app I was paying for, and replacing"
+      },
+      {
+        "author": "Samir Makwana",
+        "body": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors\nFew things in my smart home annoy me more than a Zigbee sensor that drops off once a week. Everything appears fine during the day; then some sensors disappear at dinner, and the automation that counts on them just sits there. I\u2019d blame the coordinator every single time, restart things, re-pair the sensor, and cross my fingers.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "Few things in my smart home annoy me more than a Zigbee sensor that drops off once a week. Everything appears fine during the day; then some sensors disappear at dinner, and the automation that counts on them just sits there. I\u2019d blame the coordinator every single time, restart things, re-pair the sensor, and cross my fingers.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors",
+        "url": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+        "why_relevant": "XDA thread about I turned a $5 ESP32-C6 into a Zigbee router and stopped blam"
+      },
+      {
+        "author": "Parth Shah",
+        "body": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right\nI figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+        "container": "XDA Developers",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0
+        },
+        "freshness": 97,
+        "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+        "local_rank_score": 0.2815,
+        "local_relevance": 0.06,
+        "metadata": {
+          "forum": "XDA Portal"
+        },
+        "published_at": "2027-01-01",
+        "relevance_hint": 0.24,
+        "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+        "source": "xda",
+        "source_quality": 0.8,
+        "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+        "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+        "why_relevant": "XDA thread about I tested Google Maps, Waze, and HERE WeGo in Android Auto fo"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "grok-4-1-fast",
+    "reasoning_provider": "xai",
+    "rerank_model": "grok-4-1-fast",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "farmers \"is there an app\"",
+    "source_weights": {
+      "hackernews": 0.3333333333333333,
+      "reddit": 0.3333333333333333,
+      "xda": 0.3333333333333333
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to farmers \"is there an app\", especially about farmers \"is there app\"?",
+        "search_query": "farmers \"is there app\"",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "xda"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-03",
+  "range_to": "2027-01-02",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+            "native_rank": 1,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 1
+      },
+      "rerank_score": 12.100000000000001,
+      "rrf_score": 0.00546448087431694,
+      "snippet": "The past few days have not been great for Anthropic. It had only just gotten over the Umber Finch issue where the Claude Desktop app was gathering users' computer data, something Anthropic claims was done to catch people reselling Claude usage. Then, days after, claims emerged that Anthropic passed Claude chat names over to a third party called Sift .",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Simon Batt",
+          "body": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift\nThe past few days have not been great for Anthropic. It had only just gotten over the Umber Finch issue where the Claude Desktop app was gathering users' computer data, something Anthropic claims was done to catch people reselling Claude usage. Then, days after, claims emerged that Anthropic passed Claude chat names over to a third party called Sift .",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 100,
+          "item_id": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-02",
+          "relevance_hint": 0.24,
+          "snippet": "The past few days have not been great for Anthropic. It had only just gotten over the Umber Finch issue where the Claude Desktop app was gathering users' computer data, something Anthropic claims was done to catch people reselling Claude usage. Then, days after, claims emerged that Anthropic passed Claude chat names over to a third party called Sift .",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift",
+          "url": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/",
+          "why_relevant": "XDA thread about Anthropic claims that it \u201cerroneously shared\u201d Claude chat na"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Anthropic claims that it \u201cerroneously shared\u201d Claude chat names and locations with Sift",
+      "url": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/replaced-every-adobe-app-acrobat-alternative",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+            "native_rank": 2,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 2
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005376344086021505,
+      "snippet": "Adobe's Creative Cloud Pro subscription , which includes just about every app the company maintains, is a steep purchase at $70 per month. I previously had an employer that was covering the expense, and I became used to having that suite of software at my fingertips for a few years. Once I had to start shelling out for that subscription myself, I knew I would have to compromise down to free altern",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Korbin Brown",
+          "body": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part\nAdobe's Creative Cloud Pro subscription , which includes just about every app the company maintains, is a steep purchase at $70 per month. I previously had an employer that was covering the expense, and I became used to having that suite of software at my fingertips for a few years. Once I had to start shelling out for that subscription myself, I knew I would have to compromise down to free alternatives. Unless I'm using Adobe's software daily or to somehow turn a profit, that price is hard to justify.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "Adobe's Creative Cloud Pro subscription , which includes just about every app the company maintains, is a steep purchase at $70 per month. I previously had an employer that was covering the expense, and I became used to having that suite of software at my fingertips for a few years. Once I had to start shelling out for that subscription myself, I knew I would have to compromise down to free altern",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part",
+          "url": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/",
+          "why_relevant": "XDA thread about I cancelled every Adobe app I was paying for, and replacing"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I cancelled every Adobe app I was paying for, and replacing Acrobat was the only hard part",
+      "url": "https://www.xda-developers.com/replaced-every-adobe-app-acrobat-alternative/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors",
+      "cluster_id": "cluster-3",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+            "native_rank": 3,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 3
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005291005291005291,
+      "snippet": "Few things in my smart home annoy me more than a Zigbee sensor that drops off once a week. Everything appears fine during the day; then some sensors disappear at dinner, and the automation that counts on them just sits there. I\u2019d blame the coordinator every single time, restart things, re-pair the sensor, and cross my fingers.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Samir Makwana",
+          "body": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors\nFew things in my smart home annoy me more than a Zigbee sensor that drops off once a week. Everything appears fine during the day; then some sensors disappear at dinner, and the automation that counts on them just sits there. I\u2019d blame the coordinator every single time, restart things, re-pair the sensor, and cross my fingers.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "Few things in my smart home annoy me more than a Zigbee sensor that drops off once a week. Everything appears fine during the day; then some sensors disappear at dinner, and the automation that counts on them just sits there. I\u2019d blame the coordinator every single time, restart things, re-pair the sensor, and cross my fingers.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors",
+          "url": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/",
+          "why_relevant": "XDA thread about I turned a $5 ESP32-C6 into a Zigbee router and stopped blam"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I turned a $5 ESP32-C6 into a Zigbee router and stopped blaming the coordinator for my flaky sensors",
+      "url": "https://www.xda-developers.com/turned-esp32-c6-into-zigbee-router-and-stopped-blaming-the-coordinator-for-flaky-sensors/"
+    },
+    {
+      "candidate_id": "https://xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right",
+      "cluster_id": "cluster-4",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+            "native_rank": 4,
+            "source": "xda",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:xda": 4
+      },
+      "rerank_score": 6.600000000000001,
+      "rrf_score": 0.005208333333333333,
+      "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+      "source": "xda",
+      "source_items": [
+        {
+          "author": "Parth Shah",
+          "body": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right\nI figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+          "container": "XDA Developers",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0
+          },
+          "freshness": 97,
+          "item_id": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+          "local_rank_score": 0.2815,
+          "local_relevance": 0.06,
+          "metadata": {
+            "forum": "XDA Portal"
+          },
+          "published_at": "2027-01-01",
+          "relevance_hint": 0.24,
+          "snippet": "I figured the best way to test a navigation app was to drive somewhere I didn\u2019t need one. When I am familiar with the roads, I can immediately tell when a navigation app suggests a questionable shortcut or gives me an overly optimistic ETA.",
+          "source": "xda",
+          "source_quality": 0.8,
+          "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+          "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/",
+          "why_relevant": "XDA thread about I tested Google Maps, Waze, and HERE WeGo in Android Auto fo"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "xda"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I tested Google Maps, Waze, and HERE WeGo in Android Auto for a week, and only one got the basics right",
+      "url": "https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/"
+    }
+  ],
+  "topic": "farmers \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
